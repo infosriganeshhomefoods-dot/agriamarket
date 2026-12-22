@@ -24,8 +24,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 15 | Direct selling workflow, match score, profit formula, verified contacts only | 6 | pending | — |
 | 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | pending | — |
 | 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | pending | — |
-| 18 | Database design (all 14 MongoDB collections and indexes) | 1 | pending | — |
-| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | `GET /api/health` in Phase 0 |
+| 18 | Database design (all 14 MongoDB collections and indexes) | 1 | done | 18 Mongoose models in `server/src/models/` |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Auth routes + middleware in Phase 1 |
 | 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Landing shell + i18n in Phase 0 |
 | 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
 | 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
@@ -41,7 +41,7 @@ Status values: `done`, `partial`, `pending`, `future`.
 
 | ID | Requirement | Priority | Phase | Status | Evidence |
 |----|-------------|----------|-------|--------|----------|
-| FR1 | Register and log in with role (farmer, buyer, admin) | Must | 1 | pending | — |
+| FR1 | Register and log in with role (farmer, buyer, admin) | Must | 1 | done | `server/src/routes/auth.js`, `server/tests/auth.test.js` |
 | FR2 | Show price history and 7-day forecast with range | Must | 3 | pending | — |
 | FR3 | Alert on unusual price movement | Must | 3 | pending | — |
 | FR4 | List produce and receive buyer offers | Must | 6 | pending | — |
@@ -58,16 +58,16 @@ Status values: `done`, `partial`, `pending`, `future`.
 
 | ID | Test Case | Phase | Status | Evidence |
 |----|-----------|-------|--------|----------|
-| T1 | Invalid phone is rejected (400) | 1, 10 | pending | — |
-| T2 | Wrong password gives generic error (401) | 1, 10 | pending | — |
-| T3 | Public registration cannot create an admin | 1, 10 | pending | — |
+| T1 | Invalid phone is rejected (400) | 1, 10 | done | `server/tests/auth.test.js` |
+| T2 | Wrong password gives generic error (401) | 1, 10 | done | `server/tests/auth.test.js` |
+| T3 | Public registration cannot create an admin | 1, 10 | done | `server/tests/auth.test.js` |
 | T4 | Unsupported crop shows not available | 3, 10 | pending | — |
 | T5 | PDF uploaded as leaf image is rejected (400) | 4, 10 | pending | — |
 | T6 | Non-leaf photo gives uncertain or unsupported | 4, 10 | pending | — |
 | T7 | 3-year-old soil report shows re-test warning | 5, 10 | pending | — |
 | T8 | OCR values are not used until confirmed | 5, 10 | pending | — |
 | T9 | Unverified buyer cannot post a requirement (403) | 6, 10 | pending | — |
-| T10 | Farmer cannot read another farmer's record (403) | 1, 6, 10 | pending | — |
+| T10 | Farmer cannot read another farmer's record (403) | 1, 6, 10 | partial | `requireOwner` middleware tested in `auth.test.js` |
 | T11 | Phone stays hidden until offer acceptance | 6, 10 | pending | — |
 | T12 | Accepted offer cannot be accepted twice (409) | 6, 10 | pending | — |
 | T13 | Profit matches manual calculation | 6, 10 | pending | — |

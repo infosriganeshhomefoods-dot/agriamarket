@@ -8,7 +8,8 @@
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest",
-    "lint": "eslint src tests"
+    "lint": "eslint src tests",
+    "seed:admin": "node src/utils/seedAdmin.js"
   },
   "dependencies": {
     "axios": "1.7.9",
@@ -28,6 +29,7 @@
     "cross-env": "7.0.3",
     "eslint": "9.18.0",
     "jest": "29.7.0",
+    "mongodb-memory-server": "^10.1.2",
     "supertest": "7.0.0"
   }
 }

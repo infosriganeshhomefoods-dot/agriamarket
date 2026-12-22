@@ -4,7 +4,9 @@ import mongoose from 'mongoose';
 import helmet from 'helmet';
 import cors from 'cors';
 import cookieParser from 'cookie-parser';
+import rateLimit from 'express-rate-limit';
 import healthRoutes from './routes/health.js';
+import authRoutes from './routes/auth.js';
 
 mongoose.set('sanitizeFilter', true);
 
@@ -20,7 +22,15 @@ app.use(
 app.use(express.json({ limit: '100kb' }));
 app.use(cookieParser());
 
+const authLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: process.env.NODE_ENV === 'test' ? 1000 : 20,
+  standardHeaders: true,
+  legacyHeaders: false
+});
+
 app.use('/api/health', healthRoutes);
+app.use('/api/auth', authLimiter, authRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ message: 'Not found' });
