@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { BrainCircuit, Cpu, Play, ShieldAlert, Sprout, TrendingUp } from 'lucide-react'
+import { BrainCircuit, Cpu, GitFork, Play, ShieldAlert, Sprout, TrendingUp } from 'lucide-react'
 import { CropPicker } from '@/components/site/controls'
 import { SampleNotice } from '@/components/site/shell'
 import { Button } from '@/components/ui/button'
@@ -11,6 +11,13 @@ import { useLang } from '@/lib/i18n'
 export const Route = createFileRoute('/ai-agents')({
   component: AiAgentsPage,
 })
+
+const KPI_CARDS = [
+  { label: 'Active AI Agents', value: '5', sub: 'Multi-Agent Orchestrator', color: 'bg-emerald-600' },
+  { label: 'Vision DL Models', value: 'YOLOv8 + MobileNetV3', sub: '224×224 + 640×640 Lesion', color: 'bg-amber-600' },
+  { label: 'Forecasting Models', value: 'RF + Quantile GB', sub: '7-Day Uncertainty Band', color: 'bg-teal-600' },
+  { label: 'Anomaly Detector', value: 'Isolation Forest', sub: 'Price & Arrival Shock', color: 'bg-pink-600' },
+]
 
 const AGENT_CARDS = [
   {
@@ -37,10 +44,10 @@ const AGENT_CARDS = [
     id: 'leaf_screening_agent',
     icon: Sprout,
     title: { en: '3. Leaf Disease Screening Agent', te: '3. ఆకు వ్యాధి స్క్రీనింగ్ ఏజెంట్' },
-    models: '224×224 Preprocessor · EfficientNetB0 Transfer Learning (Colab GPU)',
+    models: 'YOLOv8n Lesion Detector · MobileNetV3-Large (224×224) · EfficientNetB0',
     desc: {
-      en: 'Screens leaf photos and flags uncertain predictions below 0.65 confidence.',
-      te: 'ఆకు ఫోటోలను పరిశీలించి తక్కువ నమ్మకం ఉన్నప్పుడు హెచ్చరిస్తుంది.',
+      en: 'Detects leaf spot regions with YOLOv8 bounding boxes and classifies via MobileNetV3.',
+      te: 'YOLOv8 మరియు MobileNetV3 ద్వారా ఆకు వ్యాధులను గుర్తిస్తుంది.',
     },
   },
   {
@@ -122,36 +129,49 @@ function AiAgentsPage() {
   return (
     <main>
       <SampleNotice />
-      <div className="mx-auto max-w-content px-4 py-10 sm:px-6">
-        <div className="rounded-md border bg-brinjal p-6 text-white sm:p-8">
+      <div className="mx-auto max-w-content px-4 py-8 sm:px-6">
+        <div className="rounded-md bg-brinjal p-6 text-white shadow-sm">
           <span className="inline-block rounded bg-marigold px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide text-brinjal">
-            Final Year Project · Multi-Agent AI Core
+            Final Year Project · Multi-Agent AI & Deep Learning Core
           </span>
-          <h1 className="mt-3 text-2xl font-bold sm:text-3xl">
+          <h1 className="mt-2 text-2xl font-bold sm:text-3xl">
             AgriMarket Intelligence AI: AI-Powered Crop Price Prediction, Direct Selling and Crop Health Support for Smart Farming
           </h1>
-          <p className="mt-2 max-w-3xl text-sm text-white/85 sm:text-base">
-            {t({
-              en: 'Five specialized AI & ML agents coordinate price forecasting, anomaly detection, leaf screening, soil/IoT diagnostics, and verified buyer matching.',
-              te: 'ధరల అంచనా, ఆకస్మిక మార్పుల గుర్తింపు, ఆకు వ్యాధి స్క్రీనింగ్, నేల/IoT విశ్లేషణ మరియు కొనుగోలుదారుల అనుసంధానం కోసం 5 AI ఏజెంట్లు పనిచేస్తాయి.',
-            })}
-          </p>
         </div>
 
-        <section className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {AGENT_CARDS.map((card) => {
-            const Icon = card.icon
-            return (
-              <div key={card.id} className="rounded-md border bg-card p-5">
-                <div className="flex items-center gap-2 font-bold text-primary">
-                  <Icon className="size-5" />
-                  <h2>{t(card.title)}</h2>
-                </div>
-                <p className="mt-2 text-xs font-mono text-muted-foreground">{card.models}</p>
-                <p className="mt-2 text-sm text-foreground">{t(card.desc)}</p>
-              </div>
-            )
-          })}
+        <section className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {KPI_CARDS.map((k) => (
+            <div key={k.label} className={`rounded-md p-4 text-white shadow-sm ${k.color}`}>
+              <p className="text-xs font-semibold uppercase tracking-wide text-white/85">{k.label}</p>
+              <p className="mt-1 text-xl font-bold">{k.value}</p>
+              <p className="mt-1 text-xs text-white/85">{k.sub}</p>
+            </div>
+          ))}
+        </section>
+
+        <section className="mt-8 rounded-md border bg-card p-6">
+          <h2 className="flex items-center gap-2 text-lg font-bold">
+            <GitFork className="size-5 text-primary" />
+            {t({ en: 'Multi-Agent AI & Deep Learning Architecture Tree', te: 'AI ఏజెంట్ & డీప్ లెర్నింగ్ నిర్మాణం' })}
+          </h2>
+          <div className="mt-4 flex flex-col items-center">
+            <div className="rounded-md bg-brinjal px-5 py-2.5 text-center text-sm font-bold text-white shadow">
+              AgriMarket AI Orchestrator (FastAPI + Express Gateway)
+            </div>
+            <div className="h-6 w-0.5 bg-border" />
+            <div className="grid w-full gap-3 border-t-2 border-border pt-4 md:grid-cols-5">
+              {AGENT_CARDS.map((card) => {
+                const Icon = card.icon
+                return (
+                  <div key={card.id} className="rounded-md border bg-secondary/30 p-3 text-center">
+                    <Icon className="mx-auto size-5 text-primary" />
+                    <p className="mt-1.5 text-xs font-bold">{t(card.title)}</p>
+                    <p className="mt-1 text-[11px] font-mono text-muted-foreground">{card.models}</p>
+                  </div>
+                )
+              })}
+            </div>
+          </div>
         </section>
 
         <section className="mt-8 rounded-md border bg-card p-6">

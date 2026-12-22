@@ -32,7 +32,7 @@ def get_model_cards() -> Dict[str, Any]:
             {
                 "id": "leaf_screening_agent",
                 "name": "Leaf Disease Screening Agent",
-                "models": ["224x224 Image Preprocessor", "EfficientNetB0 Transfer Learning (Colab Ready)"],
+                "models": ["YOLOv8n Lesion Detector", "MobileNetV3-Large (224x224)", "EfficientNetB0 Transfer Learning"],
                 "status": "active",
                 "confidence_threshold": 0.65,
             },

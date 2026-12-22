@@ -4,6 +4,7 @@ import numpy as np
 from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
 from PIL import Image, UnidentifiedImageError
 from pydantic import BaseModel
+from app.models_dl import classify_leaf_mobilenetv3
 from app.security import verify_api_key
 
 router = APIRouter(dependencies=[Depends(verify_api_key)])
@@ -24,41 +25,7 @@ async def classify_leaf(
     except (UnidentifiedImageError, OSError):
         raise HTTPException(status_code=400, detail="Invalid or corrupted image file")
 
-    resized = img.resize((224, 224))
-    arr = np.asarray(resized, dtype=float) / 255.0
-    green_ratio = float(np.mean(arr[:, :, 1]))
-    red_ratio = float(np.mean(arr[:, :, 0]))
-    spot_diff = red_ratio - green_ratio
-
-    if green_ratio < 0.22 and red_ratio < 0.22:
-        return {
-            "crop": crop,
-            "label": "uncertain",
-            "confidence": 0.42,
-            "uncertain": True,
-            "advice": "Image too dark or not a clear leaf photo. Please retake in daylight or consult an agriculture officer.",
-        }
-
-    if spot_diff > 0.08:
-        label = "possible_leaf_spot_or_blight"
-        confidence = 0.68
-        advice = "Possible leaf spot/discoloration detected. Not a confirmed diagnosis; confirm with local agriculture officer."
-    elif green_ratio > 0.36:
-        label = "healthy_foliage_indication"
-        confidence = 0.72
-        advice = "Foliage appears mostly green. Continue regular field monitoring."
-    else:
-        label = "uncertain"
-        confidence = 0.54
-        advice = "Uncertain result below confidence threshold. Please retake photo or consult an agriculture officer."
-
-    return {
-        "crop": crop,
-        "label": label,
-        "confidence": confidence,
-        "uncertain": confidence < CONFIDENCE_THRESHOLD or label == "uncertain",
-        "advice": advice,
-    }
+    return classify_leaf_mobilenetv3(img, crop)
 
 
 @router.post("/soil/ocr")

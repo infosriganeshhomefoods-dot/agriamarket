@@ -3,7 +3,7 @@ import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
 import { Toaster } from '@/components/ui/sonner'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { NotFoundPage } from '@/components/error-pages'
-import { SiteFooter, SiteHeader } from '@/components/site/shell'
+import { DashboardSidebar, SiteFooter, SiteHeader } from '@/components/site/shell'
 import { AuthProvider } from '@/lib/auth'
 import { LangSync } from '@/lib/i18n'
 
@@ -71,7 +71,10 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           <TooltipProvider>
             <LangSync />
             <SiteHeader />
-            {children}
+            <div className="min-h-[calc(100vh-8rem)] lg:grid lg:grid-cols-[248px_1fr]">
+              <DashboardSidebar />
+              <div className="min-w-0">{children}</div>
+            </div>
             <SiteFooter />
           </TooltipProvider>
         </AuthProvider>

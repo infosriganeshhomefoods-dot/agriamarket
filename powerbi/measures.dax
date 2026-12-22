@@ -1,18 +1,26 @@
-// AgriMarket Intelligence AI — Power BI DAX Measures (Ch 9)
+// AgriMarket Intelligence AI — Senior Pro-Level Power BI DAX Measures (Ch 9)
 
-Latest Modal Price = 
+Latest Modal Price =
 CALCULATE(
-    AVERAGE(agrimarket_powerbi_sample[modal_price]),
-    LASTDATE(agrimarket_powerbi_sample[date])
+    AVERAGE(FactMarketPrices[modal_price]),
+    LASTDATE(DimDate[Date])
 )
 
-Average Arrivals = AVERAGE(agrimarket_powerbi_sample[arrivals])
+7D Moving Avg Price =
+AVERAGEX(
+    DATESINPERIOD(DimDate[Date], LASTDATE(DimDate[Date]), -7, DAY),
+    CALCULATE(AVERAGE(FactMarketPrices[modal_price]))
+)
 
-Usual Arrivals = AVERAGE(agrimarket_powerbi_sample[usual_arrivals])
+Price Volatility (StdDev) = STDEV.P(FactMarketPrices[modal_price])
+
+Average Arrivals = AVERAGE(FactMarketPrices[arrivals])
+
+Usual Arrivals = AVERAGE(FactMarketPrices[usual_arrivals])
 
 Supply Index = DIVIDE([Average Arrivals], [Usual Arrivals], 1)
 
-Supply Signal = 
+Supply Signal =
 SWITCH(
     TRUE(),
     [Supply Index] > 1.2, "High Supply (Surplus Risk)",
@@ -20,5 +28,12 @@ SWITCH(
     "Balanced (0.8 - 1.2)"
 )
 
-Forecast Spread = 
-AVERAGE(agrimarket_powerbi_sample[forecast_high]) - AVERAGE(agrimarket_powerbi_sample[forecast_low])
+Forecast Spread =
+AVERAGE(FactMarketPrices[forecast_high]) - AVERAGE(FactMarketPrices[forecast_low])
+
+Forecast Upside % =
+DIVIDE(
+    AVERAGE(FactMarketPrices[forecast_mid]) - [Latest Modal Price],
+    [Latest Modal Price],
+    0
+)
