@@ -1,0 +1,457 @@
+{
+  "rows_analyzed": 14768,
+  "districts": [
+    "Anantapur",
+    "Annamayya",
+    "East Godavari",
+    "Guntur",
+    "Krishna",
+    "Kurnool",
+    "Nellore",
+    "Visakhapatnam"
+  ],
+  "missing_values": 0,
+  "trends": {
+    "district_trends": [
+      {
+        "district": "Anantapur",
+        "days": 1846,
+        "temp_max_mean": 33.49,
+        "temp_min_mean": 23.06,
+        "temp_max_slope_per_year": 0.0219,
+        "temp_max_p_value": 0.70925,
+        "temp_min_slope_per_year": 0.1537,
+        "temp_min_p_value": 0.001175,
+        "total_rain_mm": 3637.5
+      },
+      {
+        "district": "Annamayya",
+        "days": 1846,
+        "temp_max_mean": 30.34,
+        "temp_min_mean": 20.3,
+        "temp_max_slope_per_year": 0.1066,
+        "temp_max_p_value": 0.04223,
+        "temp_min_slope_per_year": 0.2122,
+        "temp_min_p_value": 2e-06,
+        "total_rain_mm": 3938.9
+      },
+      {
+        "district": "East Godavari",
+        "days": 1846,
+        "temp_max_mean": 32.79,
+        "temp_min_mean": 24.12,
+        "temp_max_slope_per_year": -0.1772,
+        "temp_max_p_value": 0.000543,
+        "temp_min_slope_per_year": 0.1368,
+        "temp_min_p_value": 0.001838,
+        "total_rain_mm": 8146.2
+      },
+      {
+        "district": "Guntur",
+        "days": 1846,
+        "temp_max_mean": 33.94,
+        "temp_min_mean": 24.15,
+        "temp_max_slope_per_year": -0.0173,
+        "temp_max_p_value": 0.765125,
+        "temp_min_slope_per_year": 0.2987,
+        "temp_min_p_value": 0.0,
+        "total_rain_mm": 6054.3
+      },
+      {
+        "district": "Krishna",
+        "days": 1846,
+        "temp_max_mean": 33.7,
+        "temp_min_mean": 24.07,
+        "temp_max_slope_per_year": 0.0366,
+        "temp_max_p_value": 0.518557,
+        "temp_min_slope_per_year": 0.2928,
+        "temp_min_p_value": 0.0,
+        "total_rain_mm": 6311.2
+      },
+      {
+        "district": "Kurnool",
+        "days": 1846,
+        "temp_max_mean": 33.88,
+        "temp_min_mean": 23.36,
+        "temp_max_slope_per_year": 0.002,
+        "temp_max_p_value": 0.973146,
+        "temp_min_slope_per_year": 0.3128,
+        "temp_min_p_value": 0.0,
+        "total_rain_mm": 3732.5
+      },
+      {
+        "district": "Nellore",
+        "days": 1846,
+        "temp_max_mean": 33.59,
+        "temp_min_mean": 24.2,
+        "temp_max_slope_per_year": 0.1538,
+        "temp_max_p_value": 0.013657,
+        "temp_min_slope_per_year": 0.3618,
+        "temp_min_p_value": 0.0,
+        "total_rain_mm": 6130.4
+      },
+      {
+        "district": "Visakhapatnam",
+        "days": 1846,
+        "temp_max_mean": 31.69,
+        "temp_min_mean": 23.66,
+        "temp_max_slope_per_year": 0.2359,
+        "temp_max_p_value": 1e-06,
+        "temp_min_slope_per_year": 0.2501,
+        "temp_min_p_value": 0.0,
+        "total_rain_mm": 7837.7
+      }
+    ],
+    "annual_rainfall_mm": {
+      "2021": {
+        "Anantapur": 12.3,
+        "Annamayya": 41.1,
+        "East Godavari": 3.7,
+        "Guntur": 5.6,
+        "Krishna": 4.7,
+        "Kurnool": 1.4,
+        "Nellore": 40.4,
+        "Visakhapatnam": 112.7
+      },
+      "2022": {
+        "Anantapur": 940.5,
+        "Annamayya": 943.9,
+        "East Godavari": 1486.8,
+        "Guntur": 1265.3,
+        "Krishna": 1239.0,
+        "Kurnool": 850.8,
+        "Nellore": 1399.0,
+        "Visakhapatnam": 1385.3
+      },
+      "2023": {
+        "Anantapur": 489.9,
+        "Annamayya": 779.3,
+        "East Godavari": 1900.0,
+        "Guntur": 1276.6,
+        "Krishna": 1309.1,
+        "Kurnool": 689.9,
+        "Nellore": 1283.1,
+        "Visakhapatnam": 1403.6
+      },
+      "2024": {
+        "Anantapur": 891.0,
+        "Annamayya": 831.6,
+        "East Godavari": 2082.5,
+        "Guntur": 1650.1,
+        "Krishna": 1825.5,
+        "Kurnool": 883.5,
+        "Nellore": 1500.9,
+        "Visakhapatnam": 1837.9
+      },
+      "2025": {
+        "Anantapur": 854.8,
+        "Annamayya": 837.7,
+        "East Godavari": 1473.2,
+        "Guntur": 1106.1,
+        "Krishna": 1207.7,
+        "Kurnool": 931.5,
+        "Nellore": 1223.1,
+        "Visakhapatnam": 1538.3
+      },
+      "2026": {
+        "Anantapur": 449.0,
+        "Annamayya": 505.3,
+        "East Godavari": 1200.0,
+        "Guntur": 750.6,
+        "Krishna": 725.2,
+        "Kurnool": 375.4,
+        "Nellore": 683.9,
+        "Visakhapatnam": 1559.9
+      }
+    }
+  },
+  "seasonality": {
+    "monthly_profile": [
+      {
+        "month": 1,
+        "mean_temp_max": 29.74,
+        "mean_temp_min": 18.93,
+        "mean_daily_rain_mm": 0.32,
+        "std_daily_rain_mm": 1.63
+      },
+      {
+        "month": 2,
+        "mean_temp_max": 32.94,
+        "mean_temp_min": 20.17,
+        "mean_daily_rain_mm": 0.07,
+        "std_daily_rain_mm": 0.46
+      },
+      {
+        "month": 3,
+        "mean_temp_max": 35.56,
+        "mean_temp_min": 22.91,
+        "mean_daily_rain_mm": 0.62,
+        "std_daily_rain_mm": 3.31
+      },
+      {
+        "month": 4,
+        "mean_temp_max": 37.83,
+        "mean_temp_min": 25.7,
+        "mean_daily_rain_mm": 0.62,
+        "std_daily_rain_mm": 2.45
+      },
+      {
+        "month": 5,
+        "mean_temp_max": 36.67,
+        "mean_temp_min": 26.66,
+        "mean_daily_rain_mm": 3.41,
+        "std_daily_rain_mm": 7.34
+      },
+      {
+        "month": 6,
+        "mean_temp_max": 35.34,
+        "mean_temp_min": 26.44,
+        "mean_daily_rain_mm": 3.34,
+        "std_daily_rain_mm": 7.04
+      },
+      {
+        "month": 7,
+        "mean_temp_max": 32.29,
+        "mean_temp_min": 25.21,
+        "mean_daily_rain_mm": 6.67,
+        "std_daily_rain_mm": 10.94
+      },
+      {
+        "month": 8,
+        "mean_temp_max": 32.63,
+        "mean_temp_min": 25.03,
+        "mean_daily_rain_mm": 5.44,
+        "std_daily_rain_mm": 11.15
+      },
+      {
+        "month": 9,
+        "mean_temp_max": 32.19,
+        "mean_temp_min": 24.6,
+        "mean_daily_rain_mm": 6.74,
+        "std_daily_rain_mm": 12.45
+      },
+      {
+        "month": 10,
+        "mean_temp_max": 31.49,
+        "mean_temp_min": 23.51,
+        "mean_daily_rain_mm": 5.17,
+        "std_daily_rain_mm": 11.24
+      },
+      {
+        "month": 11,
+        "mean_temp_max": 30.21,
+        "mean_temp_min": 21.67,
+        "mean_daily_rain_mm": 2.62,
+        "std_daily_rain_mm": 7.85
+      },
+      {
+        "month": 12,
+        "mean_temp_max": 28.88,
+        "mean_temp_min": 19.86,
+        "mean_daily_rain_mm": 2.05,
+        "std_daily_rain_mm": 8.75
+      }
+    ],
+    "district_monthly_mean_rain_mm": {
+      "1": {
+        "Anantapur": 0.06,
+        "Annamayya": 0.33,
+        "East Godavari": 0.32,
+        "Guntur": 0.41,
+        "Krishna": 0.45,
+        "Kurnool": 0.07,
+        "Nellore": 0.66,
+        "Visakhapatnam": 0.3
+      },
+      "2": {
+        "Anantapur": 0.0,
+        "Annamayya": 0.02,
+        "East Godavari": 0.05,
+        "Guntur": 0.11,
+        "Krishna": 0.1,
+        "Kurnool": 0.02,
+        "Nellore": 0.07,
+        "Visakhapatnam": 0.23
+      },
+      "3": {
+        "Anantapur": 0.04,
+        "Annamayya": 0.57,
+        "East Godavari": 0.81,
+        "Guntur": 0.89,
+        "Krishna": 1.09,
+        "Kurnool": 0.21,
+        "Nellore": 0.69,
+        "Visakhapatnam": 0.67
+      },
+      "4": {
+        "Anantapur": 0.31,
+        "Annamayya": 0.16,
+        "East Godavari": 1.29,
+        "Guntur": 0.91,
+        "Krishna": 0.85,
+        "Kurnool": 0.68,
+        "Nellore": 0.27,
+        "Visakhapatnam": 0.49
+      },
+      "5": {
+        "Anantapur": 2.1,
+        "Annamayya": 2.34,
+        "East Godavari": 4.89,
+        "Guntur": 4.27,
+        "Krishna": 4.88,
+        "Kurnool": 2.04,
+        "Nellore": 3.64,
+        "Visakhapatnam": 3.15
+      },
+      "6": {
+        "Anantapur": 2.56,
+        "Annamayya": 2.42,
+        "East Godavari": 5.63,
+        "Guntur": 3.52,
+        "Krishna": 3.41,
+        "Kurnool": 2.19,
+        "Nellore": 2.32,
+        "Visakhapatnam": 4.68
+      },
+      "7": {
+        "Anantapur": 3.48,
+        "Annamayya": 2.62,
+        "East Godavari": 12.67,
+        "Guntur": 7.66,
+        "Krishna": 7.94,
+        "Kurnool": 5.98,
+        "Nellore": 3.23,
+        "Visakhapatnam": 9.8
+      },
+      "8": {
+        "Anantapur": 5.06,
+        "Annamayya": 4.17,
+        "East Godavari": 7.04,
+        "Guntur": 5.31,
+        "Krishna": 6.19,
+        "Kurnool": 4.69,
+        "Nellore": 3.58,
+        "Visakhapatnam": 7.52
+      },
+      "9": {
+        "Anantapur": 4.11,
+        "Annamayya": 2.94,
+        "East Godavari": 11.05,
+        "Guntur": 6.52,
+        "Krishna": 7.99,
+        "Kurnool": 5.01,
+        "Nellore": 4.64,
+        "Visakhapatnam": 11.68
+      },
+      "10": {
+        "Anantapur": 3.85,
+        "Annamayya": 4.8,
+        "East Godavari": 5.2,
+        "Guntur": 5.42,
+        "Krishna": 5.09,
+        "Kurnool": 2.33,
+        "Nellore": 7.64,
+        "Visakhapatnam": 7.03
+      },
+      "11": {
+        "Anantapur": 1.15,
+        "Annamayya": 3.16,
+        "East Godavari": 2.23,
+        "Guntur": 2.18,
+        "Krishna": 1.66,
+        "Kurnool": 0.75,
+        "Nellore": 7.43,
+        "Visakhapatnam": 2.42
+      },
+      "12": {
+        "Anantapur": 0.9,
+        "Annamayya": 1.91,
+        "East Godavari": 1.81,
+        "Guntur": 2.04,
+        "Krishna": 1.36,
+        "Kurnool": 0.34,
+        "Nellore": 5.19,
+        "Visakhapatnam": 2.85
+      }
+    }
+  },
+  "anomalies": {
+    "z_threshold": 3.0,
+    "district_anomalies": [
+      {
+        "district": "Anantapur",
+        "heavy_rain_days_z3": 47,
+        "max_daily_rain_mm": 51.4,
+        "heat_spike_days_z3": 1,
+        "max_temp_c": 44.8,
+        "min_temp_c": 15.2
+      },
+      {
+        "district": "Annamayya",
+        "heavy_rain_days_z3": 50,
+        "max_daily_rain_mm": 52.0,
+        "heat_spike_days_z3": 2,
+        "max_temp_c": 40.7,
+        "min_temp_c": 11.9
+      },
+      {
+        "district": "East Godavari",
+        "heavy_rain_days_z3": 25,
+        "max_daily_rain_mm": 137.2,
+        "heat_spike_days_z3": 2,
+        "max_temp_c": 42.6,
+        "min_temp_c": 16.6
+      },
+      {
+        "district": "Guntur",
+        "heavy_rain_days_z3": 36,
+        "max_daily_rain_mm": 127.8,
+        "heat_spike_days_z3": 1,
+        "max_temp_c": 44.9,
+        "min_temp_c": 14.4
+      },
+      {
+        "district": "Krishna",
+        "heavy_rain_days_z3": 32,
+        "max_daily_rain_mm": 186.0,
+        "heat_spike_days_z3": 1,
+        "max_temp_c": 44.6,
+        "min_temp_c": 14.2
+      },
+      {
+        "district": "Kurnool",
+        "heavy_rain_days_z3": 45,
+        "max_daily_rain_mm": 77.9,
+        "heat_spike_days_z3": 1,
+        "max_temp_c": 45.5,
+        "min_temp_c": 14.2
+      },
+      {
+        "district": "Nellore",
+        "heavy_rain_days_z3": 33,
+        "max_daily_rain_mm": 150.3,
+        "heat_spike_days_z3": 1,
+        "max_temp_c": 45.6,
+        "min_temp_c": 15.4
+      },
+      {
+        "district": "Visakhapatnam",
+        "heavy_rain_days_z3": 32,
+        "max_daily_rain_mm": 167.6,
+        "heat_spike_days_z3": 9,
+        "max_temp_c": 43.7,
+        "min_temp_c": 14.9
+      }
+    ]
+  },
+  "figures": [
+    "weather_district_temperatures.png",
+    "weather_monthly_rainfall.png",
+    "weather_annual_rainfall.png"
+  ],
+  "summary_table_keys": [
+    "temp_max",
+    "temp_min",
+    "rainfall_mm"
+  ]
+}
