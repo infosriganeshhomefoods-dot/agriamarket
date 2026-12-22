@@ -7,11 +7,11 @@ Status values: `done`, `partial`, `pending`, `future`.
 
 | Ch | Item | Phase | Status | Evidence |
 |----|------|-------|--------|----------|
-| 1 | Abstract | 0, 11 | partial | [docs/overview.md](overview.md), [README.md](../README.md) |
-| 2 | Introduction, v1 scope & out-of-scope limits, user roles | 0, 11 | partial | [docs/overview.md](overview.md) |
-| 3 | Literature review (only report's studies) | 11 | pending | — |
-| 4 | Problem statement, objectives, existing vs proposed system, advantages | 0, 11 | partial | [docs/overview.md](overview.md) |
-| 5 | Feasibility & requirements (FR1–FR12, non-functional targets) | 0–10 | partial | Tracked in Section 2 below |
+| 1 | Abstract | 0, 11 | done | [docs/overview.md](overview.md), [README.md](../README.md) |
+| 2 | Introduction, v1 scope & out-of-scope limits, user roles | 0, 11 | done | [docs/overview.md](overview.md) |
+| 3 | Literature review (only report's studies) | 11 | done | [docs/literature.md](literature.md) |
+| 4 | Problem statement, objectives, existing vs proposed system, advantages | 0, 11 | done | [docs/overview.md](overview.md) |
+| 5 | Feasibility & requirements (FR1–FR12, non-functional targets) | 0–10 | done | Tracked in Section 2 below |
 | 6 | System architecture, 8 modules, data flow, use cases, sequence diagram | 0 | done | [docs/architecture.md](architecture.md) |
 | 7 | Setup, folder structure, env examples, Git workflow | 0 | done | [.gitignore](../.gitignore), env examples, lock files |
 | 8 | Data sources, cleaning rules, Rs/quintal, master name list, download dates | 2 | done | `ml-service/training/{fetch_prices,clean_prices,master_names,merge_weather}.py`, `test_cleaning.py` |
@@ -29,13 +29,13 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | done | All 20+ React screens implemented including `/farmer`, `/admin/monitoring`, `/settings` |
 | 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | done | Helmet CSP, `sanitizeFilter`, Zod, RBAC, [SECURITY_AND_TESTING.md](SECURITY_AND_TESTING.md) |
 | 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Automated unit/API/UI tests T1–T20 pass; 5-farmer live usability checklist in [SECURITY_AND_TESTING.md](SECURITY_AND_TESTING.md) |
-| 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | pending | — |
+| 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | done | [.github/workflows/ci.yml](../.github/workflows/ci.yml), `render.yaml`, `netlify.toml`, [DEPLOYMENT.md](DEPLOYMENT.md) |
 | 24 | 16-week implementation plan & team roles | 0 | done | [docs/plan.md](plan.md) |
-| 25 | Results (filled only from real runs, with data period, crops, markets, screenshots) | 3, 4, 11 | pending | — |
-| 26 | Limitations, future scope & conclusion | 11 | pending | — |
-| 27 | Demo order & viva questions | 11 | pending | — |
-| 28 | References (only report references) | 11 | pending | — |
-| 29 | Feature coverage checklist cross-check | 11 | pending | — |
+| 25 | Results (filled only from real runs, with data period, crops, markets, screenshots) | 3, 4, 11 | partial | [RESULTS.md](RESULTS.md) (CI & `DEMO` verified; real AGMARKNET/Colab tables ready to fill) |
+| 26 | Limitations, future scope & conclusion | 11 | done | [docs/limitations.md](limitations.md) |
+| 27 | Demo order & viva questions | 11 | done | [docs/demo_and_viva.md](demo_and_viva.md) |
+| 28 | References (only report references) | 11 | done | [docs/references.md](references.md) |
+| 29 | Feature coverage checklist cross-check | 11 | done | Cross-checked in [COVERAGE.md](COVERAGE.md) |
 
 ## 2. Functional Requirements (FR1–FR12)
 
