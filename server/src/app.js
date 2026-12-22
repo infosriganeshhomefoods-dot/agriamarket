@@ -7,6 +7,9 @@ import cookieParser from 'cookie-parser';
 import rateLimit from 'express-rate-limit';
 import healthRoutes from './routes/health.js';
 import authRoutes from './routes/auth.js';
+import metaRoutes from './routes/meta.js';
+import priceRoutes from './routes/prices.js';
+import adminDataRoutes from './routes/adminData.js';
 
 mongoose.set('sanitizeFilter', true);
 
@@ -31,6 +34,9 @@ const authLimiter = rateLimit({
 
 app.use('/api/health', healthRoutes);
 app.use('/api/auth', authLimiter, authRoutes);
+app.use('/api/meta', metaRoutes);
+app.use('/api/prices', priceRoutes);
+app.use('/api/admin/data', adminDataRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ message: 'Not found' });

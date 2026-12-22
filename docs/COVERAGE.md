@@ -14,8 +14,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 5 | Feasibility & requirements (FR1–FR12, non-functional targets) | 0–10 | partial | Tracked in Section 2 below |
 | 6 | System architecture, 8 modules, data flow, use cases, sequence diagram | 0 | done | [docs/architecture.md](architecture.md) |
 | 7 | Setup, folder structure, env examples, Git workflow | 0 | done | [.gitignore](../.gitignore), env examples, lock files |
-| 8 | Data sources, cleaning rules, Rs/quintal, master name list, download dates | 2 | pending | — |
-| 9 | Four analytics levels, 7 EDA checks, supply signals, crop choice info, dashboard | 2, 10 | pending | — |
+| 8 | Data sources, cleaning rules, Rs/quintal, master name list, download dates | 2 | done | `ml-service/training/{fetch_prices,clean_prices,master_names,merge_weather}.py`, `test_cleaning.py` |
+| 9 | Four analytics levels, 7 EDA checks, supply signals, crop choice info, dashboard | 2, 10 | partial | `ml-service/notebooks/eda.ipynb`, `server/src/utils/signals.js`, `/api/prices/signals` (dashboard in Phase 3/10) |
 | 10 | ML forecasting (horizons 1–7, models, walk-forward, shock, SHAP) | 3 | pending | — |
 | 11 | Deep learning (LSTM, EfficientNetB0 leaf classifier, Grad-CAM, AI endpoints) | 3, 4 | pending | — |
 | 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | pending | — |
@@ -25,7 +25,7 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | pending | — |
 | 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | pending | — |
 | 18 | Database design (all 14 MongoDB collections and indexes) | 1 | done | 18 Mongoose models in `server/src/models/` |
-| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Auth routes + middleware in Phase 1 |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Auth, `/api/meta/crops`, `/api/prices/{history,compare,signals}`, `/api/admin/data/import`, `dailyDataJob.js` |
 | 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Landing shell + i18n in Phase 0 |
 | 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
 | 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
@@ -83,7 +83,7 @@ Status values: `done`, `partial`, `pending`, `future`.
 
 | Item | Phase | Status | Evidence |
 |------|-------|--------|----------|
-| Show past seasonal prices and arrival trends before sowing (info only) | 2, 3 | pending | — |
+| Show past seasonal prices and arrival trends before sowing (info only) | 2, 3 | done | `GET /api/prices/signals` returns `seasonalTrends` + info-only notice |
 | Alert when forecast differs from today's price by configurable %; measure correctness | 3 | pending | — |
 | Keep old model if retrained model performs worse | 3, 11 | pending | — |
 | Targets: pages < 3s on 4G, leaf result < 10s | 10 | pending | — |
