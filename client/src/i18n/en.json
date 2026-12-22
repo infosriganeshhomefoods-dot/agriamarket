@@ -223,5 +223,24 @@
     "notSubmittedNotice": "Your details are prepared. The application is not yet submitted.",
     "premiumFacts": "Under PMFBY guidelines, farmer premium share is generally capped at 2% (kharif), 1.5% (rabi), and 5% (annual commercial/horticultural). Confirm notified crops and deadlines on pmfby.gov.in.",
     "proceedPortal": "Proceed to Official PMFBY Portal"
+  },
+  "devices": {
+    "title": "IoT Field Sensor Devices",
+    "namePlaceholder": "Device name (e.g. Plot 1)",
+    "addBtn": "Add Device",
+    "keyOnceTitle": "Save this device key now (shown once):",
+    "loading": "Loading devices...",
+    "loadError": "Failed to load devices.",
+    "addError": "Failed to add device.",
+    "revokeError": "Failed to revoke device.",
+    "empty": "No IoT devices registered yet.",
+    "online": "Online",
+    "offline": "Offline",
+    "revoked": "Revoked",
+    "viewChart": "View Readings",
+    "revoke": "Revoke Key",
+    "chartTitle": "Sensor Time Series",
+    "noReadings": "No readings recorded yet.",
+    "latest": "Latest reading"
   }
 }

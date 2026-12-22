@@ -18,15 +18,15 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 9 | Four analytics levels, 7 EDA checks, supply signals, crop choice info, dashboard | 2, 10 | partial | `ml-service/notebooks/eda.ipynb`, `server/src/utils/signals.js`, `/api/prices/signals` (dashboard in Phase 3/10) |
 | 10 | ML forecasting (horizons 1–7, models, walk-forward, shock, SHAP) | 3 | done | `ml-service/app/{features,shock,routers/forecast}.py`, `training/train_price.py`, `test_forecast.py` |
 | 11 | Deep learning (LSTM, EfficientNetB0 leaf classifier, Grad-CAM, AI endpoints) | 3, 4 | done | `leaf_training_colab.ipynb`, `train_leaf.py`, `evaluate_leaf.py`, `app/routers/leaf.py`, `test_leaf.py` |
-| 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | partial | Soil OCR, rules engine, `/soil/ocr`, `/analyse`, `/api/health/soil*` (ESP32 IoT in Phase 9) |
+| 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | done | Soil OCR/rules + `esp32_node.ino`, `simulator.js`, `/api/iot/*`, `Devices.jsx` |
 | 13 | Global agricultural technologies info page (satellite/drones as future) | 7, 11 | done | `Preserve.jsx` global tech section (satellite/drones marked future) |
 | 14 | Harvest signs, preservation for 5 crops, store-or-sell, nearby 2dsphere storage | 7 | done | `storage.js`, `guidance.js`, `storage.test.js`, `Preserve.jsx`, `Storage.jsx` |
 | 15 | Direct selling workflow, match score, profit formula, verified contacts only | 6 | done | `formulas.js`, marketplace routes/tests, `Sell`, `Offers`, `Profit`, `Buyer*`, `AdminBuyers` |
 | 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | done | `insurance.js`, `Insurance.jsx`, `insurance.test.js`, `Insurance.test.jsx` |
 | 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | done | `client/src/utils/voice.js`, `Insurance.jsx`, `Preserve.jsx` |
 | 18 | Database design (all 14 MongoDB collections and indexes) | 1 | done | 18 Mongoose models in `server/src/models/` |
-| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added `/api/insurance/drafts*` |
-| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/insurance` page |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | done | All API routes from Section 6 (Phase 10 adds admin monitoring/audit) |
+| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/devices` page |
 | 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
 | 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
 | 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | pending | — |
@@ -52,7 +52,7 @@ Status values: `done`, `partial`, `pending`, `future`.
 | FR9 | Upload soil report, extract and confirm values | Should | 5 | done | `POST /api/health/soil/upload`, `POST /api/health/soil`, `Soil.jsx` |
 | FR10 | Prepare insurance summary and redirect to PMFBY | Should | 8 | done | `insurance.js`, `Insurance.jsx` |
 | FR11 | Telugu and English with voice | Should | 8 | done | `te.json`, `en.json`, `voice.js` |
-| FR12 | Accept IoT sensor readings | Could | 9 | pending | — |
+| FR12 | Accept IoT sensor readings | Could | 9 | done | `iot.js`, `esp32_node.ino`, `Devices.jsx` |
 
 ## 3. Acceptance Tests (T1–T20)
 
@@ -71,8 +71,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | T11 | Phone stays hidden until offer acceptance | 6, 10 | done | `server/tests/marketplace.test.js` |
 | T12 | Accepted offer cannot be accepted twice (409) | 6, 10 | done | `server/tests/marketplace.test.js` |
 | T13 | Profit matches manual calculation | 6, 10 | done | `server/tests/marketplace.test.js`, `Profit.test.jsx` |
-| T14 | Wrong device key gives 401 | 9, 10 | pending | — |
-| T15 | Out-of-range sensor value gives 400 | 9, 10 | pending | — |
+| T14 | Wrong device key gives 401 | 9, 10 | done | `server/tests/iot.test.js` |
+| T15 | Out-of-range sensor value gives 400 | 9, 10 | done | `server/tests/iot.test.js` |
 | T16 | Insurance with missing area shows field error | 8, 10 | done | `server/tests/insurance.test.js`, `client/src/pages/Insurance.test.jsx` |
 | T17 | Voice unsupported browser still allows typing | 8, 10 | done | `client/src/pages/Insurance.test.jsx` |
 | T18 | ML service down shows clear message (503) | 3, 10 | done | `server/tests/forecast.test.js` |
