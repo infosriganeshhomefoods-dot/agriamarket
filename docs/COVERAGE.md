@@ -1,0 +1,89 @@
+# AgriMarket Intelligence AI — Feature & Report Coverage Tracker
+
+This file tracks every chapter of the project report (Chapters 1–29), Functional Requirements (FR1–FR12), Acceptance Tests (T1–T20), and Section 15 requirements.
+Status values: `done`, `partial`, `pending`, `future`.
+
+## 1. Report Chapters (Ch 1–29)
+
+| Ch | Item | Phase | Status | Evidence |
+|----|------|-------|--------|----------|
+| 1 | Abstract | 0, 11 | partial | [docs/overview.md](overview.md), [README.md](../README.md) |
+| 2 | Introduction, v1 scope & out-of-scope limits, user roles | 0, 11 | partial | [docs/overview.md](overview.md) |
+| 3 | Literature review (only report's studies) | 11 | pending | — |
+| 4 | Problem statement, objectives, existing vs proposed system, advantages | 0, 11 | partial | [docs/overview.md](overview.md) |
+| 5 | Feasibility & requirements (FR1–FR12, non-functional targets) | 0–10 | partial | Tracked in Section 2 below |
+| 6 | System architecture, 8 modules, data flow, use cases, sequence diagram | 0 | done | [docs/architecture.md](architecture.md) |
+| 7 | Setup, folder structure, env examples, Git workflow | 0 | done | [.gitignore](../.gitignore), env examples, lock files |
+| 8 | Data sources, cleaning rules, Rs/quintal, master name list, download dates | 2 | pending | — |
+| 9 | Four analytics levels, 7 EDA checks, supply signals, crop choice info, dashboard | 2, 10 | pending | — |
+| 10 | ML forecasting (horizons 1–7, models, walk-forward, shock, SHAP) | 3 | pending | — |
+| 11 | Deep learning (LSTM, EfficientNetB0 leaf classifier, Grad-CAM, AI endpoints) | 3, 4 | pending | — |
+| 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | pending | — |
+| 13 | Global agricultural technologies info page (satellite/drones as future) | 7, 11 | pending | — |
+| 14 | Harvest signs, preservation for 5 crops, store-or-sell, nearby 2dsphere storage | 7 | pending | — |
+| 15 | Direct selling workflow, match score, profit formula, verified contacts only | 6 | pending | — |
+| 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | pending | — |
+| 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | pending | — |
+| 18 | Database design (all 14 MongoDB collections and indexes) | 1 | pending | — |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | `GET /api/health` in Phase 0 |
+| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Landing shell + i18n in Phase 0 |
+| 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
+| 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
+| 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | pending | — |
+| 24 | 16-week implementation plan & team roles | 0 | done | [docs/plan.md](plan.md) |
+| 25 | Results (filled only from real runs, with data period, crops, markets, screenshots) | 3, 4, 11 | pending | — |
+| 26 | Limitations, future scope & conclusion | 11 | pending | — |
+| 27 | Demo order & viva questions | 11 | pending | — |
+| 28 | References (only report references) | 11 | pending | — |
+| 29 | Feature coverage checklist cross-check | 11 | pending | — |
+
+## 2. Functional Requirements (FR1–FR12)
+
+| ID | Requirement | Priority | Phase | Status | Evidence |
+|----|-------------|----------|-------|--------|----------|
+| FR1 | Register and log in with role (farmer, buyer, admin) | Must | 1 | pending | — |
+| FR2 | Show price history and 7-day forecast with range | Must | 3 | pending | — |
+| FR3 | Alert on unusual price movement | Must | 3 | pending | — |
+| FR4 | List produce and receive buyer offers | Must | 6 | pending | — |
+| FR5 | Verify buyers before showing them as trusted | Must | 6 | pending | — |
+| FR6 | Compare net profit across selling options | Must | 6 | pending | — |
+| FR7 | Show nearby storage facilities | Should | 7 | pending | — |
+| FR8 | Screen leaf image and report confidence | Must | 4 | pending | — |
+| FR9 | Upload soil report, extract and confirm values | Should | 5 | pending | — |
+| FR10 | Prepare insurance summary and redirect to PMFBY | Should | 8 | pending | — |
+| FR11 | Telugu and English with voice | Should | 8 | partial | `te.json`/`en.json` shell in Phase 0 |
+| FR12 | Accept IoT sensor readings | Could | 9 | pending | — |
+
+## 3. Acceptance Tests (T1–T20)
+
+| ID | Test Case | Phase | Status | Evidence |
+|----|-----------|-------|--------|----------|
+| T1 | Invalid phone is rejected (400) | 1, 10 | pending | — |
+| T2 | Wrong password gives generic error (401) | 1, 10 | pending | — |
+| T3 | Public registration cannot create an admin | 1, 10 | pending | — |
+| T4 | Unsupported crop shows not available | 3, 10 | pending | — |
+| T5 | PDF uploaded as leaf image is rejected (400) | 4, 10 | pending | — |
+| T6 | Non-leaf photo gives uncertain or unsupported | 4, 10 | pending | — |
+| T7 | 3-year-old soil report shows re-test warning | 5, 10 | pending | — |
+| T8 | OCR values are not used until confirmed | 5, 10 | pending | — |
+| T9 | Unverified buyer cannot post a requirement (403) | 6, 10 | pending | — |
+| T10 | Farmer cannot read another farmer's record (403) | 1, 6, 10 | pending | — |
+| T11 | Phone stays hidden until offer acceptance | 6, 10 | pending | — |
+| T12 | Accepted offer cannot be accepted twice (409) | 6, 10 | pending | — |
+| T13 | Profit matches manual calculation | 6, 10 | pending | — |
+| T14 | Wrong device key gives 401 | 9, 10 | pending | — |
+| T15 | Out-of-range sensor value gives 400 | 9, 10 | pending | — |
+| T16 | Insurance with missing area shows field error | 8, 10 | pending | — |
+| T17 | Voice unsupported browser still allows typing | 8, 10 | pending | — |
+| T18 | ML service down shows clear message (503) | 3, 10 | pending | — |
+| T19 | Telugu and English both display correctly | 0, 10 | partial | Landing i18n test in Phase 0 |
+| T20 | Pages work at 360 px width | 0, 10 | pending | — |
+
+## 4. Section 15 Additional Requirements
+
+| Item | Phase | Status | Evidence |
+|------|-------|--------|----------|
+| Show past seasonal prices and arrival trends before sowing (info only) | 2, 3 | pending | — |
+| Alert when forecast differs from today's price by configurable %; measure correctness | 3 | pending | — |
+| Keep old model if retrained model performs worse | 3, 11 | pending | — |
+| Targets: pages < 3s on 4G, leaf result < 10s | 10 | pending | — |

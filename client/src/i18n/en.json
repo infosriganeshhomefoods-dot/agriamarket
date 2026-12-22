@@ -1,0 +1,20 @@
+{
+  "appTitle": "AgriMarket Intelligence AI",
+  "appSubtitle": "7-day price forecast, direct selling, profit comparison, storage, and crop health support for farmers",
+  "languageLabel": "Language",
+  "login": "Login",
+  "register": "Register",
+  "retry": "Retry",
+  "loadingStatus": "Checking service status...",
+  "serviceOnline": "Server is ready",
+  "serviceError": "Could not reach server",
+  "features": {
+    "forecast": "7-day mandi price forecast",
+    "sell": "Direct selling to verified buyers",
+    "profit": "Net income and profit comparison",
+    "health": "Leaf image and soil test analysis",
+    "insurance": "PMFBY crop insurance preparation"
+  },
+  "notFound": "Page not found",
+  "backHome": "Go home"
+}

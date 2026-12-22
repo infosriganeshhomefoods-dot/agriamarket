@@ -1,0 +1,26 @@
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import Landing from './pages/Landing.jsx';
+
+function NotFound() {
+  const { t } = useTranslation();
+  return (
+    <main className="container">
+      <section className="card">
+        <h1>{t('notFound')}</h1>
+        <Link to="/" className="btn btn-primary">{t('backHome')}</Link>
+      </section>
+    </main>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Landing />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}

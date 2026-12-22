@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Python
+.venv/
+ml-service/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment files (never commit secrets)
+.env
+*.env
+!.env.example
+!client/.env.example
+!server/.env.example
+!ml-service/.env.example
+
+# Data & trained model binaries
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+ml-service/models/*.keras
+ml-service/models/*.h5
+ml-service/models/*.joblib
+ml-service/models/*.pkl
+
+# Build outputs & logs
+client/dist/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
