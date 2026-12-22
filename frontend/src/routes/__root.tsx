@@ -3,6 +3,7 @@ import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
 import { Toaster } from '@/components/ui/sonner'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { NotFoundPage } from '@/components/error-pages'
+import { AiChatbot } from '@/components/site/AiChatbot'
 import { DashboardSidebar, SiteFooter, SiteHeader } from '@/components/site/shell'
 import { AuthProvider } from '@/lib/auth'
 import { LangSync } from '@/lib/i18n'
@@ -76,6 +77,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
               <div className="min-w-0">{children}</div>
             </div>
             <SiteFooter />
+            <AiChatbot />
           </TooltipProvider>
         </AuthProvider>
         <Toaster />

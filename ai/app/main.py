@@ -1,12 +1,13 @@
 from fastapi import FastAPI, Depends
 from app.security import API_KEY, verify_api_key
-from app.routers import agents, forecast, health
+from app.routers import agents, chatbot, forecast, health
 
 app = FastAPI(title="AgriMarket ML Service", version="1.0.0")
 
 app.include_router(forecast.router)
 app.include_router(health.router)
 app.include_router(agents.router)
+app.include_router(chatbot.router)
 
 
 @app.get("/health")

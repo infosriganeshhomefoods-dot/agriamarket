@@ -25,4 +25,17 @@ router.post('/ai/run', async (req, res, next) => {
   }
 });
 
+router.post('/ai/chat', async (req, res, next) => {
+  try {
+    const data = await callMl('/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(req.body),
+    });
+    return res.json(data);
+  } catch (err) {
+    return next(err);
+  }
+});
+
 module.exports = router;
