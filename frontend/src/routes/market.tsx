@@ -34,6 +34,7 @@ import {
   weekday,
 } from '@/lib/format'
 import { useLang, type Text } from '@/lib/i18n'
+import { useLiveMarketData } from '@/lib/useLiveMarketData'
 import { s, signalText } from '@/lib/strings'
 import { cn } from '@/lib/utils'
 
@@ -58,6 +59,8 @@ function MarketPage() {
   const market =
     crop.markets.find((m) => m.id === search.mandi) ?? crop.markets[0]
   const quantity = parseQuantity(quantityText)
+  const live = useLiveMarketData(crop.id)
+  const latestWeather = live.weather[0]
 
   const show = (next: MarketSearch) =>
     void navigate({ to: '/market', search: next, resetScroll: false })
@@ -65,6 +68,21 @@ function MarketPage() {
   return (
     <>
       <SampleNotice />
+      {live.connected && (
+        <div className="border-b bg-emerald-50 px-4 py-2 text-xs text-emerald-950 sm:px-6">
+          <div className="mx-auto flex max-w-content flex-wrap items-center justify-between gap-2">
+            <span>
+              <strong>Live Dataset Feed (MongoDB Atlas):</strong> {live.prices.length} price rows for {crop.id}
+              {live.prices[0] ? ` · Latest: ${live.prices[0].market} ${rupees(live.prices[0].modalPrice)} (${live.prices[0].source})` : ''}
+            </span>
+            {latestWeather && (
+              <span>
+                <strong>Open-Meteo ({latestWeather.district}):</strong> {latestWeather.tempMin}–{latestWeather.tempMax}°C · Rain {latestWeather.rainfallMm} mm
+              </span>
+            )}
+          </div>
+        </div>
+      )}
       <main className="mx-auto max-w-content px-4 py-8 sm:px-6 lg:py-12">
         <h1 className="title-lg">{t(s.marketTitle)}</h1>
 

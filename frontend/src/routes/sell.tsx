@@ -37,7 +37,9 @@ import {
   todayPrice,
 } from '@/lib/decisions'
 import { count, longDate, rupees } from '@/lib/format'
+import { useAuth } from '@/lib/auth'
 import { useLang, type Text } from '@/lib/i18n'
+import { useLiveMarketData } from '@/lib/useLiveMarketData'
 import { s } from '@/lib/strings'
 import { cn } from '@/lib/utils'
 
@@ -58,6 +60,9 @@ const DIRECT_PACKING_PER_QUINTAL = 40
 function SellPage() {
   const { t } = useLang()
   const search = Route.useSearch()
+  const { user, apiFetch } = useAuth()
+  const live = useLiveMarketData(search.crop ?? 'chilli')
+  const [listingSaved, setListingSaved] = useState(false)
   const navigate = useNavigate()
   const [quantityText, setQuantityText] = useState('20')
   const [chosen, setChosen] = useState<string | null>(null)
@@ -85,6 +90,38 @@ function SellPage() {
   return (
     <>
       <SampleNotice />
+      {live.connected && (
+        <div className="border-b bg-emerald-50 px-4 py-2 text-xs text-emerald-950 sm:px-6">
+          <div className="mx-auto flex max-w-content flex-wrap items-center justify-between gap-2">
+            <span>
+              <strong>Live Marketplace Feed (MongoDB Atlas):</strong> {live.prices.length} dataset price rows · {live.requirements.length} verified buyer requirements
+            </span>
+            {user?.role === 'farmer' && (
+              <button
+                type="button"
+                disabled={listingSaved}
+                onClick={async () => {
+                  const cid = search.crop ?? 'chilli'
+                  const m = crops[cid].markets[0]
+                  await apiFetch('/listings', {
+                    method: 'POST',
+                    body: JSON.stringify({
+                      crop: cid,
+                      quantity: 20,
+                      expectedPrice: todayPrice(m),
+                    }),
+                  })
+                  setListingSaved(true)
+                  toast.success('Listing saved to MongoDB Atlas')
+                }}
+                className="rounded bg-emerald-700 px-2.5 py-1 font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
+              >
+                {listingSaved ? 'Listing Saved in Atlas' : 'Publish 20q Listing to Atlas'}
+              </button>
+            )}
+          </div>
+        </div>
+      )}
       <main className="mx-auto max-w-content px-4 py-8 sm:px-6 lg:py-12">
         <h1 className="title-lg">{t(s.sellTitle)}</h1>
         <p className="mt-2 text-lg text-muted-foreground">{t(s.sellBody)}</p>
