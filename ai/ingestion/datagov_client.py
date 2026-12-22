@@ -14,6 +14,23 @@ class DataGovAuthError(RuntimeError):
     """Raised when DATA_GOV_API_KEY is missing."""
 
 
+def _load_env_key(key_name: str) -> str:
+    val = os.getenv(key_name, "").strip()
+    if val:
+        return val
+    ai_root = Path(__file__).resolve().parents[1]
+    for env_path in (ai_root / ".env", ai_root.parent / "backend" / ".env"):
+        if env_path.exists():
+            for line in env_path.read_text(encoding="utf-8").splitlines():
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                k, v = line.split("=", 1)
+                if k.strip() == key_name and v.strip():
+                    return v.strip().strip('"').strip("'")
+    return ""
+
+
 class DataGovClient:
     BASE_URL = "https://api.data.gov.in/resource"
 
@@ -24,7 +41,7 @@ class DataGovClient:
         max_retries: int = 3,
         rate_limit_sec: float = 0.25,
     ):
-        self.api_key = api_key if api_key is not None else os.getenv("DATA_GOV_API_KEY", "").strip()
+        self.api_key = api_key if api_key is not None else _load_env_key("DATA_GOV_API_KEY")
         self.timeout_sec = timeout_sec
         self.max_retries = max_retries
         self.rate_limit_sec = rate_limit_sec
@@ -110,6 +127,10 @@ class DataGovClient:
                 all_records.append(
                     {
                         **r,
+                        "source_name": "data.gov.in",
+                        "source_resource_id": resource_id,
+                        "source_url": f"{self.BASE_URL}/{resource_id}",
+                        "fetched_at": retrieved_at,
                         "_source": "data.gov.in",
                         "_resource_id": resource_id,
                         "_retrieved_at": retrieved_at,

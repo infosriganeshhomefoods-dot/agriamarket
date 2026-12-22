@@ -13,6 +13,12 @@ def test_datagov_reports_missing_key_blocker(tmp_path: Path, monkeypatch):
     assert res["records_fetched"] == 0
 
 
+def test_datagov_loads_key_without_hardcoding(monkeypatch):
+    monkeypatch.setenv("DATA_GOV_API_KEY", "dummy-test-key-not-real")
+    client = DataGovClient()
+    assert client.has_credentials() is True
+
+
 def test_agmarknet_csv_loader_preserves_official_tag(tmp_path: Path):
     csv_file = tmp_path / "ap_chilli.csv"
     csv_file.write_text(
