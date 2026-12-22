@@ -1,11 +1,11 @@
-import { useState, type FormEvent } from 'react'
+import { useEffect, useState, type FormEvent } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { ShieldCheck } from 'lucide-react'
+import { Activity, RefreshCw, ShieldCheck } from 'lucide-react'
 import { SampleNotice } from '@/components/site/shell'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
-import { useAuth } from '@/lib/auth'
+import { API_BASE, useAuth } from '@/lib/auth'
 import { useLang } from '@/lib/i18n'
 
 export const Route = createFileRoute('/admin')({
@@ -22,6 +22,45 @@ function AdminPortalPage() {
   const [unit, setUnit] = useState('pH')
   const [source, setSource] = useState('ICAR / ANGRAU Soil Guidelines')
   const [msg, setMsg] = useState<string | null>(null)
+  const [live, setLive] = useState<{
+    checkedAt: string
+    backend: string
+    aiService: string
+    counts: Record<string, number>
+  } | null>(null)
+
+  useEffect(() => {
+    let active = true
+    const poll = async () => {
+      try {
+        const res = await fetch(`${API_BASE}/monitoring/live`)
+        if (res.ok && active) setLive((await res.json()) as typeof live)
+      } catch {
+        // offline
+      }
+    }
+    void poll()
+    const timer = setInterval(() => void poll(), 15000)
+    return () => {
+      active = false
+      clearInterval(timer)
+    }
+  }, [])
+
+  const syncLiveNow = async () => {
+    setMsg(null)
+    try {
+      const res = await apiFetch<{ weather: { synced: number }; prices: { synced: number; skipped?: boolean } }>(
+        '/admin/data/sync-live',
+        { method: 'POST' },
+      )
+      setMsg(
+        `Live sync complete: ${res.weather.synced} Open-Meteo weather rows, ${res.prices.synced} AGMARKNET price rows.`,
+      )
+    } catch (err) {
+      setMsg(err instanceof Error ? err.message : 'Admin login required for live sync')
+    }
+  }
 
   const saveRule = async (e: FormEvent) => {
     e.preventDefault()
@@ -104,19 +143,33 @@ function AdminPortalPage() {
           </form>
 
           <section className="rounded-md border bg-card p-6">
-            <h2 className="text-lg font-bold">{t({ en: 'System Monitoring & Audit Summary', te: 'సిస్టమ్ పర్యవేక్షణ & ఆడిట్' })}</h2>
-            <dl className="mt-4 space-y-3 text-sm">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="flex items-center gap-2 text-lg font-bold">
+                <Activity className="size-5 text-primary" />
+                {t({ en: 'Real-Time System Monitoring (15s Poll)', te: 'రియల్-టైమ్ సిస్టమ్ పర్యవేక్షణ' })}
+              </h2>
+              <Button type="button" size="sm" variant="outline" onClick={syncLiveNow}>
+                <RefreshCw className="size-3.5" /> Sync Live Data
+              </Button>
+            </div>
+            <dl className="mt-4 space-y-2.5 text-sm">
               <div className="flex justify-between border-b pb-2">
-                <dt className="text-muted-foreground">ML Forecasting Service</dt>
-                <dd className="font-semibold">FastAPI + IsolationForest (x-api-key protected)</dd>
+                <dt className="text-muted-foreground">Backend &amp; MongoDB Atlas</dt>
+                <dd className="font-semibold uppercase">{live ? live.backend : 'offline'}</dd>
               </div>
               <div className="flex justify-between border-b pb-2">
-                <dt className="text-muted-foreground">JWT & Password Security</dt>
-                <dd className="font-semibold">HS256 (1h) · bcrypt cost 12 · in-memory token</dd>
+                <dt className="text-muted-foreground">AI / FastAPI Service</dt>
+                <dd className="font-semibold uppercase">{live ? live.aiService : 'offline'}</dd>
+              </div>
+              <div className="flex justify-between border-b pb-2">
+                <dt className="text-muted-foreground">Price / Weather / IoT Readings</dt>
+                <dd className="font-semibold tabular-nums">
+                  {live ? `${live.counts.prices} / ${live.counts.weather} / ${live.counts.readings}` : 'Start backend'}
+                </dd>
               </div>
               <div className="flex justify-between">
-                <dt className="text-muted-foreground">Buyer & Content Actions</dt>
-                <dd className="font-semibold">Logged to AuditLog collection</dd>
+                <dt className="text-muted-foreground">Last Telemetry Poll</dt>
+                <dd className="font-semibold">{live ? new Date(live.checkedAt).toLocaleTimeString() : '—'}</dd>
               </div>
             </dl>
           </section>

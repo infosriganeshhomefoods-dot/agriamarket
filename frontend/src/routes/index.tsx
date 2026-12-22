@@ -1,9 +1,11 @@
+import { useEffect, useState } from 'react'
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { ArrowRight } from 'lucide-react'
+import { Activity, ArrowRight } from 'lucide-react'
 import { cropPhoto } from '@/components/site/controls'
 import { Ledger } from '@/components/site/ledger'
 import { Button } from '@/components/ui/button'
 import { CROP_IDS, crops, workedExample } from '@/data/fixtures'
+import { API_BASE } from '@/lib/auth'
 import { todayPrice } from '@/lib/decisions'
 import { rupees } from '@/lib/format'
 import { useLang } from '@/lib/i18n'
@@ -14,14 +16,90 @@ export const Route = createFileRoute('/')({
   component: Home,
 })
 
+type LiveMonitor = {
+  checkedAt: string
+  backend: string
+  aiService: string
+  counts: { prices: number; weather: number; listings: number; readings: number }
+  latestWeather: Array<{ district: string; tempMin: number; tempMax: number; rainfallMm: number }>
+}
+
 function Home() {
+  const [live, setLive] = useState<LiveMonitor | null>(null)
+
+  useEffect(() => {
+    let active = true
+    const poll = async () => {
+      try {
+        const res = await fetch(`${API_BASE}/monitoring/live`)
+        if (res.ok && active) {
+          setLive((await res.json()) as LiveMonitor)
+        }
+      } catch {
+        // Keep UI usable when backend is stopped
+      }
+    }
+    void poll()
+    const timer = setInterval(() => void poll(), 15000)
+    return () => {
+      active = false
+      clearInterval(timer)
+    }
+  }, [])
+
   return (
     <main>
       <Hero />
+      <LiveMonitoringStrip live={live} />
       <CropStrip />
       <WorkedExample />
       <Journey />
     </main>
+  )
+}
+
+function LiveMonitoringStrip({ live }: { live: LiveMonitor | null }) {
+  return (
+    <section className="border-b bg-card px-4 py-5 sm:px-6">
+      <div className="mx-auto max-w-content">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-primary">
+            <Activity className="size-4" />
+            Real-Time System &amp; Dataset Monitoring (Auto-Refresh 15s)
+          </h2>
+          <span className="text-xs text-muted-foreground">
+            {live ? `Last synced: ${new Date(live.checkedAt).toLocaleTimeString()}` : 'Offline DEMO mode (start backend on :5000 for live telemetry)'}
+          </span>
+        </div>
+        <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="rounded-md bg-emerald-600 p-3.5 text-white">
+            <p className="text-[11px] font-semibold uppercase text-white/85">MongoDB Price Rows</p>
+            <p className="mt-0.5 text-2xl font-bold tabular-nums">{live ? live.counts.prices : 'DEMO'}</p>
+          </div>
+          <div className="rounded-md bg-amber-600 p-3.5 text-white">
+            <p className="text-[11px] font-semibold uppercase text-white/85">Open-Meteo Weather Rows</p>
+            <p className="mt-0.5 text-2xl font-bold tabular-nums">{live ? live.counts.weather : 'DEMO'}</p>
+          </div>
+          <div className="rounded-md bg-teal-600 p-3.5 text-white">
+            <p className="text-[11px] font-semibold uppercase text-white/85">Active Farmer Listings</p>
+            <p className="mt-0.5 text-2xl font-bold tabular-nums">{live ? live.counts.listings : '0'}</p>
+          </div>
+          <div className="rounded-md bg-pink-600 p-3.5 text-white">
+            <p className="text-[11px] font-semibold uppercase text-white/85">AI Engine Status</p>
+            <p className="mt-0.5 text-2xl font-bold uppercase">{live ? live.aiService : 'offline'}</p>
+          </div>
+        </div>
+        {live && live.latestWeather.length > 0 && (
+          <div className="mt-3 flex flex-wrap gap-2 text-xs">
+            {live.latestWeather.slice(0, 5).map((w) => (
+              <span key={w.district} className="rounded border bg-secondary/50 px-2.5 py-1">
+                <strong>{w.district}:</strong> {w.tempMin}–{w.tempMax}°C · Rain {w.rainfallMm}mm
+              </span>
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
   )
 }
 
