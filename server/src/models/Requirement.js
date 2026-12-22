@@ -1,4 +1,4 @@
-import mongoose from 'mongoose';
+const mongoose = require('mongoose');
 
 const requirementSchema = new mongoose.Schema(
   {
@@ -8,11 +8,11 @@ const requirementSchema = new mongoose.Schema(
     price: { type: Number, required: true, min: 0.01 },
     qualityNotes: { type: String, trim: true },
     validTill: { type: Date, required: true },
-    status: { type: String, enum: ['open', 'closed'], default: 'open' }
+    status: { type: String, enum: ['open', 'closed'], default: 'open' },
   },
   { timestamps: true }
 );
 
-requirementSchema.index({ crop: 1, validTill: 1 });
+requirementSchema.index({ crop: 1, status: 1, validTill: 1 });
 
-export default mongoose.model('Requirement', requirementSchema);
+module.exports = mongoose.model('Requirement', requirementSchema);

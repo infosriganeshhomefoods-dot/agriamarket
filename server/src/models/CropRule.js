@@ -1,4 +1,4 @@
-import mongoose from 'mongoose';
+const mongoose = require('mongoose');
 
 const cropRuleSchema = new mongoose.Schema(
   {
@@ -8,11 +8,11 @@ const cropRuleSchema = new mongoose.Schema(
     high: { type: Number, required: true },
     unit: { type: String, required: true, trim: true },
     source: { type: String, required: true, trim: true },
-    reviewedBy: { type: String, trim: true }
+    reviewedBy: { type: String, trim: true },
   },
   { timestamps: true }
 );
 
 cropRuleSchema.index({ crop: 1, parameter: 1 }, { unique: true });
 
-export default mongoose.model('CropRule', cropRuleSchema);
+module.exports = mongoose.model('CropRule', cropRuleSchema);

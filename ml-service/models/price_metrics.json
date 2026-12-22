@@ -1,0 +1,20 @@
+{
+  "crop": "chilli",
+  "dataset_label": "DEMO",
+  "walk_forward_steps": 5,
+  "models": {
+    "naive_last_value": {
+      "mae": 50.0,
+      "rmse": 50.0
+    },
+    "random_forest": {
+      "mae": 83.0,
+      "rmse": 83.34
+    },
+    "gradient_boosting_quantile": {
+      "mae": 64.69,
+      "rmse": 69.46,
+      "interval_coverage": 0.0
+    }
+  }
+}

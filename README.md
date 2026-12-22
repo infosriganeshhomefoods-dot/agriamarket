@@ -1,27 +1,52 @@
 # AgriMarket Intelligence AI
 
-Bilingual (Telugu & English) smart-agriculture platform for 7-day crop price forecasting, direct farmer-to-industry selling, profit comparison, preservation/storage guidance, leaf & soil health screening, PMFBY crop insurance preparation, and optional ESP32 IoT field monitoring.
+Bilingual (**Telugu & English**) MERN + Machine Learning + Power BI Data Analytics + IoT platform for crop price forecasting, direct farmer-to-industry selling, post-harvest preservation, crop health screening, and PMFBY insurance preparation.
 
-## Structure
-- `client/` — React + Vite + React Router + Recharts + i18next
-- `server/` — Node.js + Express + Mongoose + Zod + JWT
-- `ml-service/` — Python + FastAPI + scikit-learn + XGBoost + LightGBM + SHAP + Tesseract
-- `iot/esp32_node/` — ESP32 Arduino sketch & `DEMO` simulator
-- `data/` — Raw and cleaned datasets (not committed to Git)
-- `docs/` — Complete documentation & [COVERAGE.md](docs/COVERAGE.md)
+## Project Folder Structure
 
-## Local Setup
-1. **Server**: `cd server && cp .env.example .env && npm install && npm run dev` (seed admin: `npm run seed:admin`).
-2. **ML Service**: `cd ml-service && cp .env.example .env && .venv\Scripts\activate && uvicorn app.main:app --reload --port 8000`.
-3. **Client**: `cd client && cp .env.example .env && npm install && npm run dev`.
+```
+project/
+├── agriamarket/              # Frontend (React, TypeScript, Vite, Tailwind, TanStack Router)
+│   ├── src/routes/           # /, /market, /sell, /health, /storage, /insurance, /analytics, /buyer, /admin, /login, /register, /settings
+│   ├── src/lib/              # auth.tsx (in-memory JWT), decisions.ts, i18n.ts, speech.ts
+│   └── docs/POWERBI_GUIDE.md
+├── server/                   # Backend (Node.js, Express, Mongoose, MongoDB Atlas, JWT, bcrypt, Zod, Helmet)
+│   ├── src/models/           # 18 Mongoose schemas (User, Buyer, Price, Forecast, Listing, Offer, Storage, Guidance, CropRule, SoilReport, Diagnosis, InsuranceDraft, Device, Reading, Report, AuditLog, Weather, Requirement)
+│   ├── src/routes/           # auth, prices, marketplace, storage, healthCheck, insurance, iot, admin
+│   ├── src/middleware/       # JWT auth, role/ownership checks, rate limits, error handler
+│   └── tests/                # Jest + Supertest + mongodb-memory-server acceptance tests
+├── ml-service/               # Machine Learning & OCR (Python, FastAPI, scikit-learn, pandas, Pillow)
+│   ├── app/routers/          # /forecast, /shock (Isolation Forest), /leaf, /soil/ocr, /analyse
+│   └── tests/                # pytest test suite
+├── powerbi/                  # Data Analytics & Microsoft Power BI
+│   ├── agrimarket_powerbi_sample.csv
+│   ├── measures.dax
+│   └── README.md
+├── iot/esp32_node/           # ESP32 Arduino sketch (moisture, temp, humidity, optional pH)
+└── render.yaml               # Render deployment blueprint (server + ml-service)
+```
 
-## Handover Status (Complete, Incomplete & Demo-Only)
-- **Complete**: Auth/RBAC & 18 Mongoose models, data cleaning/weather merge/EDA notebook, ML forecasting/shock/SHAP pipeline, Leaf API & Colab training notebook, Soil OCR/rules & admin rules, Marketplace/buyer verification/matching/offers/profit calculator, Preservation/storage `2dsphere`/store-or-sell, PMFBY insurance preparation + Telugu/English Web Speech voice, IoT device/readings API + ESP32 sketch, Admin monitoring/audit, CI/Netlify/Render configs, and all automated unit/API/UI tests.
-- **Incomplete (Requires External Data/Deployment/Field Work)**: Training production `.joblib` and `leaf.keras` models on full real AGMARKNET & field-photo datasets; live OWASP ZAP scan, Atlas backup/restore drill, 4G latency benchmark, and 5-farmer live Telugu usability testing.
-- **Demo-Only**: Synthetic `DEMO` price fixtures used in automated tests; `iot/esp32_node/simulator.js` for testing IoT readings without physical ESP32 hardware.
+## Local Development
 
-## Documentation Index
-- [API Reference](docs/API.md) | [Deployment Guide](docs/DEPLOYMENT.md) | [Security & Testing](docs/SECURITY_AND_TESTING.md)
-- [User Manual (EN)](docs/USER_MANUAL_EN.md) | [User Manual (TE)](docs/USER_MANUAL_TE.md)
-- [Architecture](docs/architecture.md) | [Model Cards](docs/MODEL_CARDS.md) | [Demo & Viva](docs/demo_and_viva.md)
-- [Coverage Tracker](docs/COVERAGE.md)
+1. **Frontend (`agriamarket/`)** — `http://localhost:3000`
+   ```bash
+   cd agriamarket
+   npx vite dev --port 3000
+   ```
+2. **Backend (`server/`)** — `http://localhost:5000`
+   ```bash
+   cd server
+   cp .env.example .env   # add MONGODB_URI & secrets
+   npm run seed           # creates initial admin user
+   npm start
+   ```
+3. **ML Service (`ml-service/`)** — `http://127.0.0.1:8000`
+   ```bash
+   cd ml-service
+   python -m uvicorn app.main:app --port 8000
+   ```
+
+## Verification Commands
+- Frontend: `cd agriamarket && npx tsc --noEmit && npx eslint . && npx vitest run`
+- Backend: `cd server && npm test`
+- ML Service: `cd ml-service && python -m pytest`

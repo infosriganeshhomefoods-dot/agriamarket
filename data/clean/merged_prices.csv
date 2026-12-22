@@ -1,0 +1,21 @@
+date,state,district,market,commodity,variety,minPrice,maxPrice,modalPrice,arrivals,source,rainfallMm,tempMin,tempMax
+2026-12-01,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14200,15400,14800,1150,DEMO,0.0,21.0,31.0
+2026-12-02,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14300,15500,14900,1180,DEMO,0.0,21.2,31.2
+2026-12-03,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14400,15600,15000,1200,DEMO,1.5,20.8,30.5
+2026-12-04,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14350,15550,14950,1210,DEMO,0.0,21.0,31.0
+2026-12-05,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14500,15700,15100,1190,DEMO,0.0,20.5,30.8
+2026-12-06,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14600,15800,15200,1140,DEMO,0.0,20.6,31.1
+2026-12-07,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14650,15850,15250,1120,DEMO,0.0,20.9,31.4
+2026-12-08,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14700,15900,15300,1100,DEMO,2.2,20.2,30.0
+2026-12-09,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14800,16000,15400,1080,DEMO,0.0,20.5,30.9
+2026-12-10,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14850,16050,15450,1090,DEMO,0.0,20.7,31.0
+2026-12-11,Andhra Pradesh,Guntur,Guntur,chilli,Teja,14900,16100,15500,1070,DEMO,0.0,20.8,31.2
+2026-12-12,Andhra Pradesh,Guntur,Guntur,chilli,Teja,15000,16200,15550,1050,DEMO,0.0,21.0,31.5
+2026-12-13,Andhra Pradesh,Guntur,Guntur,chilli,Teja,15050,16250,15600,1040,DEMO,0.0,21.1,31.3
+2026-12-14,Andhra Pradesh,Guntur,Guntur,chilli,Teja,15100,16300,15650,1030,DEMO,0.0,20.9,31.1
+2026-12-15,Andhra Pradesh,Guntur,Guntur,chilli,Teja,15150,16350,15700,1010,DEMO,0.0,20.7,31.0
+2026-12-16,Andhra Pradesh,Guntur,Guntur,chilli,Teja,15200,16400,15750,1000,DEMO,0.0,20.6,30.8
+2026-12-17,Andhra Pradesh,Annamayya,Madanapalle,tomato,Local,1900,2400,2100,3400,DEMO,4.5,18.0,27.5
+2026-12-17,Andhra Pradesh,Kurnool,Kurnool,onion,Red,2700,3300,3050,1550,DEMO,0.0,19.5,30.2
+2026-12-17,Andhra Pradesh,Nellore,Nellore,paddy,BPT,2200,2450,2350,2150,DEMO,1.0,21.5,30.5
+2026-12-17,Telangana,Nizamabad,Nizamabad,maize,Yellow,2050,2300,2210,1380,DEMO,0.0,17.5,29.5

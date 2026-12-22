@@ -1,13 +1,8 @@
-import { Router } from 'express';
+const express = require('express');
+const router = express.Router();
 
-const router = Router();
-
-router.get('/', (req, res) => {
-  res.json({
-    status: 'ok',
-    service: 'server',
-    timestamp: new Date().toISOString()
-  });
+router.get('/health', (_req, res) => {
+  res.json({ status: 'ok', service: 'agrimarket-server' });
 });
 
-export default router;
+module.exports = router;

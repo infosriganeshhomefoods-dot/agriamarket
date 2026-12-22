@@ -1,17 +1,25 @@
-# Deployment & Monitoring Guide (Chapter 23)
+# Deployment Guide (MongoDB Atlas + Render + Netlify)
 
-## 1. Architecture Summary
-- **Frontend (`client/`)**: Netlify (or Vercel) using `client/netlify.toml`.
-- **Backend (`server/`)**: Render Node.js web service (`render.yaml`).
-- **AI Service (`ml-service/`)**: Render Python web service (`render.yaml`), protected by `x-api-key` and called only by Express.
-- **Database**: MongoDB Atlas with IP allowlist and least-privilege DB user.
-- **Private Uploads**: Store uploaded leaf/soil files in private object storage (e.g., S3/R2 private bucket) and never expose public URLs without owner verification.
+## 1. MongoDB Atlas
+1. Create a cluster and database user in MongoDB Atlas.
+2. Allow network access for Render outbound IPs (or `0.0.0.0/0` with strong credentials).
+3. Copy the connection string into `server/.env` locally (never commit `.env`):
+   ```env
+   MONGODB_URI=mongodb+srv://<user>:<password>@<cluster>.mongodb.net/agrimarket?retryWrites=true&w=majority
+   ```
+4. Seed initial admin: `cd server && npm run seed`.
 
-## 2. Step-by-Step Deployment
-1. **GitHub CI**: Push to `main`/`master`; `.github/workflows/ci.yml` runs `server`, `client`, and `ml-service` lint & tests automatically.
-2. **MongoDB Atlas**: Create cluster, restrict network access, create app user, copy `MONGO_URI`. Run `npm run seed:admin` once with `ADMIN_*` env vars to create the initial admin.
-3. **Render ML Service**: Deploy `ml-service/` with `ML_API_KEY`. Check memory usage (`leaf.keras` + `joblib` models must fit the instance RAM limit, e.g. 512 MB–1 GB).
-4. **Render Express API**: Deploy `server/` with `NODE_ENV=production`, `MONGO_URI`, `JWT_SECRET`, `ML_URL`, `ML_API_KEY`, `CLIENT_ORIGIN`.
-5. **Netlify React App**: Deploy `client/` with `VITE_API_URL` pointing to the Render Express URL.
-6. **Scheduled Jobs**: Configure a daily cron job to run `server/src/jobs/dailyDataJob.js` (appending new mandi prices/weather and logging to `AuditLog`) and weekly model retraining (retaining old models if new MAE is worse).
-7. **Before a Live Demo**: Free tiers sleep when idle; open `/api/health` and `/health` 1–2 minutes before presenting.
+## 2. Render (`render.yaml`)
+1. Push this repository to GitHub.
+2. In Render, click **New → Blueprint** and select `render.yaml`.
+3. Set `MONGODB_URI` and `CLIENT_ORIGIN` (`https://your-site.netlify.app`) in Render Environment Variables.
+4. `agrimarket-server` (Node) and `agrimarket-ml` (Python private service) will build and connect via `ML_SERVICE_URL` and `ML_API_KEY`.
+
+## 3. Frontend (`agriamarket/`) on Netlify
+1. Base directory: `agriamarket`
+2. Build command: `npm run build` (or `pnpm build`)
+3. Environment variable: `VITE_API_URL=https://<your-agrimarket-server>.onrender.com/api`
+
+## 4. Backup & Restore Verification
+- Use Atlas automated snapshots or `mongodump --uri="$MONGODB_URI" --archive=backup.gz --gzip`.
+- Test restore to a staging database with `mongorestore --uri="$STAGING_URI" --archive=backup.gz --gzip`.

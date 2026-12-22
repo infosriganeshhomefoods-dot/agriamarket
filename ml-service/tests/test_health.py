@@ -1,6 +1,5 @@
 from fastapi.testclient import TestClient
-
-from app.main import app
+from app.main import app, API_KEY
 
 client = TestClient(app)
 
@@ -8,14 +7,15 @@ client = TestClient(app)
 def test_health():
     res = client.get("/health")
     assert res.status_code == 200
-    assert res.json() == {"status": "ok", "service": "ml-service"}
+    assert res.json()["status"] == "ok"
 
 
-def test_protected_health_requires_key(monkeypatch):
-    monkeypatch.setenv("ML_API_KEY", "test-secret-key")
-    res_no_key = client.get("/health/protected")
-    assert res_no_key.status_code == 401
+def test_requires_api_key():
+    res = client.get("/secure-ping")
+    assert res.status_code == 401
 
-    res_ok = client.get("/health/protected", headers={"x-api-key": "test-secret-key"})
-    assert res_ok.status_code == 200
-    assert res_ok.json()["auth"] == "verified"
+
+def test_accepts_valid_api_key():
+    res = client.get("/secure-ping", headers={"x-api-key": API_KEY})
+    assert res.status_code == 200
+    assert res.json()["authenticated"] is True

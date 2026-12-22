@@ -1,0 +1,24 @@
+// AgriMarket Intelligence AI — Power BI DAX Measures (Ch 9)
+
+Latest Modal Price = 
+CALCULATE(
+    AVERAGE(agrimarket_powerbi_sample[modal_price]),
+    LASTDATE(agrimarket_powerbi_sample[date])
+)
+
+Average Arrivals = AVERAGE(agrimarket_powerbi_sample[arrivals])
+
+Usual Arrivals = AVERAGE(agrimarket_powerbi_sample[usual_arrivals])
+
+Supply Index = DIVIDE([Average Arrivals], [Usual Arrivals], 1)
+
+Supply Signal = 
+SWITCH(
+    TRUE(),
+    [Supply Index] > 1.2, "High Supply (Surplus Risk)",
+    [Supply Index] < 0.8, "Low Supply (Tight)",
+    "Balanced (0.8 - 1.2)"
+)
+
+Forecast Spread = 
+AVERAGE(agrimarket_powerbi_sample[forecast_high]) - AVERAGE(agrimarket_powerbi_sample[forecast_low])

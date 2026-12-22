@@ -1,0 +1,15 @@
+crop,market,district,date,modal_price,arrivals,usual_arrivals,forecast_low,forecast_mid,forecast_high,source
+chilli,Guntur,Guntur,2026-12-15,15200,1240,1100,14800,15400,16000,DEMO
+chilli,Guntur,Guntur,2026-12-16,15450,1180,1100,14900,15550,16200,DEMO
+chilli,Guntur,Guntur,2026-12-17,15600,1090,1100,15000,15700,16400,DEMO
+chilli,Khammam,Khammam,2026-12-17,15100,920,950,14600,15250,15900,DEMO
+tomato,Madanapalle,Annamayya,2026-12-15,2400,3100,2400,2000,2350,2700,DEMO
+tomato,Madanapalle,Annamayya,2026-12-16,2250,3400,2400,1900,2200,2550,DEMO
+tomato,Madanapalle,Annamayya,2026-12-17,2100,3650,2400,1800,2150,2500,DEMO
+onion,Kurnool,Kurnool,2026-12-15,2800,1800,1900,2600,2900,3200,DEMO
+onion,Kurnool,Kurnool,2026-12-16,2950,1650,1900,2700,3050,3400,DEMO
+onion,Kurnool,Kurnool,2026-12-17,3100,1520,1900,2800,3200,3600,DEMO
+paddy,Nellore,Nellore,2026-12-16,2320,2200,2100,2250,2340,2430,DEMO
+paddy,Nellore,Nellore,2026-12-17,2350,2150,2100,2280,2360,2450,DEMO
+maize,Nizamabad,Nizamabad,2026-12-16,2180,1400,1350,2100,2200,2310,DEMO
+maize,Nizamabad,Nizamabad,2026-12-17,2210,1380,1350,2120,2230,2340,DEMO

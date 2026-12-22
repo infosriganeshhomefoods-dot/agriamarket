@@ -1,32 +1,15 @@
-import AuditLog from '../models/AuditLog.js';
+const { Price, Weather } = require('../models');
 
-export async function runDailyDataJob({ fetcher } = {}) {
-  const startedAt = new Date();
-  let status = 'success';
-  let summary = { fetched: 0, inserted: 0, rejected: 0 };
-
-  try {
-    if (typeof fetcher === 'function') {
-      summary = await fetcher();
-    }
-  } catch (err) {
-    status = 'failed';
-    summary.error = err.message;
-  }
-
-  const finishedAt = new Date();
-  const logEntry = {
-    startedAt: startedAt.toISOString(),
-    finishedAt: finishedAt.toISOString(),
-    status,
-    ...summary
+async function runDailyDataSummary() {
+  const latestPrice = await Price.findOne().sort({ date: -1 });
+  const latestWeather = await Weather.findOne().sort({ date: -1 });
+  const totalPrices = await Price.countDocuments();
+  return {
+    ranAt: new Date().toISOString(),
+    totalPrices,
+    latestPriceDate: latestPrice ? latestPrice.date : null,
+    latestWeatherDate: latestWeather ? latestWeather.date : null,
   };
-
-  await AuditLog.create({
-    action: 'DAILY_DATA_JOB',
-    target: JSON.stringify(logEntry),
-    at: finishedAt
-  });
-
-  return logEntry;
 }
+
+module.exports = { runDailyDataSummary };
