@@ -1,10 +1,19 @@
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { AuthProvider } from './context/AuthContext.jsx';
 import Landing from './pages/Landing.jsx';
+import Login from './pages/Login.jsx';
+import Register from './pages/Register.jsx';
 import Market from './pages/Market.jsx';
 import LeafCheck from './pages/LeafCheck.jsx';
 import Soil from './pages/Soil.jsx';
 import DiagnosisResult from './pages/DiagnosisResult.jsx';
+import Sell from './pages/Sell.jsx';
+import Offers from './pages/Offers.jsx';
+import Profit from './pages/Profit.jsx';
+import BuyerProfile from './pages/BuyerProfile.jsx';
+import BuyerRequirements from './pages/BuyerRequirements.jsx';
+import AdminBuyers from './pages/AdminBuyers.jsx';
 
 function NotFound() {
   const { t } = useTranslation();
@@ -20,15 +29,25 @@ function NotFound() {
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Landing />} />
-        <Route path="/market" element={<Market />} />
-        <Route path="/health/leaf" element={<LeafCheck />} />
-        <Route path="/health/soil" element={<Soil />} />
-        <Route path="/health/result" element={<DiagnosisResult />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
-    </BrowserRouter>
+    <AuthProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Landing />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
+          <Route path="/market" element={<Market />} />
+          <Route path="/health/leaf" element={<LeafCheck />} />
+          <Route path="/health/soil" element={<Soil />} />
+          <Route path="/health/result" element={<DiagnosisResult />} />
+          <Route path="/sell" element={<Sell />} />
+          <Route path="/offers" element={<Offers />} />
+          <Route path="/profit" element={<Profit />} />
+          <Route path="/buyer/profile" element={<BuyerProfile />} />
+          <Route path="/buyer/requirements" element={<BuyerRequirements />} />
+          <Route path="/admin/buyers" element={<AdminBuyers />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </BrowserRouter>
+    </AuthProvider>
   );
 }

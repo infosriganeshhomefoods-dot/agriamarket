@@ -21,12 +21,12 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | partial | Soil OCR, rules engine, `/soil/ocr`, `/analyse`, `/api/health/soil*` (ESP32 IoT in Phase 9) |
 | 13 | Global agricultural technologies info page (satellite/drones as future) | 7, 11 | pending | — |
 | 14 | Harvest signs, preservation for 5 crops, store-or-sell, nearby 2dsphere storage | 7 | pending | — |
-| 15 | Direct selling workflow, match score, profit formula, verified contacts only | 6 | pending | — |
+| 15 | Direct selling workflow, match score, profit formula, verified contacts only | 6 | done | `formulas.js`, marketplace routes/tests, `Sell`, `Offers`, `Profit`, `Buyer*`, `AdminBuyers` |
 | 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | pending | — |
 | 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | pending | — |
 | 18 | Database design (all 14 MongoDB collections and indexes) | 1 | done | 18 Mongoose models in `server/src/models/` |
-| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added `/api/health/soil/upload`, `/api/health/soil`, `/api/health/analyse`, `PUT /api/admin/rules/:crop` |
-| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/market`, `/health/leaf`, `/health/soil`, `/health/result` |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added listings, buyers, requirements, offers, reports, profit, admin buyer routes |
+| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added Login, Register, Sell, Offers, Profit, BuyerProfile, BuyerRequirements, AdminBuyers |
 | 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
 | 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
 | 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | pending | — |
@@ -44,9 +44,9 @@ Status values: `done`, `partial`, `pending`, `future`.
 | FR1 | Register and log in with role (farmer, buyer, admin) | Must | 1 | done | `server/src/routes/auth.js`, `server/tests/auth.test.js` |
 | FR2 | Show price history and 7-day forecast with range | Must | 3 | done | `GET /api/prices/forecast`, `client/src/pages/Market.jsx` |
 | FR3 | Alert on unusual price movement | Must | 3 | done | `ml-service/app/shock.py`, `Market.jsx` shock banner |
-| FR4 | List produce and receive buyer offers | Must | 6 | pending | — |
-| FR5 | Verify buyers before showing them as trusted | Must | 6 | pending | — |
-| FR6 | Compare net profit across selling options | Must | 6 | pending | — |
+| FR4 | List produce and receive buyer offers | Must | 6 | done | `listings.js`, `offers.js`, `Sell.jsx`, `Offers.jsx` |
+| FR5 | Verify buyers before showing them as trusted | Must | 6 | done | `adminBuyers.js`, `AdminBuyers.jsx`, `marketplace.test.js` |
+| FR6 | Compare net profit across selling options | Must | 6 | done | `profit.js`, `Profit.jsx`, `Profit.test.jsx` |
 | FR7 | Show nearby storage facilities | Should | 7 | pending | — |
 | FR8 | Screen leaf image and report confidence | Must | 4 | done | `POST /api/health/leaf`, `ml-service/app/routers/leaf.py`, `LeafCheck.jsx` |
 | FR9 | Upload soil report, extract and confirm values | Should | 5 | done | `POST /api/health/soil/upload`, `POST /api/health/soil`, `Soil.jsx` |
@@ -66,11 +66,11 @@ Status values: `done`, `partial`, `pending`, `future`.
 | T6 | Non-leaf photo gives uncertain or unsupported | 4, 10 | done | `server/tests/leaf.test.js`, `ml-service/tests/test_leaf.py` |
 | T7 | 3-year-old soil report shows re-test warning | 5, 10 | done | `server/tests/soil.test.js`, `ml-service/tests/test_soil.py` |
 | T8 | OCR values are not used until confirmed | 5, 10 | done | `server/tests/soil.test.js` |
-| T9 | Unverified buyer cannot post a requirement (403) | 6, 10 | pending | — |
-| T10 | Farmer cannot read another farmer's record (403) | 1, 6, 10 | partial | `requireOwner` middleware tested in `auth.test.js` |
-| T11 | Phone stays hidden until offer acceptance | 6, 10 | pending | — |
-| T12 | Accepted offer cannot be accepted twice (409) | 6, 10 | pending | — |
-| T13 | Profit matches manual calculation | 6, 10 | pending | — |
+| T9 | Unverified buyer cannot post a requirement (403) | 6, 10 | done | `server/tests/marketplace.test.js` |
+| T10 | Farmer cannot read another farmer's record (403) | 1, 6, 10 | done | `auth.test.js`, `leaf.test.js`, `marketplace.test.js` |
+| T11 | Phone stays hidden until offer acceptance | 6, 10 | done | `server/tests/marketplace.test.js` |
+| T12 | Accepted offer cannot be accepted twice (409) | 6, 10 | done | `server/tests/marketplace.test.js` |
+| T13 | Profit matches manual calculation | 6, 10 | done | `server/tests/marketplace.test.js`, `Profit.test.jsx` |
 | T14 | Wrong device key gives 401 | 9, 10 | pending | — |
 | T15 | Out-of-range sensor value gives 400 | 9, 10 | pending | — |
 | T16 | Insurance with missing area shows field error | 8, 10 | pending | — |

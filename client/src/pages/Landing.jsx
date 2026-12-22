@@ -47,6 +47,8 @@ export default function Landing() {
           <Link to="/market" className="btn btn-primary">{t('market.title')}</Link>
           <Link to="/health/leaf" className="btn">{t('leaf.title')}</Link>
           <Link to="/health/soil" className="btn">{t('soil.title')}</Link>
+          <Link to="/sell" className="btn">{t('sell.title')}</Link>
+          <Link to="/profit" className="btn">{t('profit.title')}</Link>
           <Link to="/login" className="btn">{t('login')}</Link>
           <Link to="/register" className="btn">{t('register')}</Link>
         </div>

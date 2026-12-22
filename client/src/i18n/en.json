@@ -82,5 +82,83 @@
     "noCauses": "No specific issues flagged from current rules.",
     "missingTitle": "Missing Data",
     "noMissing": "All required inputs were provided."
+  },
+  "auth": {
+    "role": "Role",
+    "farmer": "Farmer",
+    "buyer": "Industry Buyer",
+    "name": "Name",
+    "phone": "Mobile Number (10 digits)",
+    "password": "Password (min 8 chars)",
+    "consentNotice": "I consent to storing my account and crop details.",
+    "consentRequired": "Please tick the consent checkbox.",
+    "submitting": "Submitting...",
+    "loginError": "Login failed.",
+    "registerError": "Registration failed."
+  },
+  "profit": {
+    "title": "Profit Comparison Calculator",
+    "assumptionNote": "Comparison uses your entered prices and costs.",
+    "qty": "Quantity (quintals)",
+    "cultivationCost": "Cultivation Cost (Rs)",
+    "compareBtn": "Compare Profit",
+    "resultTitle": "Comparison Result",
+    "netIncome": "Net Income",
+    "profit": "Profit",
+    "error": "Calculation failed."
+  },
+  "sell": {
+    "title": "Sell Produce & Matches",
+    "quantity": "Quantity (quintals)",
+    "expectedPrice": "Expected Price (Rs/quintal)",
+    "submit": "Create Listing",
+    "loading": "Loading...",
+    "loadError": "Failed to load listings.",
+    "createError": "Failed to create listing.",
+    "empty": "No listings yet.",
+    "myListings": "My Listings",
+    "findMatches": "Find Matched Buyers",
+    "matchedBuyers": "Matched Buyers"
+  },
+  "offers": {
+    "title": "Offers",
+    "loading": "Loading offers...",
+    "loadError": "Failed to load offers.",
+    "empty": "No offers yet.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "showContact": "Show Contact",
+    "actionError": "Action failed.",
+    "contactBlocked": "Contacts are revealed only after acceptance."
+  },
+  "buyer": {
+    "profileTitle": "Buyer Profile",
+    "requirementsTitle": "Buyer Requirements",
+    "loading": "Loading...",
+    "loadError": "Failed to load.",
+    "submitError": "Submission failed.",
+    "verificationStatus": "Verification Status",
+    "verified": "Verified",
+    "pending": "Pending Verification",
+    "company": "Company Name",
+    "licence": "Licence / GST Details",
+    "cropsWanted": "Crops Wanted",
+    "submitProfile": "Submit Profile",
+    "validTill": "Valid Till",
+    "postRequirement": "Post Requirement",
+    "openListings": "Open Farmer Listings",
+    "sendOffer": "Send Offer",
+    "activeRequirements": "Active Requirements",
+    "noRequirements": "No active requirements."
+  },
+  "admin": {
+    "buyersTitle": "Buyer Verification",
+    "loading": "Loading...",
+    "loadError": "Failed to load.",
+    "verifyError": "Verification failed.",
+    "noPendingBuyers": "No pending buyers.",
+    "approve": "Approve",
+    "reject": "Reject",
+    "rejectReason": "Rejection reason"
   }
 }

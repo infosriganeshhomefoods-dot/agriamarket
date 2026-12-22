@@ -12,6 +12,13 @@ import metaRoutes from './routes/meta.js';
 import priceRoutes from './routes/prices.js';
 import adminDataRoutes from './routes/adminData.js';
 import adminContentRoutes from './routes/adminContent.js';
+import listingRoutes from './routes/listings.js';
+import buyerRoutes from './routes/buyers.js';
+import requirementRoutes from './routes/requirements.js';
+import offerRoutes from './routes/offers.js';
+import reportRoutes from './routes/reports.js';
+import profitRoutes from './routes/profit.js';
+import adminBuyerRoutes from './routes/adminBuyers.js';
 
 mongoose.set('sanitizeFilter', true);
 
@@ -40,7 +47,14 @@ app.use('/api/auth', authLimiter, authRoutes);
 app.use('/api/meta', metaRoutes);
 app.use('/api/prices', priceRoutes);
 app.use('/api/admin/data', adminDataRoutes);
+app.use('/api/admin/buyers', adminBuyerRoutes);
 app.use('/api/admin', adminContentRoutes);
+app.use('/api/listings', listingRoutes);
+app.use('/api/buyers', buyerRoutes);
+app.use('/api/requirements', requirementRoutes);
+app.use('/api/offers', offerRoutes);
+app.use('/api/reports', reportRoutes);
+app.use('/api/profit', profitRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ message: 'Not found' });
