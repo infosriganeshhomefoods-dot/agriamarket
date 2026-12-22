@@ -59,3 +59,27 @@ export function matchScore({ price = 0, distance = 0, quantityFit = 0, history =
   const h = clamp01(history);
   return Number((0.4 * p + 0.3 * d + 0.2 * q + 0.1 * h).toFixed(4));
 }
+
+export function storeGain({
+  qty,
+  todayPrice,
+  laterPrice,
+  lossPct = 0,
+  storageCost = 0,
+  extraTransport = 0
+}) {
+  const q = Number(qty) || 0;
+  const pToday = Number(todayPrice) || 0;
+  const pLater = Number(laterPrice) || 0;
+  const loss = Math.max(0, Math.min(100, Number(lossPct) || 0));
+  const remainingQty = q * (1 - loss / 100);
+  const gain =
+    pLater * remainingQty -
+    pToday * q -
+    (Number(storageCost) || 0) -
+    (Number(extraTransport) || 0);
+  return {
+    remainingQty: Number(remainingQty.toFixed(2)),
+    storeGain: Number(gain.toFixed(2))
+  };
+}

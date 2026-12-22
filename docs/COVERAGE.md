@@ -19,14 +19,14 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 10 | ML forecasting (horizons 1–7, models, walk-forward, shock, SHAP) | 3 | done | `ml-service/app/{features,shock,routers/forecast}.py`, `training/train_price.py`, `test_forecast.py` |
 | 11 | Deep learning (LSTM, EfficientNetB0 leaf classifier, Grad-CAM, AI endpoints) | 3, 4 | done | `leaf_training_colab.ipynb`, `train_leaf.py`, `evaluate_leaf.py`, `app/routers/leaf.py`, `test_leaf.py` |
 | 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | partial | Soil OCR, rules engine, `/soil/ocr`, `/analyse`, `/api/health/soil*` (ESP32 IoT in Phase 9) |
-| 13 | Global agricultural technologies info page (satellite/drones as future) | 7, 11 | pending | — |
-| 14 | Harvest signs, preservation for 5 crops, store-or-sell, nearby 2dsphere storage | 7 | pending | — |
+| 13 | Global agricultural technologies info page (satellite/drones as future) | 7, 11 | done | `Preserve.jsx` global tech section (satellite/drones marked future) |
+| 14 | Harvest signs, preservation for 5 crops, store-or-sell, nearby 2dsphere storage | 7 | done | `storage.js`, `guidance.js`, `storage.test.js`, `Preserve.jsx`, `Storage.jsx` |
 | 15 | Direct selling workflow, match score, profit formula, verified contacts only | 6 | done | `formulas.js`, marketplace routes/tests, `Sell`, `Offers`, `Profit`, `Buyer*`, `AdminBuyers` |
 | 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | pending | — |
 | 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | pending | — |
 | 18 | Database design (all 14 MongoDB collections and indexes) | 1 | done | 18 Mongoose models in `server/src/models/` |
-| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added listings, buyers, requirements, offers, reports, profit, admin buyer routes |
-| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added Login, Register, Sell, Offers, Profit, BuyerProfile, BuyerRequirements, AdminBuyers |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added `/api/storage/*`, `/api/guidance/:crop`, `/api/admin/storage`, `/api/admin/guidance/:crop` |
+| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/preserve`, `/storage`, `/admin/content` |
 | 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
 | 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
 | 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | pending | — |
@@ -47,7 +47,7 @@ Status values: `done`, `partial`, `pending`, `future`.
 | FR4 | List produce and receive buyer offers | Must | 6 | done | `listings.js`, `offers.js`, `Sell.jsx`, `Offers.jsx` |
 | FR5 | Verify buyers before showing them as trusted | Must | 6 | done | `adminBuyers.js`, `AdminBuyers.jsx`, `marketplace.test.js` |
 | FR6 | Compare net profit across selling options | Must | 6 | done | `profit.js`, `Profit.jsx`, `Profit.test.jsx` |
-| FR7 | Show nearby storage facilities | Should | 7 | pending | — |
+| FR7 | Show nearby storage facilities | Should | 7 | done | `GET /api/storage/nearby`, `Storage.jsx` |
 | FR8 | Screen leaf image and report confidence | Must | 4 | done | `POST /api/health/leaf`, `ml-service/app/routers/leaf.py`, `LeafCheck.jsx` |
 | FR9 | Upload soil report, extract and confirm values | Should | 5 | done | `POST /api/health/soil/upload`, `POST /api/health/soil`, `Soil.jsx` |
 | FR10 | Prepare insurance summary and redirect to PMFBY | Should | 8 | pending | — |

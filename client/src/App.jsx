@@ -14,6 +14,9 @@ import Profit from './pages/Profit.jsx';
 import BuyerProfile from './pages/BuyerProfile.jsx';
 import BuyerRequirements from './pages/BuyerRequirements.jsx';
 import AdminBuyers from './pages/AdminBuyers.jsx';
+import Preserve from './pages/Preserve.jsx';
+import Storage from './pages/Storage.jsx';
+import AdminContent from './pages/AdminContent.jsx';
 
 function NotFound() {
   const { t } = useTranslation();
@@ -45,6 +48,9 @@ export default function App() {
           <Route path="/buyer/profile" element={<BuyerProfile />} />
           <Route path="/buyer/requirements" element={<BuyerRequirements />} />
           <Route path="/admin/buyers" element={<AdminBuyers />} />
+          <Route path="/preserve" element={<Preserve />} />
+          <Route path="/storage" element={<Storage />} />
+          <Route path="/admin/content" element={<AdminContent />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

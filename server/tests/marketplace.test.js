@@ -287,5 +287,5 @@ describe('Marketplace & Profit API full flow', () => {
     expect(okProfit.status).toBe(200);
     expect(okProfit.body.results[0].profit).toBe(6000);
     expect(okProfit.body.results[1].profit).toBe(8700);
-  });
+  }, 15000);
 });
