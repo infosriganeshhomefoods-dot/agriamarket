@@ -16,5 +16,28 @@
     "insurance": "PMFBY crop insurance preparation"
   },
   "notFound": "Page not found",
-  "backHome": "Go home"
+  "backHome": "Go home",
+  "market": {
+    "title": "Market Prices & Forecast",
+    "cropLabel": "Crop",
+    "marketLabel": "Mandi",
+    "loading": "Loading market data...",
+    "loadError": "Failed to load market data.",
+    "empty": "No price data available yet for this crop and mandi.",
+    "uncertaintyNotice": "Price forecasts show an uncertainty range and are not guaranteed.",
+    "priceAndForecastTitle": "Price History & 7-Day Forecast",
+    "rangeBand": "Forecast Range",
+    "historyLine": "Historical Price",
+    "forecastMid": "Forecast Mid",
+    "arrivalsTitle": "Market Arrivals",
+    "arrivalsLabel": "Arrivals",
+    "signalTitle": "Supply-Demand Signal",
+    "lastDataDate": "Last data date",
+    "shockAlert": "Price Shock Alert",
+    "shockDefault": "Unusual recent price movement detected.",
+    "reasonsTitle": "Top Forecast Drivers (SHAP)",
+    "forecastUnavailable": "7-day forecast is not yet available for this crop and mandi.",
+    "compareTitle": "Market Price Comparison",
+    "modalPrice": "Modal Price (Rs/quintal)"
+  }
 }

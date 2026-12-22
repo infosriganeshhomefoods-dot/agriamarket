@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Landing from './pages/Landing.jsx';
+import Market from './pages/Market.jsx';
 
 function NotFound() {
   const { t } = useTranslation();
@@ -19,6 +20,7 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Landing />} />
+        <Route path="/market" element={<Market />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>

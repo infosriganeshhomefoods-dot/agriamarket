@@ -44,7 +44,8 @@ export default function Landing() {
         <h1 style={{ marginTop: 0 }}>{t('appTitle')}</h1>
         <p>{t('appSubtitle')}</p>
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 16 }}>
-          <Link to="/login" className="btn btn-primary">{t('login')}</Link>
+          <Link to="/market" className="btn btn-primary">{t('market.title')}</Link>
+          <Link to="/login" className="btn">{t('login')}</Link>
           <Link to="/register" className="btn">{t('register')}</Link>
         </div>
       </section>

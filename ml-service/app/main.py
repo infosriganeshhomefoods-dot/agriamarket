@@ -2,6 +2,8 @@ import os
 
 from fastapi import Depends, FastAPI, Header, HTTPException
 
+from app.routers.forecast import router as forecast_router
+
 
 def verify_api_key(x_api_key: str = Header(default="")) -> None:
     expected = os.environ.get("ML_API_KEY", "")
@@ -10,6 +12,7 @@ def verify_api_key(x_api_key: str = Header(default="")) -> None:
 
 
 app = FastAPI(title="AgriMarket ML Service", version="1.0.0")
+app.include_router(forecast_router)
 
 
 @app.get("/health")
@@ -20,3 +23,4 @@ def health():
 @app.get("/health/protected", dependencies=[Depends(verify_api_key)])
 def protected_health():
     return {"status": "ok", "service": "ml-service", "auth": "verified"}
+

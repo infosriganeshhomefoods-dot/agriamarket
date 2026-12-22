@@ -16,8 +16,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 7 | Setup, folder structure, env examples, Git workflow | 0 | done | [.gitignore](../.gitignore), env examples, lock files |
 | 8 | Data sources, cleaning rules, Rs/quintal, master name list, download dates | 2 | done | `ml-service/training/{fetch_prices,clean_prices,master_names,merge_weather}.py`, `test_cleaning.py` |
 | 9 | Four analytics levels, 7 EDA checks, supply signals, crop choice info, dashboard | 2, 10 | partial | `ml-service/notebooks/eda.ipynb`, `server/src/utils/signals.js`, `/api/prices/signals` (dashboard in Phase 3/10) |
-| 10 | ML forecasting (horizons 1–7, models, walk-forward, shock, SHAP) | 3 | pending | — |
-| 11 | Deep learning (LSTM, EfficientNetB0 leaf classifier, Grad-CAM, AI endpoints) | 3, 4 | pending | — |
+| 10 | ML forecasting (horizons 1–7, models, walk-forward, shock, SHAP) | 3 | done | `ml-service/app/{features,shock,routers/forecast}.py`, `training/train_price.py`, `test_forecast.py` |
+| 11 | Deep learning (LSTM, EfficientNetB0 leaf classifier, Grad-CAM, AI endpoints) | 3, 4 | partial | LSTM sequence builder in `training/train_lstm.py` (Leaf CNN in Phase 4) |
 | 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | pending | — |
 | 13 | Global agricultural technologies info page (satellite/drones as future) | 7, 11 | pending | — |
 | 14 | Harvest signs, preservation for 5 crops, store-or-sell, nearby 2dsphere storage | 7 | pending | — |
@@ -25,8 +25,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | pending | — |
 | 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | pending | — |
 | 18 | Database design (all 14 MongoDB collections and indexes) | 1 | done | 18 Mongoose models in `server/src/models/` |
-| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Auth, `/api/meta/crops`, `/api/prices/{history,compare,signals}`, `/api/admin/data/import`, `dailyDataJob.js` |
-| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Landing shell + i18n in Phase 0 |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added `GET /api/prices/forecast` with daily cache and `503` fallback |
+| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/market` page & `ForecastChart` in Phase 3 |
 | 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
 | 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
 | 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | pending | — |
@@ -42,8 +42,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | ID | Requirement | Priority | Phase | Status | Evidence |
 |----|-------------|----------|-------|--------|----------|
 | FR1 | Register and log in with role (farmer, buyer, admin) | Must | 1 | done | `server/src/routes/auth.js`, `server/tests/auth.test.js` |
-| FR2 | Show price history and 7-day forecast with range | Must | 3 | pending | — |
-| FR3 | Alert on unusual price movement | Must | 3 | pending | — |
+| FR2 | Show price history and 7-day forecast with range | Must | 3 | done | `GET /api/prices/forecast`, `client/src/pages/Market.jsx` |
+| FR3 | Alert on unusual price movement | Must | 3 | done | `ml-service/app/shock.py`, `Market.jsx` shock banner |
 | FR4 | List produce and receive buyer offers | Must | 6 | pending | — |
 | FR5 | Verify buyers before showing them as trusted | Must | 6 | pending | — |
 | FR6 | Compare net profit across selling options | Must | 6 | pending | — |
@@ -61,7 +61,7 @@ Status values: `done`, `partial`, `pending`, `future`.
 | T1 | Invalid phone is rejected (400) | 1, 10 | done | `server/tests/auth.test.js` |
 | T2 | Wrong password gives generic error (401) | 1, 10 | done | `server/tests/auth.test.js` |
 | T3 | Public registration cannot create an admin | 1, 10 | done | `server/tests/auth.test.js` |
-| T4 | Unsupported crop shows not available | 3, 10 | pending | — |
+| T4 | Unsupported crop shows not available | 3, 10 | done | `server/tests/forecast.test.js` |
 | T5 | PDF uploaded as leaf image is rejected (400) | 4, 10 | pending | — |
 | T6 | Non-leaf photo gives uncertain or unsupported | 4, 10 | pending | — |
 | T7 | 3-year-old soil report shows re-test warning | 5, 10 | pending | — |
@@ -75,7 +75,7 @@ Status values: `done`, `partial`, `pending`, `future`.
 | T15 | Out-of-range sensor value gives 400 | 9, 10 | pending | — |
 | T16 | Insurance with missing area shows field error | 8, 10 | pending | — |
 | T17 | Voice unsupported browser still allows typing | 8, 10 | pending | — |
-| T18 | ML service down shows clear message (503) | 3, 10 | pending | — |
+| T18 | ML service down shows clear message (503) | 3, 10 | done | `server/tests/forecast.test.js` |
 | T19 | Telugu and English both display correctly | 0, 10 | partial | Landing i18n test in Phase 0 |
 | T20 | Pages work at 360 px width | 0, 10 | pending | — |
 
@@ -84,6 +84,6 @@ Status values: `done`, `partial`, `pending`, `future`.
 | Item | Phase | Status | Evidence |
 |------|-------|--------|----------|
 | Show past seasonal prices and arrival trends before sowing (info only) | 2, 3 | done | `GET /api/prices/signals` returns `seasonalTrends` + info-only notice |
-| Alert when forecast differs from today's price by configurable %; measure correctness | 3 | pending | — |
-| Keep old model if retrained model performs worse | 3, 11 | pending | — |
+| Alert when forecast differs from today's price by configurable %; measure correctness | 3 | done | `ALERT_DIFF_PCT` + `alert_accuracy` in `train_price.py` & `forecast.py` |
+| Keep old model if retrained model performs worse | 3, 11 | done | `train_crop_market` checks `avg_xgb_mae` vs `price_metrics.json` |
 | Targets: pages < 3s on 4G, leaf result < 10s | 10 | pending | — |
