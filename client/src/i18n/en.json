@@ -203,5 +203,25 @@
     "verifiedDate": "Verified on",
     "geoUnsupported": "Geolocation not supported in this browser.",
     "geoDenied": "Location permission denied; please enter district manually."
+  },
+  "insurance": {
+    "title": "PMFBY Crop Insurance Assist",
+    "privacyNote": "Aadhaar and bank details are not collected here. Prepare your summary, then submit on the official PMFBY portal.",
+    "voiceFallback": "Voice input is not supported in this browser; please type instead.",
+    "season": "Season",
+    "surveyNumber": "Survey Number",
+    "surveyPrompt": "Please speak or type your land survey number",
+    "areaAcres": "Area (acres)",
+    "areaRequired": "Please enter the cultivated area in acres.",
+    "village": "Village",
+    "sowingDate": "Sowing Date",
+    "readAloud": "Read Aloud",
+    "speakBtn": "Speak",
+    "prepareBtn": "Prepare Insurance Summary",
+    "submitError": "Failed to save insurance draft.",
+    "summaryTitle": "Application Summary",
+    "notSubmittedNotice": "Your details are prepared. The application is not yet submitted.",
+    "premiumFacts": "Under PMFBY guidelines, farmer premium share is generally capped at 2% (kharif), 1.5% (rabi), and 5% (annual commercial/horticultural). Confirm notified crops and deadlines on pmfby.gov.in.",
+    "proceedPortal": "Proceed to Official PMFBY Portal"
   }
 }

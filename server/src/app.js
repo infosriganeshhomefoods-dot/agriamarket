@@ -21,6 +21,7 @@ import profitRoutes from './routes/profit.js';
 import adminBuyerRoutes from './routes/adminBuyers.js';
 import storageRoutes from './routes/storage.js';
 import guidanceRoutes from './routes/guidance.js';
+import insuranceRoutes from './routes/insurance.js';
 
 mongoose.set('sanitizeFilter', true);
 
@@ -59,6 +60,7 @@ app.use('/api/reports', reportRoutes);
 app.use('/api/profit', profitRoutes);
 app.use('/api/storage', storageRoutes);
 app.use('/api/guidance', guidanceRoutes);
+app.use('/api/insurance', insuranceRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ message: 'Not found' });

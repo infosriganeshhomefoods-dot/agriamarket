@@ -22,11 +22,11 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 13 | Global agricultural technologies info page (satellite/drones as future) | 7, 11 | done | `Preserve.jsx` global tech section (satellite/drones marked future) |
 | 14 | Harvest signs, preservation for 5 crops, store-or-sell, nearby 2dsphere storage | 7 | done | `storage.js`, `guidance.js`, `storage.test.js`, `Preserve.jsx`, `Storage.jsx` |
 | 15 | Direct selling workflow, match score, profit formula, verified contacts only | 6 | done | `formulas.js`, marketplace routes/tests, `Sell`, `Offers`, `Profit`, `Buyer*`, `AdminBuyers` |
-| 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | pending | — |
-| 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | pending | — |
+| 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | done | `insurance.js`, `Insurance.jsx`, `insurance.test.js`, `Insurance.test.jsx` |
+| 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | done | `client/src/utils/voice.js`, `Insurance.jsx`, `Preserve.jsx` |
 | 18 | Database design (all 14 MongoDB collections and indexes) | 1 | done | 18 Mongoose models in `server/src/models/` |
-| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added `/api/storage/*`, `/api/guidance/:crop`, `/api/admin/storage`, `/api/admin/guidance/:crop` |
-| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/preserve`, `/storage`, `/admin/content` |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added `/api/insurance/drafts*` |
+| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/insurance` page |
 | 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
 | 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
 | 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | pending | — |
@@ -50,8 +50,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | FR7 | Show nearby storage facilities | Should | 7 | done | `GET /api/storage/nearby`, `Storage.jsx` |
 | FR8 | Screen leaf image and report confidence | Must | 4 | done | `POST /api/health/leaf`, `ml-service/app/routers/leaf.py`, `LeafCheck.jsx` |
 | FR9 | Upload soil report, extract and confirm values | Should | 5 | done | `POST /api/health/soil/upload`, `POST /api/health/soil`, `Soil.jsx` |
-| FR10 | Prepare insurance summary and redirect to PMFBY | Should | 8 | pending | — |
-| FR11 | Telugu and English with voice | Should | 8 | partial | `te.json`/`en.json` shell in Phase 0 |
+| FR10 | Prepare insurance summary and redirect to PMFBY | Should | 8 | done | `insurance.js`, `Insurance.jsx` |
+| FR11 | Telugu and English with voice | Should | 8 | done | `te.json`, `en.json`, `voice.js` |
 | FR12 | Accept IoT sensor readings | Could | 9 | pending | — |
 
 ## 3. Acceptance Tests (T1–T20)
@@ -73,8 +73,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | T13 | Profit matches manual calculation | 6, 10 | done | `server/tests/marketplace.test.js`, `Profit.test.jsx` |
 | T14 | Wrong device key gives 401 | 9, 10 | pending | — |
 | T15 | Out-of-range sensor value gives 400 | 9, 10 | pending | — |
-| T16 | Insurance with missing area shows field error | 8, 10 | pending | — |
-| T17 | Voice unsupported browser still allows typing | 8, 10 | pending | — |
+| T16 | Insurance with missing area shows field error | 8, 10 | done | `server/tests/insurance.test.js`, `client/src/pages/Insurance.test.jsx` |
+| T17 | Voice unsupported browser still allows typing | 8, 10 | done | `client/src/pages/Insurance.test.jsx` |
 | T18 | ML service down shows clear message (503) | 3, 10 | done | `server/tests/forecast.test.js` |
 | T19 | Telugu and English both display correctly | 0, 10 | partial | Landing i18n test in Phase 0 |
 | T20 | Pages work at 360 px width | 0, 10 | pending | — |

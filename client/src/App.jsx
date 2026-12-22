@@ -17,6 +17,7 @@ import AdminBuyers from './pages/AdminBuyers.jsx';
 import Preserve from './pages/Preserve.jsx';
 import Storage from './pages/Storage.jsx';
 import AdminContent from './pages/AdminContent.jsx';
+import Insurance from './pages/Insurance.jsx';
 
 function NotFound() {
   const { t } = useTranslation();
@@ -51,6 +52,7 @@ export default function App() {
           <Route path="/preserve" element={<Preserve />} />
           <Route path="/storage" element={<Storage />} />
           <Route path="/admin/content" element={<AdminContent />} />
+          <Route path="/insurance" element={<Insurance />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
