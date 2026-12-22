@@ -1,0 +1,80 @@
+{
+  "batch_id": "batch_20261222",
+  "ran_at": "2026-12-22T17:42:36.589761+00:00",
+  "weather": {
+    "status": "ok",
+    "total_weather_rows": 14768,
+    "districts": [
+      {
+        "district": "Guntur",
+        "rows": 1846,
+        "first_date": "2021-12-01",
+        "last_date": "2026-12-20",
+        "status": "ok"
+      },
+      {
+        "district": "Annamayya",
+        "rows": 1846,
+        "first_date": "2021-12-01",
+        "last_date": "2026-12-20",
+        "status": "ok"
+      },
+      {
+        "district": "Kurnool",
+        "rows": 1846,
+        "first_date": "2021-12-01",
+        "last_date": "2026-12-20",
+        "status": "ok"
+      },
+      {
+        "district": "Nellore",
+        "rows": 1846,
+        "first_date": "2021-12-01",
+        "last_date": "2026-12-20",
+        "status": "ok"
+      },
+      {
+        "district": "Anantapur",
+        "rows": 1846,
+        "first_date": "2021-12-01",
+        "last_date": "2026-12-20",
+        "status": "ok"
+      },
+      {
+        "district": "Visakhapatnam",
+        "rows": 1846,
+        "first_date": "2021-12-01",
+        "last_date": "2026-12-20",
+        "status": "ok"
+      },
+      {
+        "district": "Krishna",
+        "rows": 1846,
+        "first_date": "2021-12-01",
+        "last_date": "2026-12-20",
+        "status": "ok"
+      },
+      {
+        "district": "East Godavari",
+        "rows": 1846,
+        "first_date": "2021-12-01",
+        "last_date": "2026-12-20",
+        "status": "ok"
+      }
+    ],
+    "output_csv": "C:\\Users\\CHINNU\\Documents\\chiinu\\OneDrive\\Desktop\\SUJJUSOFTWARESOLUTIONS\\Pravallika Team\\project\\ai\\data\\interim\\weather_ap_5yr.csv"
+  },
+  "data_gov": {
+    "status": "blocked_missing_api_key",
+    "source": "data.gov.in",
+    "resource_id": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+    "records_fetched": 0,
+    "reason": "DATA_GOV_API_KEY is not set in environment"
+  },
+  "agmarknet_csv": {
+    "status": "empty",
+    "files": 0
+  },
+  "official_price_records": 0,
+  "discovered_ap_mandis": 0
+}
