@@ -161,10 +161,37 @@ code {
   .slip-in {
     animation: slip-in 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s both;
   }
+  .animate-fade-up {
+    animation: fade-up 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
   @keyframes slip-in {
     from {
       opacity: 0;
       transform: translateY(1.5rem) rotate(-1.5deg);
     }
   }
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+.glass-card {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: color-mix(in oklch, var(--card) 78%, transparent);
+  border: 1px solid color-mix(in oklch, var(--border) 70%, white 30%);
+  box-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.14);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px -12px rgb(0 0 0 / 0.2);
 }

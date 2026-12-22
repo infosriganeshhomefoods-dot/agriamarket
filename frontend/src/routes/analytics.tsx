@@ -112,23 +112,23 @@ function AnalyticsPage() {
         </div>
 
         <section className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="rounded-md bg-emerald-600 p-5 text-white shadow-sm">
-            <span className="text-xs font-semibold uppercase text-white/85">{t({ en: 'Latest Modal Price', te: 'తాజా మోడల్ ధర' })}</span>
+          <div className="animate-fade-up rounded-md bg-emerald-600/95 p-5 text-white shadow-md backdrop-blur-md transition-transform hover:-translate-y-0.5">
+            <span className="text-xs font-semibold uppercase text-white/85">{t({ en: 'Latest Modal Price (DEMO)', te: 'తాజా మోడల్ ధర (DEMO)' })}</span>
             <p className="mt-1 text-3xl font-bold tabular-nums">{rupees(latest)}</p>
             <span className="text-xs text-white/85">{t(primaryMarket.name)}</span>
           </div>
-          <div className="rounded-md bg-amber-600 p-5 text-white shadow-sm">
+          <div className="animate-fade-up rounded-md bg-amber-600/95 p-5 text-white shadow-md backdrop-blur-md transition-transform hover:-translate-y-0.5">
             <span className="text-xs font-semibold uppercase text-white/85">{t({ en: '7-Day Price Change', te: '7 రోజుల ధర మార్పు' })}</span>
             <p className="mt-1 text-3xl font-bold tabular-nums">{changePct >= 0 ? `+${changePct}%` : `${changePct}%`}</p>
-            <span className="text-xs text-white/85">WoW Delta</span>
+            <span className="text-xs text-white/85">WoW Delta · Observed</span>
           </div>
-          <div className="rounded-md bg-teal-600 p-5 text-white shadow-sm">
+          <div className="animate-fade-up rounded-md bg-teal-600/95 p-5 text-white shadow-md backdrop-blur-md transition-transform hover:-translate-y-0.5">
             <span className="text-xs font-semibold uppercase text-white/85">{t({ en: 'Supply Index', te: 'సరఫరా సూచిక' })}</span>
             <p className="mt-1 text-3xl font-bold tabular-nums">{supplyIndex}</p>
             <span className="text-xs capitalize text-white/85">Signal: {signal}</span>
           </div>
-          <div className="rounded-md bg-pink-600 p-5 text-white shadow-sm">
-            <span className="text-xs font-semibold uppercase text-white/85">{t({ en: '7d Forecast Upside', te: '7 రోజుల అంచనా మార్పు' })}</span>
+          <div className="animate-fade-up rounded-md bg-pink-600/95 p-5 text-white shadow-md backdrop-blur-md transition-transform hover:-translate-y-0.5">
+            <span className="text-xs font-semibold uppercase text-white/85">{t({ en: '7d Forecast Upside (PREDICTED)', te: '7 రోజుల అంచనా మార్పు' })}</span>
             <p className="mt-1 text-3xl font-bold tabular-nums">{upsidePct >= 0 ? `+${upsidePct}%` : `${upsidePct}%`}</p>
             <span className="text-xs text-white/85">Mid: {rupees(day7Mid)}</span>
           </div>
@@ -219,7 +219,7 @@ function AnalyticsPage() {
         </section>
 
         <section className="mt-6 grid gap-6 lg:grid-cols-2">
-          <div className="rounded-md border bg-card p-6">
+          <div className="glass-card animate-fade-up rounded-md p-6">
             <h2 className="text-lg font-bold">Data Science: Walk-Forward ML Benchmark (DEMO)</h2>
             <p className="mt-1 text-xs text-muted-foreground">
               Measured on 16-day DEMO chilli series (`ai/models/price_metrics.json`). Replace with full AGMARKNET CSV for production training.
@@ -239,7 +239,7 @@ function AnalyticsPage() {
             </div>
           </div>
 
-          <div className="rounded-md border bg-card p-6">
+          <div className="glass-card animate-fade-up rounded-md p-6">
             <h2 className="text-lg font-bold">Data Science: SHAP-Style Feature Drivers</h2>
             <p className="mt-1 text-xs text-muted-foreground">
               Relative feature contribution in short-term mandi price forecasting &amp; shock explanation.

@@ -38,4 +38,17 @@ router.post('/ai/chat', async (req, res, next) => {
   }
 });
 
+router.post('/ai/ds-analyze', async (req, res, next) => {
+  try {
+    const data = await callMl('/ds/analyze', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(req.body),
+    });
+    return res.json(data);
+  } catch (err) {
+    return next(err);
+  }
+});
+
 module.exports = router;

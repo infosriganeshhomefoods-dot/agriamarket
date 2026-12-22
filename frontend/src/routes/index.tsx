@@ -72,19 +72,19 @@ function LiveMonitoringStrip({ live }: { live: LiveMonitor | null }) {
           </span>
         </div>
         <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="rounded-md bg-emerald-600 p-3.5 text-white">
+          <div className="animate-fade-up rounded-md bg-emerald-600/95 p-3.5 text-white shadow-md backdrop-blur-md transition-transform hover:-translate-y-0.5">
             <p className="text-[11px] font-semibold uppercase text-white/85">MongoDB Price Rows</p>
             <p className="mt-0.5 text-2xl font-bold tabular-nums">{live ? live.counts.prices : 'DEMO'}</p>
           </div>
-          <div className="rounded-md bg-amber-600 p-3.5 text-white">
-            <p className="text-[11px] font-semibold uppercase text-white/85">Open-Meteo Weather Rows</p>
+          <div className="animate-fade-up rounded-md bg-amber-600/95 p-3.5 text-white shadow-md backdrop-blur-md transition-transform hover:-translate-y-0.5">
+            <p className="text-[11px] font-semibold uppercase text-white/85">Open-Meteo Weather Rows (LIVE)</p>
             <p className="mt-0.5 text-2xl font-bold tabular-nums">{live ? live.counts.weather : 'DEMO'}</p>
           </div>
-          <div className="rounded-md bg-teal-600 p-3.5 text-white">
+          <div className="animate-fade-up rounded-md bg-teal-600/95 p-3.5 text-white shadow-md backdrop-blur-md transition-transform hover:-translate-y-0.5">
             <p className="text-[11px] font-semibold uppercase text-white/85">Active Farmer Listings</p>
             <p className="mt-0.5 text-2xl font-bold tabular-nums">{live ? live.counts.listings : '0'}</p>
           </div>
-          <div className="rounded-md bg-pink-600 p-3.5 text-white">
+          <div className="animate-fade-up rounded-md bg-pink-600/95 p-3.5 text-white shadow-md backdrop-blur-md transition-transform hover:-translate-y-0.5">
             <p className="text-[11px] font-semibold uppercase text-white/85">AI Engine Status</p>
             <p className="mt-0.5 text-2xl font-bold uppercase">{live ? live.aiService : 'offline'}</p>
           </div>
