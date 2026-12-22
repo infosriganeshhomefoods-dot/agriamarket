@@ -1,8 +1,8 @@
 services:
   - type: web
-    name: agrimarket-server
+    name: agrimarket-backend
     runtime: node
-    rootDir: server
+    rootDir: backend
     buildCommand: npm install
     startCommand: npm start
     envVars:
@@ -17,20 +17,30 @@ services:
       - key: ML_SERVICE_URL
         fromService:
           type: pserv
-          name: agrimarket-ml
+          name: agrimarket-ai
           property: hostport
       - key: ML_API_KEY
         generateValue: true
 
   - type: pserv
-    name: agrimarket-ml
+    name: agrimarket-ai
     runtime: python
-    rootDir: ml-service
+    rootDir: ai
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
     envVars:
       - key: ML_API_KEY
         fromService:
           type: web
-          name: agrimarket-server
+          name: agrimarket-backend
           envVarKey: ML_API_KEY
+
+  - type: web
+    name: agrimarket-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist/client
+    envVars:
+      - key: VITE_API_URL
+        sync: false
