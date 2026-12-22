@@ -30,17 +30,18 @@ def test_market_eda_rejects_demo_and_returns_unavailable():
 
 
 def test_price_features_and_weather_join_strictly_official():
+    dates = pd.date_range("2024-01-01", periods=35, freq="D").strftime("%Y-%m-%d")
     rows = [
         {
             "district": "Guntur",
             "market": "Guntur",
             "commodity": "chilli",
-            "arrival_date": f"2024-01-{i + 1:02d}",
+            "arrival_date": dt,
             "modal_price": 15000 + i * 25,
             "classification": "OFFICIAL_CSV",
             "source": "agmarknet_csv",
         }
-        for i in range(35)
+        for i, dt in enumerate(dates)
     ]
     rows.append(
         {
