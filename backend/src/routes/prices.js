@@ -1,5 +1,5 @@
 const express = require('express');
-const { Price, Forecast } = require('../models');
+const { Price, Forecast, Weather } = require('../models');
 const { callMl } = require('../services/mlClient');
 const { calcSupplyIndex } = require('../utils/formulas');
 
@@ -114,6 +114,17 @@ router.get('/prices/forecast', async (req, res, next) => {
       shock: false,
     });
     return res.json(saved);
+  } catch (err) {
+    return next(err);
+  }
+});
+
+router.get('/weather/latest', async (req, res, next) => {
+  try {
+    const filter = {};
+    if (req.query.district) filter.district = req.query.district;
+    const items = await Weather.find(filter).sort({ date: -1 }).limit(35);
+    return res.json({ items });
   } catch (err) {
     return next(err);
   }

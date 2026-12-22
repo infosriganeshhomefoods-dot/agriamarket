@@ -62,4 +62,10 @@ describe('Phase 2: CSV Data Import', () => {
     expect(res.body.duplicates).toBe(1);
     expect(res.body.rejected.length).toBe(1);
   });
+
+  test('GET /api/weather/latest returns weather list', async () => {
+    const res = await request(app).get('/api/weather/latest');
+    expect(res.status).toBe(200);
+    expect(Array.isArray(res.body.items)).toBe(true);
+  });
 });
