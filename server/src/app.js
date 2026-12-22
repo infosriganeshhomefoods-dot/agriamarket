@@ -11,6 +11,7 @@ import authRoutes from './routes/auth.js';
 import metaRoutes from './routes/meta.js';
 import priceRoutes from './routes/prices.js';
 import adminDataRoutes from './routes/adminData.js';
+import adminContentRoutes from './routes/adminContent.js';
 
 mongoose.set('sanitizeFilter', true);
 
@@ -39,6 +40,7 @@ app.use('/api/auth', authLimiter, authRoutes);
 app.use('/api/meta', metaRoutes);
 app.use('/api/prices', priceRoutes);
 app.use('/api/admin/data', adminDataRoutes);
+app.use('/api/admin', adminContentRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ message: 'Not found' });

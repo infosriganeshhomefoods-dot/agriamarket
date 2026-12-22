@@ -58,5 +58,29 @@
     "uncertainLabel": "Uncertain",
     "uncertainAdvice": "Not sure: retake the photo or contact an agriculture officer.",
     "officerAdviceTitle": "Advice"
+  },
+  "soil": {
+    "title": "Soil Report & Analysis",
+    "ocrNotice": "Always review and confirm OCR-extracted values before saving.",
+    "uploadLabel": "Soil Health Card (JPG, PNG, or PDF)",
+    "ocrLoading": "Reading card...",
+    "manualNotice": "Please enter or correct values manually.",
+    "testDateLabel": "Test Date",
+    "dateRequired": "Please enter the soil test date.",
+    "retestWarning": "This soil report is older than 2 years — re-test recommended.",
+    "fertiliserLabel": "Last Fertiliser Date",
+    "irrigationLabel": "Irrigations per Week",
+    "confirmAndAnalyse": "Confirm Values & Analyse",
+    "saving": "Saving...",
+    "saveError": "Failed to save soil report."
+  },
+  "diagnosis": {
+    "title": "Crop Health Analysis",
+    "notConfirmedNotice": "Not a confirmed laboratory diagnosis; possible causes only.",
+    "empty": "No analysis available. Submit a leaf check or soil report first.",
+    "causesTitle": "Possible Causes & Evidence",
+    "noCauses": "No specific issues flagged from current rules.",
+    "missingTitle": "Missing Data",
+    "noMissing": "All required inputs were provided."
   }
 }

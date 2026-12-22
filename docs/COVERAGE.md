@@ -18,15 +18,15 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 9 | Four analytics levels, 7 EDA checks, supply signals, crop choice info, dashboard | 2, 10 | partial | `ml-service/notebooks/eda.ipynb`, `server/src/utils/signals.js`, `/api/prices/signals` (dashboard in Phase 3/10) |
 | 10 | ML forecasting (horizons 1–7, models, walk-forward, shock, SHAP) | 3 | done | `ml-service/app/{features,shock,routers/forecast}.py`, `training/train_price.py`, `test_forecast.py` |
 | 11 | Deep learning (LSTM, EfficientNetB0 leaf classifier, Grad-CAM, AI endpoints) | 3, 4 | done | `leaf_training_colab.ipynb`, `train_leaf.py`, `evaluate_leaf.py`, `app/routers/leaf.py`, `test_leaf.py` |
-| 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | pending | — |
+| 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | partial | Soil OCR, rules engine, `/soil/ocr`, `/analyse`, `/api/health/soil*` (ESP32 IoT in Phase 9) |
 | 13 | Global agricultural technologies info page (satellite/drones as future) | 7, 11 | pending | — |
 | 14 | Harvest signs, preservation for 5 crops, store-or-sell, nearby 2dsphere storage | 7 | pending | — |
 | 15 | Direct selling workflow, match score, profit formula, verified contacts only | 6 | pending | — |
 | 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | pending | — |
 | 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | pending | — |
 | 18 | Database design (all 14 MongoDB collections and indexes) | 1 | done | 18 Mongoose models in `server/src/models/` |
-| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added `POST /api/health/leaf` and `GET /api/health/history` |
-| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/market` and `/health/leaf` pages |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | partial | Added `/api/health/soil/upload`, `/api/health/soil`, `/api/health/analyse`, `PUT /api/admin/rules/:crop` |
+| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/market`, `/health/leaf`, `/health/soil`, `/health/result` |
 | 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
 | 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
 | 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | pending | — |
@@ -49,7 +49,7 @@ Status values: `done`, `partial`, `pending`, `future`.
 | FR6 | Compare net profit across selling options | Must | 6 | pending | — |
 | FR7 | Show nearby storage facilities | Should | 7 | pending | — |
 | FR8 | Screen leaf image and report confidence | Must | 4 | done | `POST /api/health/leaf`, `ml-service/app/routers/leaf.py`, `LeafCheck.jsx` |
-| FR9 | Upload soil report, extract and confirm values | Should | 5 | pending | — |
+| FR9 | Upload soil report, extract and confirm values | Should | 5 | done | `POST /api/health/soil/upload`, `POST /api/health/soil`, `Soil.jsx` |
 | FR10 | Prepare insurance summary and redirect to PMFBY | Should | 8 | pending | — |
 | FR11 | Telugu and English with voice | Should | 8 | partial | `te.json`/`en.json` shell in Phase 0 |
 | FR12 | Accept IoT sensor readings | Could | 9 | pending | — |
@@ -64,8 +64,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | T4 | Unsupported crop shows not available | 3, 10 | done | `server/tests/forecast.test.js` |
 | T5 | PDF uploaded as leaf image is rejected (400) | 4, 10 | done | `server/tests/leaf.test.js`, `ml-service/tests/test_leaf.py` |
 | T6 | Non-leaf photo gives uncertain or unsupported | 4, 10 | done | `server/tests/leaf.test.js`, `ml-service/tests/test_leaf.py` |
-| T7 | 3-year-old soil report shows re-test warning | 5, 10 | pending | — |
-| T8 | OCR values are not used until confirmed | 5, 10 | pending | — |
+| T7 | 3-year-old soil report shows re-test warning | 5, 10 | done | `server/tests/soil.test.js`, `ml-service/tests/test_soil.py` |
+| T8 | OCR values are not used until confirmed | 5, 10 | done | `server/tests/soil.test.js` |
 | T9 | Unverified buyer cannot post a requirement (403) | 6, 10 | pending | — |
 | T10 | Farmer cannot read another farmer's record (403) | 1, 6, 10 | partial | `requireOwner` middleware tested in `auth.test.js` |
 | T11 | Phone stays hidden until offer acceptance | 6, 10 | pending | — |
