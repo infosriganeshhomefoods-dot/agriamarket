@@ -21,64 +21,98 @@ export default function Landing() {
     checkHealth();
   }, [checkHealth]);
 
-  const toggleLanguage = () => {
-    const next = i18n.language === 'te' ? 'en' : 'te';
-    i18n.changeLanguage(next);
-  };
+  const featureRows = [
+    { to: '/market', title: t('features.forecast'), desc: t('landing.forecastDesc') },
+    { to: '/sell', title: t('features.sell'), desc: t('landing.sellDesc') },
+    { to: '/profit', title: t('features.profit'), desc: t('landing.profitDesc') },
+    { to: '/health/leaf', title: t('features.health'), desc: t('landing.healthDesc') },
+    { to: '/preserve', title: t('preserve.title'), desc: t('landing.preserveDesc') },
+    { to: '/storage', title: t('storage.title'), desc: t('landing.storageDesc') },
+    { to: '/insurance', title: t('features.insurance'), desc: t('landing.insuranceDesc') },
+    { to: '/devices', title: t('devices.title'), desc: t('landing.devicesDesc') }
+  ];
 
   return (
-    <main className="container">
-      <header style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap', marginBottom: 16 }}>
-        <strong>{t('appTitle')}</strong>
-        <button
-          type="button"
-          className="btn"
-          onClick={toggleLanguage}
-          aria-label={t('languageLabel')}
-        >
-          {i18n.language === 'te' ? 'English' : 'తెలుగు'}
-        </button>
+    <>
+      <header className="site-header">
+        <div className="header-inner">
+          <Link to="/" className="brand">
+            <span>AgriMarket</span>
+          </Link>
+          <nav aria-label="Main menu" className="nav-links">
+            <Link to="/market" className="nav-link">{t('market.title')}</Link>
+            <Link to="/sell" className="nav-link">{t('sell.title')}</Link>
+            <Link to="/farmer" className="nav-link">{t('dashboard.title')}</Link>
+            <Link to="/login" className="nav-link">{t('login')}</Link>
+            <Link to="/register" className="nav-link">{t('register')}</Link>
+          </nav>
+          <div role="group" aria-label={t('languageLabel')} className="lang-pill">
+            <button
+              type="button"
+              className={`lang-btn ${i18n.language === 'te' ? 'active' : ''}`}
+              aria-pressed={i18n.language === 'te'}
+              onClick={() => i18n.changeLanguage('te')}
+            >
+              తెలుగు
+            </button>
+            <button
+              type="button"
+              className={`lang-btn ${i18n.language === 'en' ? 'active' : ''}`}
+              aria-pressed={i18n.language === 'en'}
+              onClick={() => i18n.changeLanguage('en')}
+            >
+              English
+            </button>
+          </div>
+        </div>
       </header>
 
-      <section className="card">
-        <h1 style={{ marginTop: 0 }}>{t('appTitle')}</h1>
-        <p>{t('appSubtitle')}</p>
-        <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 16 }}>
-          <Link to="/farmer" className="btn btn-primary">{t('dashboard.title')}</Link>
-          <Link to="/market" className="btn">{t('market.title')}</Link>
-          <Link to="/health/leaf" className="btn">{t('leaf.title')}</Link>
-          <Link to="/health/soil" className="btn">{t('soil.title')}</Link>
-          <Link to="/sell" className="btn">{t('sell.title')}</Link>
-          <Link to="/profit" className="btn">{t('profit.title')}</Link>
-          <Link to="/preserve" className="btn">{t('preserve.title')}</Link>
-          <Link to="/storage" className="btn">{t('storage.title')}</Link>
-          <Link to="/insurance" className="btn">{t('insurance.title')}</Link>
-          <Link to="/devices" className="btn">{t('devices.title')}</Link>
-          <Link to="/login" className="btn">{t('login')}</Link>
-          <Link to="/register" className="btn">{t('register')}</Link>
-        </div>
-      </section>
-
-      <section className="card">
-        <ul>
-          <li>{t('features.forecast')}</li>
-          <li>{t('features.sell')}</li>
-          <li>{t('features.profit')}</li>
-          <li>{t('features.health')}</li>
-          <li>{t('features.insurance')}</li>
-        </ul>
-      </section>
-
-      <section className="card" aria-live="polite">
-        {status === 'loading' && <p>{t('loadingStatus')}</p>}
-        {status === 'ok' && <p>{t('serviceOnline')}</p>}
-        {status === 'error' && (
-          <div role="alert" style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
-            <span>{t('serviceError')}</span>
-            <button type="button" className="btn" onClick={checkHealth}>{t('retry')}</button>
+      <main>
+        <section className="hero-section">
+          <div className="hero-inner">
+            <h1 className="hero-title">{t('appTitle')}</h1>
+            <p className="hero-sub">{t('appSubtitle')}</p>
+            <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+              <Link to="/market" className="btn btn-primary">{t('landing.ctaForecast')}</Link>
+              <Link to="/profit" className="btn btn-outline-light">{t('landing.ctaProfit')}</Link>
+            </div>
           </div>
-        )}
-      </section>
-    </main>
+        </section>
+
+        <div className="container">
+          <section>
+            <ul className="feature-list">
+              {featureRows.map((item) => (
+                <li key={item.to}>
+                  <Link to={item.to} className="feature-row">
+                    <strong style={{ fontSize: '1.1rem' }}>{item.title}</strong>
+                    <span style={{ color: 'var(--muted)' }}>{item.desc}</span>
+                    <span className="feature-action">{t('landing.openNow')} →</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="card" style={{ marginTop: 24 }} aria-live="polite">
+            {status === 'loading' && <p style={{ margin: 0 }}>{t('loadingStatus')}</p>}
+            {status === 'ok' && <p style={{ margin: 0 }}>{t('serviceOnline')}</p>}
+            {status === 'error' && (
+              <div role="alert" style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+                <span>{t('serviceError')}</span>
+                <button type="button" className="btn" onClick={checkHealth}>{t('retry')}</button>
+              </div>
+            )}
+          </section>
+        </div>
+      </main>
+
+      <footer className="site-footer">
+        <div className="footer-inner">
+          <p style={{ margin: 0 }}>{t('landing.attribution')}</p>
+          <p style={{ margin: 0 }}>{t('landing.disclaimer')}</p>
+        </div>
+      </footer>
+    </>
   );
 }

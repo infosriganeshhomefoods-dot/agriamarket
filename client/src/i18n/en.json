@@ -263,5 +263,20 @@
     "deleteTitle": "Delete Account",
     "deleteBtn": "Delete My Account",
     "deleteError": "Account deletion failed."
+  },
+  "landing": {
+    "ctaForecast": "Check 7-day forecast",
+    "ctaProfit": "Compare selling profit",
+    "openNow": "Open now",
+    "forecastDesc": "7-day mandi price range, arrivals, and supply-demand signals.",
+    "sellDesc": "Verified industry buyers, ranked matches, and direct offers.",
+    "profitDesc": "Net income and profit after transport, commission, and fees.",
+    "healthDesc": "Leaf photo screening combined with your confirmed Soil Health Card.",
+    "preserveDesc": "Harvest signs, preservation methods, and store-or-sell calculator.",
+    "storageDesc": "Nearby verified warehouses and cold rooms with contact details.",
+    "insuranceDesc": "Prepare PMFBY crop insurance details before official portal submission.",
+    "devicesDesc": "Optional ESP32 field moisture, temperature, and humidity readings.",
+    "attribution": "A CSE (Data Science) project by S. Pravallika, guided by Mrs. G. Durvasi, ALIET.",
+    "disclaimer": "Forecasts are estimates, not a promise of price or income."
   }
 }

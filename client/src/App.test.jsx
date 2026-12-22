@@ -18,7 +18,7 @@ describe('App Landing and i18n', () => {
     expect(screen.getByRole('heading', { name: 'అగ్రిమార్కెట్ ఇంటెలిజెన్స్ AI' })).toBeInTheDocument();
     expect(await screen.findByText('సర్వర్ సిద్ధంగా ఉంది')).toBeInTheDocument();
 
-    fireEvent.click(screen.getByRole('button', { name: 'భాష' }));
+    fireEvent.click(screen.getByRole('button', { name: 'English' }));
     expect(screen.getByRole('heading', { name: 'AgriMarket Intelligence AI' })).toBeInTheDocument();
     expect(api.get).toHaveBeenCalledWith('/api/health');
   });

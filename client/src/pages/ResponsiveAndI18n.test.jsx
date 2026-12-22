@@ -19,9 +19,9 @@ describe('T19 & T20: Bilingual Telugu/English and 360px mobile layout', () => {
 
     render(<App />);
     expect(await screen.findByText('సర్వర్ సిద్ధంగా ఉంది')).toBeInTheDocument();
-    expect(document.querySelector('main.container')).toBeTruthy();
+    expect(document.querySelector('main')).toBeTruthy();
 
-    fireEvent.click(screen.getByRole('button', { name: 'భాష' }));
+    fireEvent.click(screen.getByRole('button', { name: 'English' }));
     expect(screen.getByRole('heading', { name: 'AgriMarket Intelligence AI' })).toBeInTheDocument();
     expect(api.get).toHaveBeenCalledWith('/api/health');
   });
