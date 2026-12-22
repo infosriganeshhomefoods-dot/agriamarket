@@ -1,9 +1,10 @@
 # Clean Data Dictionary & Download Log (Ch 8)
 
 ## Standard Units & Rules
-- `modalPrice`, `minPrice`, `maxPrice`: **Rs per quintal** (must be `> 0`, `minPrice <= modalPrice <= maxPrice`).
-- `arrivals`: Tonnes or quintals consistent per mandi (`>= 0`).
-- Deduplication key: `(market, commodity, variety, date)`.
+- `modal_price`, `min_price`, `max_price`: **INR/quintal** (normalized from `rs/quintal` or `rs/kg * 100`; `min_price <= modal_price <= max_price`).
+- `arrivals`: Optional non-negative float; **never invented** (`None` when absent from source).
+- Deduplication key: `(market, commodity, variety, grade, arrival_date)`.
+- Source classifications: `OFFICIAL_API`, `OFFICIAL_CSV`, `LIVE_WEATHER`, `DEMO`, `UNVERIFIED_SECONDARY`, `PREDICTED` (`DEMO` strictly separated).
 - Master crop names: `chilli`, `tomato`, `onion`, `paddy`, `maize`.
 
 ## Dataset Download Log

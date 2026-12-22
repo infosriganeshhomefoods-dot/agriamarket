@@ -6,15 +6,17 @@
    - Outputs: `PROJECT_TECHNICAL_AUDIT.md`, `EXISTING_FEATURE_TRACEABILITY.md`, `IMPLEMENTATION_ROADMAP.md`, `FIVE_YEAR_DATA_ACQUISITION_PLAN.md`, `AP_MANDI_COVERAGE_REPORT.md`.
    - Blocker discovered: `DATA_GOV_API_KEY` not set in `backend/.env`; `0` official 5-year price rows imported.
 
-2. **Phase 2 — Official Historical Data Acquisition Framework (`ai/ingestion/` & `ai/data/`)** (**NEXT**)
-   - Build `datagov_client.py`, `agmarknet_client.py`, `historical_import.py`, `weather_import.py`, `mandi_discovery.py`, `source_registry.py` with retry, pagination, checkpointing, and raw immutable storage (`OFFICIAL_API`, `OFFICIAL_CSV`, `LIVE_WEATHER`, `DEMO`).
-   - Run 5-year `open-meteo.com` archive ingestion for AP districts immediately; run `data.gov.in` / AGMARKNET ingestion as soon as `DATA_GOV_API_KEY` or official CSVs are supplied.
+2. **Phase 2 — Official Historical Data Acquisition Framework (`ai/ingestion/` & `ai/data/`)** (**DONE — `538c45b`**)
+   - Built all 6 ingestion modules; imported `14,768` 5-year Open-Meteo weather observations across 8 AP districts (`2021-12-01` → `2026-12-20`).
+   - Blocker: `DATA_GOV_API_KEY` unavailable and `0` AGMARKNET CSVs.
 
-3. **Phase 3 — AP Mandi Discovery (`docs/AP_MANDI_MASTER_REPORT.md`)**
-   - Discover & normalize all AP districts and mandis from ingested official records.
+3. **Phase 3 — Data Quality Engineering, Validation & Readiness (`ai/preprocessing/`)** (**DONE**)
+   - Built `clean_prices.py`, `validate_prices.py`, `normalize_crops.py`, `normalize_mandis.py`, `detect_duplicates.py`, `missing_date_analysis.py`.
+   - Verified `14,768` weather rows (`0` missing, `0` duplicates) and tested price validation/separation rules (`test_preprocessing.py`).
+   - Generated `WEATHER_DATA_QUALITY_REPORT.md`, `FIVE_YEAR_HISTORICAL_COVERAGE_REPORT.md`, `AP_MANDI_COVERAGE_REPORT.md`, `DATA_QUALITY_REPORT.md`.
 
-4. **Phase 4–5 — Historical Cleaning & 5-Year Coverage Analytics (`ai/preprocessing/`)**
-   - Build `clean_prices.py`, `validate_prices.py`, `normalize_crops.py`, `normalize_mandis.py`, `detect_duplicates.py`, `missing_date_analysis.py` (`₹/quintal`, no blind interpolation) → `DATA_QUALITY_REPORT.md`, `FIVE_YEAR_HISTORICAL_COVERAGE_REPORT.md`.
+4. **Phase 4 — Official Price Ingestion & Advanced EDA / Feature Engineering** (**BLOCKED ON OFFICIAL PRICE DATA**)
+   - Prerequisite: Provide `DATA_GOV_API_KEY` or official AGMARKNET CSVs in `ai/data/raw/agmarknet/`.
 
 5. **Phase 6–8 — Weather Alignment, Advanced EDA & Leak-Free Features (`ai/eda/`, `ai/features/`)**
    - Align weather by district/date; compute `1, 3, 7, 14, 30`-day lags & rolling stats strictly at prediction cutoff.
