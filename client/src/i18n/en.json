@@ -39,5 +39,24 @@
     "forecastUnavailable": "7-day forecast is not yet available for this crop and mandi.",
     "compareTitle": "Market Price Comparison",
     "modalPrice": "Modal Price (Rs/quintal)"
+  },
+  "leaf": {
+    "title": "Leaf Health Check",
+    "disclaimer": "Preliminary screening only; not a confirmed laboratory diagnosis.",
+    "tipsTitle": "Photo Tips",
+    "tipLight": "Take the photo in clear daylight.",
+    "tipFocus": "Keep the leaf sharp and close.",
+    "tipSingle": "Center a single leaf in the frame.",
+    "uploadLabel": "Leaf Photo (JPG or PNG, max 5 MB)",
+    "submit": "Check Leaf",
+    "analyzing": "Analysing...",
+    "selectFileError": "Please select a JPG or PNG photo.",
+    "uploadError": "Leaf check failed.",
+    "resultTitle": "Screening Result",
+    "labelField": "Result",
+    "confidenceField": "Confidence",
+    "uncertainLabel": "Uncertain",
+    "uncertainAdvice": "Not sure: retake the photo or contact an agriculture officer.",
+    "officerAdviceTitle": "Advice"
   }
 }

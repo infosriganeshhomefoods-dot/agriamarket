@@ -3,6 +3,7 @@ import os
 from fastapi import Depends, FastAPI, Header, HTTPException
 
 from app.routers.forecast import router as forecast_router
+from app.routers.leaf import router as leaf_router
 
 
 def verify_api_key(x_api_key: str = Header(default="")) -> None:
@@ -13,6 +14,7 @@ def verify_api_key(x_api_key: str = Header(default="")) -> None:
 
 app = FastAPI(title="AgriMarket ML Service", version="1.0.0")
 app.include_router(forecast_router)
+app.include_router(leaf_router)
 
 
 @app.get("/health")

@@ -6,6 +6,7 @@ import cors from 'cors';
 import cookieParser from 'cookie-parser';
 import rateLimit from 'express-rate-limit';
 import healthRoutes from './routes/health.js';
+import healthCheckRoutes from './routes/healthCheck.js';
 import authRoutes from './routes/auth.js';
 import metaRoutes from './routes/meta.js';
 import priceRoutes from './routes/prices.js';
@@ -33,6 +34,7 @@ const authLimiter = rateLimit({
 });
 
 app.use('/api/health', healthRoutes);
+app.use('/api/health', healthCheckRoutes);
 app.use('/api/auth', authLimiter, authRoutes);
 app.use('/api/meta', metaRoutes);
 app.use('/api/prices', priceRoutes);
