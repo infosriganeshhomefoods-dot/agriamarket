@@ -68,9 +68,15 @@ def validate_price_record(row: Dict[str, Any]) -> Tuple[bool, Optional[Dict[str,
         return False, None, f"Unsupported price unit: {unit_raw}"
     multiplier = ALLOWED_UNITS[unit_raw]
 
-    min_p = parse_positive_float(row.get("min_price") or row.get("Min_Price") or row.get("minPrice"))
-    max_p = parse_positive_float(row.get("max_price") or row.get("Max_Price") or row.get("maxPrice"))
-    mod_p = parse_positive_float(row.get("modal_price") or row.get("Modal_Price") or row.get("modalPrice"))
+    min_p = parse_positive_float(
+        row.get("min_price") or row.get("Min_Price") or row.get("Min_x0020_Price") or row.get("minPrice")
+    )
+    max_p = parse_positive_float(
+        row.get("max_price") or row.get("Max_Price") or row.get("Max_x0020_Price") or row.get("maxPrice")
+    )
+    mod_p = parse_positive_float(
+        row.get("modal_price") or row.get("Modal_Price") or row.get("Modal_x0020_Price") or row.get("modalPrice")
+    )
     if min_p is None or max_p is None or mod_p is None:
         return False, None, "Missing or non-positive price"
 

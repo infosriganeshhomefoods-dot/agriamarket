@@ -27,6 +27,7 @@ function AdminPortalPage() {
     backend: string
     aiService: string
     counts: Record<string, number>
+    syncStatus?: { lastSyncAt: string | null; lastSyncError: string | null }
   } | null>(null)
 
   useEffect(() => {
@@ -162,14 +163,18 @@ function AdminPortalPage() {
                 <dd className="font-semibold uppercase">{live ? live.aiService : 'offline'}</dd>
               </div>
               <div className="flex justify-between border-b pb-2">
-                <dt className="text-muted-foreground">Price / Weather / IoT Readings</dt>
+                <dt className="text-muted-foreground">Official / DEMO / Weather</dt>
                 <dd className="font-semibold tabular-nums">
-                  {live ? `${live.counts.prices} / ${live.counts.weather} / ${live.counts.readings}` : 'Start backend'}
+                  {live ? `${live.counts.officialPrices ?? 0} / ${live.counts.demoPrices ?? 0} / ${live.counts.weather}` : 'Start backend'}
                 </dd>
               </div>
+              <div className="flex justify-between border-b pb-2">
+                <dt className="text-muted-foreground">Last Official Sync</dt>
+                <dd className="font-semibold">{live?.syncStatus?.lastSyncAt ? new Date(live.syncStatus.lastSyncAt).toLocaleString() : 'Never'}</dd>
+              </div>
               <div className="flex justify-between">
-                <dt className="text-muted-foreground">Last Telemetry Poll</dt>
-                <dd className="font-semibold">{live ? new Date(live.checkedAt).toLocaleTimeString() : '—'}</dd>
+                <dt className="text-muted-foreground">API Sync Error</dt>
+                <dd className="font-semibold text-destructive">{live?.syncStatus?.lastSyncError || 'None'}</dd>
               </div>
             </dl>
           </section>

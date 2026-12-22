@@ -1,5 +1,6 @@
 const express = require('express');
 const env = require('../config/env');
+const { getSyncStatus } = require('../jobs/liveSyncJob');
 const { Price, Weather, Forecast, Listing, Buyer, Device, Reading } = require('../models');
 
 const router = express.Router();
@@ -10,9 +11,11 @@ router.get('/health', (_req, res) => {
 
 router.get('/monitoring/live', async (_req, res, next) => {
   try {
-    const [priceCount, weatherCount, forecastCount, listingCount, buyerCount, deviceCount, readingCount] =
+    const [priceCount, officialPriceCount, demoPriceCount, weatherCount, forecastCount, listingCount, buyerCount, deviceCount, readingCount] =
       await Promise.all([
         Price.countDocuments(),
+        Price.countDocuments({ classification: { $in: ['OFFICIAL_API', 'OFFICIAL_CSV'] } }),
+        Price.countDocuments({ classification: 'DEMO' }),
         Weather.countDocuments(),
         Forecast.countDocuments(),
         Listing.countDocuments(),
@@ -38,6 +41,8 @@ router.get('/monitoring/live', async (_req, res, next) => {
       aiService: aiStatus,
       counts: {
         prices: priceCount,
+        officialPrices: officialPriceCount,
+        demoPrices: demoPriceCount,
         weather: weatherCount,
         forecasts: forecastCount,
         listings: listingCount,
@@ -45,6 +50,7 @@ router.get('/monitoring/live', async (_req, res, next) => {
         devices: deviceCount,
         readings: readingCount,
       },
+      syncStatus: getSyncStatus(),
       latestPriceDate: latestPrice ? latestPrice.date : null,
       latestPriceSource: latestPrice ? latestPrice.source : null,
       latestWeather,

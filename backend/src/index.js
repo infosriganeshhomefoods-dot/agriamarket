@@ -1,5 +1,6 @@
 const env = require('./config/env');
 const { connectDb } = require('./config/db');
+const { syncOpenMeteoWeather, syncDataGovPrices } = require('./jobs/liveSyncJob');
 const app = require('./app');
 
 async function start() {
@@ -7,6 +8,13 @@ async function start() {
   app.listen(env.port, () => {
     console.log(`AgriMarket server listening on port ${env.port}`);
   });
+
+  const intervalHours = Math.max(1, Number(process.env.DATA_SYNC_INTERVAL_HOURS) || 24);
+  const timer = setInterval(async () => {
+    await syncOpenMeteoWeather();
+    await syncDataGovPrices();
+  }, intervalHours * 60 * 60 * 1000);
+  timer.unref();
 }
 
 start().catch((err) => {

@@ -1,4 +1,5 @@
 const express = require('express');
+const mongoose = require('mongoose');
 const { Price, Forecast, Weather } = require('../models');
 const { callMl } = require('../services/mlClient');
 const { calcSupplyIndex } = require('../utils/formulas');
@@ -17,9 +18,12 @@ router.get('/meta/crops', async (_req, res, next) => {
 
 router.get('/prices/history', async (req, res, next) => {
   try {
-    const { crop, market, from, to } = req.query;
+    const { crop, market, from, to, includeDemo } = req.query;
     if (!crop) return res.status(400).json({ message: 'crop is required' });
     const filter = { commodity: crop };
+    if (includeDemo !== 'true') {
+      filter.classification = mongoose.trusted({ $in: ['OFFICIAL_API', 'OFFICIAL_CSV'] });
+    }
     if (market) filter.market = market;
     if (from || to) {
       filter.date = {};
@@ -38,9 +42,12 @@ router.get('/prices/history', async (req, res, next) => {
 
 router.get('/prices/compare', async (req, res, next) => {
   try {
-    const { crop, date } = req.query;
+    const { crop, date, includeDemo } = req.query;
     if (!crop) return res.status(400).json({ message: 'crop is required' });
     const filter = { commodity: crop };
+    if (includeDemo !== 'true') {
+      filter.classification = mongoose.trusted({ $in: ['OFFICIAL_API', 'OFFICIAL_CSV'] });
+    }
     if (date) filter.date = new Date(date);
     const items = await Price.find(filter).sort({ date: -1, modalPrice: -1 }).limit(50);
     return res.json({ items });

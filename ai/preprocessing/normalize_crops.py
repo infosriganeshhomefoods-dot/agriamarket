@@ -8,6 +8,8 @@ CROP_ALIASES = {
     "onion": "onion",
     "paddy(dhan)(common)": "paddy",
     "paddy(dhan)": "paddy",
+    "paddy(common)": "paddy",
+    "paddy(fine/superfine/grade a)": "paddy",
     "paddy": "paddy",
     "maize": "maize",
 }

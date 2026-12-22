@@ -1,8 +1,12 @@
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
 const bcrypt = require('bcryptjs');
 const request = require('supertest');
 const { MongoMemoryServer } = require('mongodb-memory-server');
 const { connectDb, disconnectDb } = require('../src/config/db');
-const { User } = require('../src/models');
+const { importDataGovCsv } = require('../src/jobs/liveSyncJob');
+const { Price, User } = require('../src/models');
 const app = require('../src/app');
 
 let mongod;
@@ -67,5 +71,46 @@ describe('Phase 2: CSV Data Import', () => {
     const res = await request(app).get('/api/weather/latest');
     expect(res.status).toBe(200);
     expect(Array.isArray(res.body.items)).toBe(true);
+  });
+
+  test('imports data.gov.in CSV schema, deduplicates, and separates OFFICIAL from DEMO', async () => {
+    await Price.create({
+      date: new Date('2026-12-17'),
+      state: 'Andhra Pradesh',
+      district: 'Guntur',
+      market: 'Guntur',
+      commodity: 'tomato',
+      variety: 'Local',
+      grade: 'FAQ',
+      minPrice: 1000,
+      maxPrice: 1200,
+      modalPrice: 1100,
+      source: 'DEMO',
+      classification: 'DEMO',
+    });
+
+    const tmpCsv = path.join(os.tmpdir(), `datagov_${Date.now()}.csv`);
+    fs.writeFileSync(
+      tmpCsv,
+      [
+        'State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_x0020_Price,Max_x0020_Price,Modal_x0020_Price',
+        'Andhra Pradesh,Annamayya,Madanapalle,Tomato,Local,FAQ,22/12/2026,1800,2400,2100',
+        'Andhra Pradesh,Guntur,Guntur,Dry Chillies,Teja,FAQ,22/12/2026,14000,16000,15200',
+        'Maharashtra,Nagpur,APMC Nagpur,Maize,Other,FAQ,22/12/2026,2581,2691,2663',
+      ].join('\n')
+    );
+
+    const imp1 = await importDataGovCsv(tmpCsv);
+    const imp2 = await importDataGovCsv(tmpCsv);
+    fs.unlinkSync(tmpCsv);
+
+    expect(imp1.apRows).toBe(2);
+    expect(imp1.imported).toBe(2);
+    expect(imp2.imported).toBe(2); // idempotent upsert, no duplicate rows
+
+    const officialOnly = await request(app).get('/api/prices/compare?crop=tomato');
+    expect(officialOnly.status).toBe(200);
+    expect(officialOnly.body.items.length).toBe(1);
+    expect(officialOnly.body.items[0].classification).toBe('OFFICIAL_CSV');
   });
 });
