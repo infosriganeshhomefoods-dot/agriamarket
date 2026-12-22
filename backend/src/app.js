@@ -12,6 +12,7 @@ const insuranceRoutes = require('./routes/insurance');
 const iotRoutes = require('./routes/iot');
 const adminRoutes = require('./routes/admin');
 const adminImportRoutes = require('./routes/adminImport');
+const aiAgentRoutes = require('./routes/aiAgents');
 const { errorHandler } = require('./middleware/errorHandler');
 
 const app = express();
@@ -30,6 +31,7 @@ app.use('/api', insuranceRoutes);
 app.use('/api', iotRoutes);
 app.use('/api', adminRoutes);
 app.use('/api', adminImportRoutes);
+app.use('/api', aiAgentRoutes);
 
 app.use((_req, res) => {
   res.status(404).json({ message: 'Route not found' });

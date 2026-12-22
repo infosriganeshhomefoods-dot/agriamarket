@@ -28,6 +28,7 @@ export function SiteHeader() {
         >
           {(
             [
+              ['/ai-agents', { en: 'AI Agents', te: 'AI ఏజెంట్లు' }],
               ['/market', s.navMarket],
               ['/sell', s.navSell],
               ['/health', s.navHealth],

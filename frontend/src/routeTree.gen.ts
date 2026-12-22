@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminRouteImport } from './routes/admin'
+import { Route as AiAgentsRouteImport } from './routes/ai-agents'
 import { Route as AnalyticsRouteImport } from './routes/analytics'
 import { Route as BuyerRouteImport } from './routes/buyer'
 import { Route as HealthRouteImport } from './routes/health'
@@ -30,6 +31,11 @@ const IndexRoute = IndexRouteImport.update({
 const AdminRoute = AdminRouteImport.update({
   id: '/admin',
   path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiAgentsRoute = AiAgentsRouteImport.update({
+  id: '/ai-agents',
+  path: '/ai-agents',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AnalyticsRoute = AnalyticsRouteImport.update({
@@ -86,6 +92,7 @@ const StorageRoute = StorageRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
+  '/ai-agents': typeof AiAgentsRoute
   '/analytics': typeof AnalyticsRoute
   '/buyer': typeof BuyerRoute
   '/health': typeof HealthRoute
@@ -100,6 +107,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
+  '/ai-agents': typeof AiAgentsRoute
   '/analytics': typeof AnalyticsRoute
   '/buyer': typeof BuyerRoute
   '/health': typeof HealthRoute
@@ -115,6 +123,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
+  '/ai-agents': typeof AiAgentsRoute
   '/analytics': typeof AnalyticsRoute
   '/buyer': typeof BuyerRoute
   '/health': typeof HealthRoute
@@ -131,6 +140,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/admin'
+    | '/ai-agents'
     | '/analytics'
     | '/buyer'
     | '/health'
@@ -145,6 +155,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/admin'
+    | '/ai-agents'
     | '/analytics'
     | '/buyer'
     | '/health'
@@ -159,6 +170,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/admin'
+    | '/ai-agents'
     | '/analytics'
     | '/buyer'
     | '/health'
@@ -174,6 +186,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdminRoute: typeof AdminRoute
+  AiAgentsRoute: typeof AiAgentsRoute
   AnalyticsRoute: typeof AnalyticsRoute
   BuyerRoute: typeof BuyerRoute
   HealthRoute: typeof HealthRoute
@@ -200,6 +213,13 @@ declare module '@tanstack/react-router' {
       path: '/admin'
       fullPath: '/admin'
       preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-agents': {
+      id: '/ai-agents'
+      path: '/ai-agents'
+      fullPath: '/ai-agents'
+      preLoaderRoute: typeof AiAgentsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/analytics': {
@@ -278,6 +298,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdminRoute: AdminRoute,
+  AiAgentsRoute: AiAgentsRoute,
   AnalyticsRoute: AnalyticsRoute,
   BuyerRoute: BuyerRoute,
   HealthRoute: HealthRoute,

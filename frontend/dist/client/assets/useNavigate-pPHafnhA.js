@@ -1,0 +1,1 @@
+import{i as e}from"./link-mWl6SL6A.js";import{f as t,m as n}from"./i18n-Bgf8BYab.js";var r=n(t(),1);function i(t){let n=e();return r.useCallback(e=>n.navigate({...e,from:e.from??t?.from}),[t?.from,n])}export{i as t};

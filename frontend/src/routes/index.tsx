@@ -38,6 +38,9 @@ function Hero() {
     <section className="overflow-hidden bg-brinjal text-white">
       <div className="mx-auto grid max-w-content lg:grid-cols-[1.15fr_1fr]">
         <div className="px-4 pt-10 pb-24 sm:px-6 lg:py-24 lg:pr-16">
+          <p className="mb-3 text-xs font-bold uppercase tracking-wider text-marigold">
+            AgriMarket Intelligence AI · Final Year Project
+          </p>
           <h1 className="title-xl">{t(s.heroTitle)}</h1>
           <p className="mt-6 max-w-[34rem] text-lg text-white/85">
             {t(s.heroBody)}
@@ -51,6 +54,13 @@ function Hero() {
                 {t(s.heroCta)}
                 <ArrowRight aria-hidden />
               </Link>
+            </Button>
+            <Button
+              asChild
+              variant="ghost"
+              className="h-13 border border-white/40 px-6 text-base has-[>svg]:px-6 text-white hover:bg-white/10 hover:text-white"
+            >
+              <Link to="/ai-agents">{t({ en: 'Explore AI Agents', te: 'AI ఏజెంట్లను చూడండి' })}</Link>
             </Button>
             <Button
               asChild
