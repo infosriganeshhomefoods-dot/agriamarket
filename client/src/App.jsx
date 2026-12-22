@@ -19,6 +19,9 @@ import Storage from './pages/Storage.jsx';
 import AdminContent from './pages/AdminContent.jsx';
 import Insurance from './pages/Insurance.jsx';
 import Devices from './pages/Devices.jsx';
+import FarmerDashboard from './pages/FarmerDashboard.jsx';
+import AdminMonitoring from './pages/AdminMonitoring.jsx';
+import Settings from './pages/Settings.jsx';
 
 function NotFound() {
   const { t } = useTranslation();
@@ -55,6 +58,9 @@ export default function App() {
           <Route path="/admin/content" element={<AdminContent />} />
           <Route path="/insurance" element={<Insurance />} />
           <Route path="/devices" element={<Devices />} />
+          <Route path="/farmer" element={<FarmerDashboard />} />
+          <Route path="/admin/monitoring" element={<AdminMonitoring />} />
+          <Route path="/settings" element={<Settings />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

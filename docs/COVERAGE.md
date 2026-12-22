@@ -15,7 +15,7 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 6 | System architecture, 8 modules, data flow, use cases, sequence diagram | 0 | done | [docs/architecture.md](architecture.md) |
 | 7 | Setup, folder structure, env examples, Git workflow | 0 | done | [.gitignore](../.gitignore), env examples, lock files |
 | 8 | Data sources, cleaning rules, Rs/quintal, master name list, download dates | 2 | done | `ml-service/training/{fetch_prices,clean_prices,master_names,merge_weather}.py`, `test_cleaning.py` |
-| 9 | Four analytics levels, 7 EDA checks, supply signals, crop choice info, dashboard | 2, 10 | partial | `ml-service/notebooks/eda.ipynb`, `server/src/utils/signals.js`, `/api/prices/signals` (dashboard in Phase 3/10) |
+| 9 | Four analytics levels, 7 EDA checks, supply signals, crop choice info, dashboard | 2, 10 | done | `eda.ipynb`, `signals.js`, `/api/prices/signals`, `Market.jsx`, `FarmerDashboard.jsx` |
 | 10 | ML forecasting (horizons 1–7, models, walk-forward, shock, SHAP) | 3 | done | `ml-service/app/{features,shock,routers/forecast}.py`, `training/train_price.py`, `test_forecast.py` |
 | 11 | Deep learning (LSTM, EfficientNetB0 leaf classifier, Grad-CAM, AI endpoints) | 3, 4 | done | `leaf_training_colab.ipynb`, `train_leaf.py`, `evaluate_leaf.py`, `app/routers/leaf.py`, `test_leaf.py` |
 | 12 | Soil OCR, rules engine, example causes, ESP32 15-min, TLS, calibration, pH, optional NPK | 5, 9 | done | Soil OCR/rules + `esp32_node.ino`, `simulator.js`, `/api/iot/*`, `Devices.jsx` |
@@ -25,10 +25,10 @@ Status values: `done`, `partial`, `pending`, `future`.
 | 16 | Crop insurance PMFBY Method 1 (redirect), Method 2 (future), premium facts | 8 | done | `insurance.js`, `Insurance.jsx`, `insurance.test.js`, `Insurance.test.jsx` |
 | 17 | Telugu & English voice support (speak/listen, typing fallback, confirm numbers) | 8 | done | `client/src/utils/voice.js`, `Insurance.jsx`, `Preserve.jsx` |
 | 18 | Database design (all 14 MongoDB collections and indexes) | 1 | done | 18 Mongoose models in `server/src/models/` |
-| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | done | All API routes from Section 6 (Phase 10 adds admin monitoring/audit) |
-| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | partial | Added `/devices` page |
-| 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | pending | — |
-| 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Phase 0 health tests |
+| 19 | Backend Express API routes & scheduled daily job with logs | 1–9 | done | All API routes including `/api/admin/{monitoring,audit}` |
+| 20 | Frontend React pages (mobile-first 360px, Telugu default, Recharts forecast) | 3–10 | done | All 20+ React screens implemented including `/farmer`, `/admin/monitoring`, `/settings` |
+| 21 | Cybersecurity & privacy (DPDP Act, controls, audit, backup/restore, ZAP) | 10 | done | Helmet CSP, `sanitizeFilter`, Zod, RBAC, [SECURITY_AND_TESTING.md](SECURITY_AND_TESTING.md) |
+| 22 | Testing (unit, API, model, integration, usability with 5+ farmers, T1–T20) | 10 | partial | Automated unit/API/UI tests T1–T20 pass; 5-farmer live usability checklist in [SECURITY_AND_TESTING.md](SECURITY_AND_TESTING.md) |
 | 23 | Deployment & monitoring (Netlify/Vercel, Render, Atlas, CI, private storage, retraining) | 11 | pending | — |
 | 24 | 16-week implementation plan & team roles | 0 | done | [docs/plan.md](plan.md) |
 | 25 | Results (filled only from real runs, with data period, crops, markets, screenshots) | 3, 4, 11 | pending | — |
@@ -76,8 +76,8 @@ Status values: `done`, `partial`, `pending`, `future`.
 | T16 | Insurance with missing area shows field error | 8, 10 | done | `server/tests/insurance.test.js`, `client/src/pages/Insurance.test.jsx` |
 | T17 | Voice unsupported browser still allows typing | 8, 10 | done | `client/src/pages/Insurance.test.jsx` |
 | T18 | ML service down shows clear message (503) | 3, 10 | done | `server/tests/forecast.test.js` |
-| T19 | Telugu and English both display correctly | 0, 10 | partial | Landing i18n test in Phase 0 |
-| T20 | Pages work at 360 px width | 0, 10 | pending | — |
+| T19 | Telugu and English both display correctly | 0, 10 | done | `App.test.jsx`, `ResponsiveAndI18n.test.jsx` |
+| T20 | Pages work at 360 px width | 0, 10 | done | `ResponsiveAndI18n.test.jsx` |
 
 ## 4. Section 15 Additional Requirements
 

@@ -23,12 +23,33 @@ import storageRoutes from './routes/storage.js';
 import guidanceRoutes from './routes/guidance.js';
 import insuranceRoutes from './routes/insurance.js';
 import iotRoutes from './routes/iot.js';
+import adminMonitoringRoutes from './routes/adminMonitoring.js';
 
 mongoose.set('sanitizeFilter', true);
 
 const app = express();
 
-app.use(helmet());
+app.use(
+  helmet({
+    contentSecurityPolicy: {
+      directives: {
+        defaultSrc: ["'self'"],
+        scriptSrc: ["'self'"],
+        styleSrc: ["'self'", "'unsafe-inline'"],
+        imgSrc: ["'self'", 'data:', 'blob:'],
+        connectSrc: ["'self'", process.env.CLIENT_ORIGIN || 'http://localhost:5173']
+      }
+    }
+  })
+);
+if (process.env.NODE_ENV === 'production') {
+  app.use((req, res, next) => {
+    if (req.headers['x-forwarded-proto'] && req.headers['x-forwarded-proto'] !== 'https') {
+      return res.redirect(301, `https://${req.headers.host}${req.originalUrl}`);
+    }
+    return next();
+  });
+}
 app.use(
   cors({
     origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173',
@@ -52,6 +73,7 @@ app.use('/api/meta', metaRoutes);
 app.use('/api/prices', priceRoutes);
 app.use('/api/admin/data', adminDataRoutes);
 app.use('/api/admin/buyers', adminBuyerRoutes);
+app.use('/api/admin', adminMonitoringRoutes);
 app.use('/api/admin', adminContentRoutes);
 app.use('/api/listings', listingRoutes);
 app.use('/api/buyers', buyerRoutes);

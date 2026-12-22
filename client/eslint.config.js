@@ -16,6 +16,7 @@ export default [
         FormData: 'readonly',
         File: 'readonly',
         Blob: 'readonly',
+        Event: 'readonly',
         console: 'readonly',
         describe: 'readonly',
         it: 'readonly',

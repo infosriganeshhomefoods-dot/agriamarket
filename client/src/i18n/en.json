@@ -163,7 +163,10 @@
     "contentTitle": "Admin Content Management",
     "addStorage": "Add Storage Facility",
     "publishGuidance": "Publish Crop Guidance",
-    "updateRule": "Update Soil Crop Rule"
+    "updateRule": "Update Soil Crop Rule",
+    "monitoringTitle": "Admin Monitoring & Audit",
+    "freshnessTitle": "Data Freshness & Jobs",
+    "auditTitle": "Audit Log"
   },
   "preserve": {
     "title": "Harvesting & Preservation Guidance",
@@ -242,5 +245,23 @@
     "chartTitle": "Sensor Time Series",
     "noReadings": "No readings recorded yet.",
     "latest": "Latest reading"
+  },
+  "dashboard": {
+    "title": "Farmer Dashboard",
+    "loading": "Loading dashboard...",
+    "loadError": "Failed to load dashboard.",
+    "todayPrice": "Today's Price",
+    "pendingOffers": "Pending Offers",
+    "miniChart": "7-Day Price Trend"
+  },
+  "settings": {
+    "title": "Settings",
+    "mandal": "Mandal",
+    "saveBtn": "Save Profile",
+    "saved": "Profile updated.",
+    "saveError": "Failed to update profile.",
+    "deleteTitle": "Delete Account",
+    "deleteBtn": "Delete My Account",
+    "deleteError": "Account deletion failed."
   }
 }
