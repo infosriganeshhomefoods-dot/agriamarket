@@ -1,0 +1,3 @@
+neuralforecast
+pymongo[srv]
+pandas
