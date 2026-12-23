@@ -30,12 +30,29 @@ function AdminPortalPage() {
     syncStatus?: { lastSyncAt: string | null; lastSyncError: string | null }
   } | null>(null)
 
+  const [indiaSync, setIndiaSync] = useState<{
+    apiConnected: boolean
+    authConfigured: boolean
+    lastSuccessfulSyncAt: string | null
+    nextScheduledSyncAt: string | null
+    recordsFetched: number
+    recordsImported: number
+    recordsUpdated: number
+    duplicatesSkipped: number
+    recordsRejected: number
+    lastError: string | null
+  } | null>(null)
+
   useEffect(() => {
     let active = true
     const poll = async () => {
       try {
-        const res = await fetch(`${API_BASE}/monitoring/live`)
+        const [res, mRes] = await Promise.all([
+          fetch(`${API_BASE}/monitoring/live`),
+          fetch(`${API_BASE}/mandi/sync/status`),
+        ])
         if (res.ok && active) setLive((await res.json()) as typeof live)
+        if (mRes.ok && active) setIndiaSync((await mRes.json()) as typeof indiaSync)
       } catch {
         // offline
       }
@@ -47,6 +64,19 @@ function AdminPortalPage() {
       clearInterval(timer)
     }
   }, [])
+
+  const syncIndiaMandiNow = async () => {
+    setMsg(null)
+    try {
+      const res = await apiFetch<{ ok: boolean; imported?: number; updated?: number; error?: string }>(
+        '/mandi/sync',
+        { method: 'POST' },
+      )
+      setMsg(res.ok ? `India Mandi sync complete: ${res.imported} imported, ${res.updated} updated.` : `Sync failed: ${res.error}`)
+    } catch (err) {
+      setMsg(err instanceof Error ? err.message : 'Admin login required')
+    }
+  }
 
   const syncLiveNow = async () => {
     setMsg(null)
@@ -176,7 +206,24 @@ function AdminPortalPage() {
                 <dt className="text-muted-foreground">API Sync Error</dt>
                 <dd className="font-semibold text-destructive">{live?.syncStatus?.lastSyncError || 'None'}</dd>
               </div>
+              <div className="flex justify-between border-t pt-2">
+                <dt className="text-muted-foreground">India Mandi API (3h Sync)</dt>
+                <dd className="font-semibold">
+                  {indiaSync ? `${indiaSync.apiConnected ? 'Connected' : 'Standby'} · Auth: ${indiaSync.authConfigured ? 'Key Set' : 'Public/Unset'}` : '—'}
+                </dd>
+              </div>
+              <div className="flex justify-between">
+                <dt className="text-muted-foreground">Fetched / Imported / Rejected</dt>
+                <dd className="font-semibold tabular-nums">
+                  {indiaSync ? `${indiaSync.recordsFetched} / ${indiaSync.recordsImported} / ${indiaSync.recordsRejected}` : '—'}
+                </dd>
+              </div>
             </dl>
+            <div className="mt-4">
+              <Button type="button" size="sm" onClick={syncIndiaMandiNow}>
+                <RefreshCw className="size-3.5" /> Sync India Mandi Now (Admin)
+              </Button>
+            </div>
           </section>
         </div>
       </div>

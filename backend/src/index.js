@@ -1,6 +1,7 @@
 const env = require('./config/env');
 const { connectDb } = require('./config/db');
 const { syncOpenMeteoWeather, syncDataGovPrices } = require('./jobs/liveSyncJob');
+const { scheduleIndiaMandiSync } = require('./jobs/indiaMandiSyncJob');
 const app = require('./app');
 
 async function start() {
@@ -15,6 +16,7 @@ async function start() {
     await syncDataGovPrices();
   }, intervalHours * 60 * 60 * 1000);
   timer.unref();
+  scheduleIndiaMandiSync();
 }
 
 start().catch((err) => {

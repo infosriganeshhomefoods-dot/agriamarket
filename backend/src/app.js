@@ -13,6 +13,7 @@ const iotRoutes = require('./routes/iot');
 const adminRoutes = require('./routes/admin');
 const adminImportRoutes = require('./routes/adminImport');
 const aiAgentRoutes = require('./routes/aiAgents');
+const mandiRoutes = require('./routes/mandi');
 const { errorHandler } = require('./middleware/errorHandler');
 
 const app = express();
@@ -32,6 +33,7 @@ app.use('/api', iotRoutes);
 app.use('/api', adminRoutes);
 app.use('/api', adminImportRoutes);
 app.use('/api', aiAgentRoutes);
+app.use('/api', mandiRoutes);
 
 app.use((_req, res) => {
   res.status(404).json({ message: 'Route not found' });

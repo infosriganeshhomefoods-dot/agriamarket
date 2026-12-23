@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { ArrowRight, TriangleAlert } from 'lucide-react'
 import { ArrivalsChart, DriverBars, PriceChart } from '@/components/site/charts'
+import { LiveMandiBoard } from '@/components/site/LiveMandiBoard'
 import {
   CropPicker,
   ListenButton,
@@ -85,6 +86,8 @@ function MarketPage() {
       )}
       <main className="mx-auto max-w-content px-4 py-8 sm:px-6 lg:py-12">
         <h1 className="title-lg">{t(s.marketTitle)}</h1>
+
+        <LiveMandiBoard crop={crop.id} />
 
         <div className="mt-6 grid gap-5 lg:grid-cols-[1.6fr_1fr_1fr] lg:items-start">
           <CropPicker value={crop.id} onChange={(id) => show({ crop: id })} />
