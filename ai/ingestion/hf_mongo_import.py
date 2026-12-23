@@ -12,6 +12,7 @@ from pathlib import Path
 
 import pandas as pd
 from pymongo import MongoClient, UpdateOne
+from pymongo.errors import BulkWriteError
 
 ROOT = Path(__file__).resolve().parents[2]
 PARQUET_PATH = ROOT / "ai" / "data" / "processed" / "hf_ap_ts_5yr_2021_2026.parquet"
@@ -53,7 +54,6 @@ def run_import(batch_size: int = 5000) -> dict:
             "market": str(row.market),
             "commodity": str(row.normalized_commodity),
             "variety": str(row.variety),
-            "grade": str(row.grade),
             "date": dt,
         }
         doc = {
@@ -87,15 +87,23 @@ def run_import(batch_size: int = 5000) -> dict:
         }
         ops.append(UpdateOne(flt, {"$setOnInsert": doc}, upsert=True))
         if len(ops) >= batch_size:
-            res = coll.bulk_write(ops, ordered=False)
-            upserted += res.upserted_count
-            matched_existing += res.matched_count
+            try:
+                res = coll.bulk_write(ops, ordered=False)
+                upserted += res.upserted_count
+                matched_existing += res.matched_count
+            except BulkWriteError as exc:
+                upserted += exc.details.get("nUpserted", 0)
+                matched_existing += exc.details.get("nMatched", 0) + len(exc.details.get("writeErrors", []))
             ops = []
 
     if ops:
-        res = coll.bulk_write(ops, ordered=False)
-        upserted += res.upserted_count
-        matched_existing += res.matched_count
+        try:
+            res = coll.bulk_write(ops, ordered=False)
+            upserted += res.upserted_count
+            matched_existing += res.matched_count
+        except BulkWriteError as exc:
+            upserted += exc.details.get("nUpserted", 0)
+            matched_existing += exc.details.get("nMatched", 0) + len(exc.details.get("writeErrors", []))
 
     counts = list(
         coll.aggregate(

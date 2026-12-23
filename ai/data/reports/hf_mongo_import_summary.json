@@ -1,0 +1,44 @@
+{
+  "imported_at": "2026-12-23T06:03:21.735677+00:00",
+  "parquet_rows": 165891,
+  "upserted_new": 24041,
+  "skipped_existing": 141850,
+  "official_csv_before": 161,
+  "atlas_counts": [
+    {
+      "state": "Andhra Pradesh",
+      "classification": null,
+      "count": 19
+    },
+    {
+      "state": "Andhra Pradesh",
+      "classification": "COMMUNITY_HISTORICAL",
+      "count": 25091
+    },
+    {
+      "state": "Andhra Pradesh",
+      "classification": "OFFICIAL_CSV",
+      "count": 161
+    },
+    {
+      "state": "Andhra Pradesh",
+      "classification": "SECONDARY_API",
+      "count": 25
+    },
+    {
+      "state": "Telangana",
+      "classification": null,
+      "count": 1
+    },
+    {
+      "state": "Telangana",
+      "classification": "COMMUNITY_HISTORICAL",
+      "count": 138945
+    },
+    {
+      "state": "Telangana",
+      "classification": "SECONDARY_API",
+      "count": 7
+    }
+  ]
+}
