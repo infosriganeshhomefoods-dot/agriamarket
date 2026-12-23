@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-23T16:34:56.013783+00:00",
+  "total_rows": 15975,
+  "observed_rows": 13882,
+  "columns": 43,
+  "splits": {
+    "train": 11239,
+    "val": 2730,
+    "test": 2006
+  },
+  "date_min": "2021-12-01",
+  "date_max": "2026-04-20",
+  "series_count": 10
+}
