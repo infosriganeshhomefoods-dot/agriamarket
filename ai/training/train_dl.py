@@ -8,11 +8,12 @@ from neuralforecast import NeuralForecast
 from neuralforecast.models import NHITS, PatchTST, TFT
 from neuralforecast.losses.pytorch import MQLoss
 
-H = 14
-DENSE_END = os.getenv("DENSE_END", "2026-04-20")  # move forward once the 2026 gap is filled
+H = 35  # 2 Dec 2026 to 5 Jan 2027
+STATIC_END = datetime(2026, 12, 1)
+DENSE_END = os.getenv("DENSE_END", "2026-04-20")  # use 2026-12-01 once the gap is filled
 db = MongoClient(os.environ["MONGODB_URI"])["agrimarket"]
 
-rows = db.prices.find({"classification": {"$ne": "DEMO"}},
+rows = db.prices.find({"classification": {"$ne": "DEMO"}, "date": {"$lte": STATIC_END}},
     {"_id": 0, "date": 1, "state": 1, "commodity": 1, "normalizedCommodity": 1, "modalPrice": 1})
 raw = pd.DataFrame(rows)
 raw["crop"] = raw.get("normalizedCommodity", raw["commodity"]).fillna(raw["commodity"])
@@ -36,7 +37,7 @@ def models():
               scaler_type="robust", random_seed=42)
     return [NHITS(**kw), PatchTST(**kw), TFT(**kw)]
 
-# Backtest on 12 unseen 14-day windows, scoring only days with real prices
+# Backtest on 12 unseen 35-day windows, scoring only days with real prices
 dense = df[df.ds <= DENSE_END]
 cv = NeuralForecast(models(), freq="D").cross_validation(dense, n_windows=12, step_size=H).reset_index()
 cv = cv.merge(dense[["unique_id", "ds", "available_mask"]], on=["unique_id", "ds"])
