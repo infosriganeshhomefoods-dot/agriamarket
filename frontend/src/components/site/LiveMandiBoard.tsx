@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { Bell, Download, RefreshCw, Trash2, TrendingUp } from 'lucide-react'
+import { Link } from '@tanstack/react-router'
+import { Bell, CalendarRange, Download, PackageCheck, RefreshCw, Trash2, TrendingUp } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { API_BASE } from '@/lib/auth'
 import { rupees } from '@/lib/format'
+import { useLang } from '@/lib/i18n'
 
 type StateSummary = {
   state: string
@@ -97,7 +99,39 @@ type PriceAlertItem = {
   triggered: boolean
 }
 
+type SeasonalityPoint = {
+  month: number
+  avgModalPrice: number
+  recordsCount: number
+}
+
+const MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+const PRESERVATION_TIPS: Record<string, { sign: { en: string; te: string }; storage: { en: string; te: string } }> = {
+  paddy: {
+    sign: { en: 'Most grains straw coloured', te: 'గింజలు గడ్డి రంగులోకి మారినప్పుడు' },
+    storage: { en: 'Dry to 12–14% moisture; clean, raised, moisture-proof storage.', te: '12–14% తేమకు ఆరబెట్టి, పొడి & ఎత్తైన గోదాములో నిల్వ చేయండి.' },
+  },
+  maize: {
+    sign: { en: 'Dry husk, hard grain', te: 'పొట్టు ఎండి గింజ గట్టిపడినప్పుడు' },
+    storage: { en: 'Dry to ~12% moisture; control insects; use hermetic storage bags.', te: '12% తేమకు ఆరబెట్టి, పురుగుల నియంత్రణతో హెర్మెటిక్ సంచుల్లో నిల్వ చేయండి.' },
+  },
+  onion: {
+    sign: { en: 'Neck fall', te: 'కాండం వాలిపోయినప్పుడు' },
+    storage: { en: 'Cure in shade and store in ventilated racks.', te: 'నీడలో ఆరబెట్టి, గాలి వెలుతురు ఉన్న చోట నిల్వ చేయండి.' },
+  },
+  tomato: {
+    sign: { en: 'Mature green to breaker stage for distance', te: 'దూర రవాణాకు పచ్చి నుండి దోర దశలో' },
+    storage: { en: 'Use shaded crates at 12–15 °C; process surplus into puree.', te: '12–15 °C వద్ద క్రేట్లలో ఉంచండి; మిగులును ప్యూరీగా మార్చండి.' },
+  },
+  chilli: {
+    sign: { en: 'Fully red for dry chilli', te: 'ఎండు మిర్చికి పూర్తిగా ఎర్రబడినప్పుడు' },
+    storage: { en: 'Dry to ~10% moisture; keep off damp floors; cold storage for long hold.', te: '10% తేమకు ఆరబెట్టి, తడి నేలకు దూరంగా కోల్డ్ స్టోరేజీలో ఉంచండి.' },
+  },
+}
+
 export function LiveMandiBoard({ crop }: { crop: string }) {
+  const { t } = useLang()
   const [viewMode, setViewMode] = useState<'latest' | 'historical'>('latest')
   const [summary, setSummary] = useState<MandiSummary | null>(null)
   const [stateFilter, setStateFilter] = useState<'all' | 'Andhra Pradesh' | 'Telangana'>('all')
@@ -111,6 +145,7 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
   const [weather, setWeather] = useState<WeatherForecast | null>(null)
   const [bestMandis, setBestMandis] = useState<BestMandiItem[]>([])
   const [alerts, setAlerts] = useState<PriceAlertItem[]>([])
+  const [seasonality, setSeasonality] = useState<SeasonalityPoint[]>([])
   const [alertTarget, setAlertTarget] = useState('2500')
   const [alertState, setAlertState] = useState<'Andhra Pradesh' | 'Telangana'>('Andhra Pradesh')
   const [qtyQuintals, setQtyQuintals] = useState('20')
@@ -145,12 +180,13 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
         fetch(`${API_BASE}/weather/forecast`),
         fetch(`${API_BASE}/mandi/best-mandis?commodity=${encodeURIComponent(crop)}&state=${encodeURIComponent(stateFilter)}`),
         fetch(`${API_BASE}/alerts`),
+        fetch(`${API_BASE}/mandi/seasonality?commodity=${encodeURIComponent(crop)}&state=${encodeURIComponent(stateFilter)}`),
       ]
       if (viewMode === 'historical') {
         requests.push(fetch(`${API_BASE}/mandi/history?${cmpQ.toString()}&commodity=${encodeURIComponent(crop)}`))
       }
 
-      const [sumRes, distRes, mktRes, priceRes, cmpRes, wxRes, bestRes, alertRes, histRes] = await Promise.all(requests)
+      const [sumRes, distRes, mktRes, priceRes, cmpRes, wxRes, bestRes, alertRes, seaRes, histRes] = await Promise.all(requests)
       if (!sumRes.ok || !priceRes.ok) throw new Error('Backend mandi API unavailable')
 
       setSummary((await sumRes.json()) as MandiSummary)
@@ -178,6 +214,10 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
       if (alertRes.ok) {
         const aJson = (await alertRes.json()) as { items?: PriceAlertItem[] }
         setAlerts(aJson.items ?? [])
+      }
+      if (seaRes.ok) {
+        const sJson = (await seaRes.json()) as { items?: SeasonalityPoint[] }
+        setSeasonality(sJson.items ?? [])
       }
       if (histRes && histRes.ok) {
         const hJson = (await histRes.json()) as { series?: HistoryPoint[] }
@@ -511,6 +551,61 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
           </div>
         )}
       </div>
+
+      {seasonality.length > 0 && (
+        <div className="mt-5 rounded-xl border bg-background/60 p-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider">
+              <CalendarRange className="size-4 text-primary" />
+              5-Year Monthly Seasonality ({crop.toUpperCase()})
+            </h3>
+            {(() => {
+              const peak = [...seasonality].sort((a, b) => b.avgModalPrice - a.avgModalPrice)[0]
+              return (
+                <span className="text-xs font-semibold text-emerald-700">
+                  Peak Avg Month: {MONTH_NAMES[(peak.month - 1) % 12]} ({rupees(peak.avgModalPrice)}/q)
+                </span>
+              )
+            })()}
+          </div>
+          <div className="mt-3 grid grid-cols-6 gap-1.5 sm:grid-cols-12">
+            {seasonality.map((pt) => {
+              const maxM = Math.max(1, ...seasonality.map((x) => x.avgModalPrice))
+              const pct = Math.max(12, Math.round((pt.avgModalPrice / maxM) * 100))
+              return (
+                <div key={pt.month} className="flex flex-col items-center text-[10px]">
+                  <div className="flex h-14 w-full items-end rounded bg-secondary/40 p-0.5">
+                    <div
+                      className="w-full rounded bg-primary/80"
+                      style={{ height: `${pct}%` }}
+                      title={`${MONTH_NAMES[(pt.month - 1) % 12]}: ${rupees(pt.avgModalPrice)}/q (${pt.recordsCount} obs)`}
+                    />
+                  </div>
+                  <span className="mt-1 font-medium">{MONTH_NAMES[(pt.month - 1) % 12]}</span>
+                </div>
+              )
+            })}
+          </div>
+        </div>
+      )}
+
+      {PRESERVATION_TIPS[crop] && (
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border bg-amber-50/50 p-4 text-xs">
+          <div className="space-y-1">
+            <h3 className="flex items-center gap-1.5 font-bold uppercase tracking-wider text-amber-900">
+              <PackageCheck className="size-4 text-amber-700" />
+              {t({ en: `Harvest & Storage Guide (${crop.toUpperCase()})`, te: `కోత & నిల్వ సూచన (${crop.toUpperCase()})` })}
+            </h3>
+            <p>
+              <strong>{t({ en: 'Harvest Sign:', te: 'కోత సంకేతం:' })}</strong> {t(PRESERVATION_TIPS[crop].sign)} ·{' '}
+              <strong>{t({ en: 'Storage:', te: 'నిల్వ:' })}</strong> {t(PRESERVATION_TIPS[crop].storage)}
+            </p>
+          </div>
+          <Link to="/storage" className="shrink-0 rounded-lg bg-amber-700 px-3 py-1.5 font-semibold text-white hover:bg-amber-800">
+            {t({ en: 'Find Cold Storage →', te: 'కోల్డ్ స్టోరేజ్ చూడండి →' })}
+          </Link>
+        </div>
+      )}
 
       {viewMode === 'historical' && historicalChart.months.length > 0 && (
         <div className="mt-6 rounded border bg-background/60 p-4">

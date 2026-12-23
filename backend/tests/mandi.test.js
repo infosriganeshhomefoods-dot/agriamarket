@@ -217,6 +217,11 @@ describe('India Mandi API & /api/mandi/* endpoints', () => {
     expect(sumRes.body.districtCountByState.Telangana).toBeGreaterThanOrEqual(1);
     expect(sumRes.body.districtCountByState['Andhra Pradesh']).toBeGreaterThanOrEqual(1);
 
+    const seaRes = await request(app).get('/api/mandi/seasonality?state=all');
+    expect(seaRes.status).toBe(200);
+    expect(Array.isArray(seaRes.body.items)).toBe(true);
+    expect(seaRes.body.items.length).toBeGreaterThanOrEqual(1);
+
     // Partial failure: Telangana returns 404 (non-retryable), AP succeeds
     global.fetch = jest.fn().mockImplementation(async (url) => {
       if (String(url).includes('Telangana')) {

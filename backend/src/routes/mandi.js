@@ -54,6 +54,34 @@ router.get('/mandi/prices', async (req, res, next) => {
   }
 });
 
+router.get('/mandi/seasonality', async (req, res, next) => {
+  try {
+    const filter = buildFilter(req.query, { includeHistorical: true });
+    const items = await Price.aggregate([
+      { $match: filter },
+      {
+        $group: {
+          _id: { $month: '$date' },
+          avgModalPrice: { $avg: '$modalPrice' },
+          recordsCount: { $sum: 1 },
+        },
+      },
+      {
+        $project: {
+          _id: 0,
+          month: '$_id',
+          avgModalPrice: { $round: ['$avgModalPrice', 2] },
+          recordsCount: 1,
+        },
+      },
+      { $sort: { month: 1 } },
+    ]);
+    return res.json({ items });
+  } catch (err) {
+    return next(err);
+  }
+});
+
 router.get('/mandi/ticker', async (_req, res, next) => {
   try {
     const filter = {
