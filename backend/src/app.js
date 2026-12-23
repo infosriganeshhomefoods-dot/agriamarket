@@ -19,7 +19,18 @@ const { errorHandler } = require('./middleware/errorHandler');
 const app = express();
 
 app.use(helmet());
-app.use(cors({ origin: env.clientOrigin, credentials: true }));
+const allowedOrigins = Array.from(
+  new Set([env.clientOrigin, 'http://localhost:3000', 'http://127.0.0.1:3000'].filter(Boolean))
+);
+app.use(
+  cors({
+    origin: (origin, cb) => {
+      if (!origin || allowedOrigins.includes(origin)) return cb(null, true);
+      return cb(new Error('CORS not allowed'));
+    },
+    credentials: true,
+  })
+);
 app.use(express.json({ limit: '1mb' }));
 
 app.use('/api', healthRoutes);
