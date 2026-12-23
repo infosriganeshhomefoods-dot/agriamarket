@@ -2,7 +2,7 @@ const bcrypt = require('bcryptjs');
 const request = require('supertest');
 const { MongoMemoryServer } = require('mongodb-memory-server');
 const { connectDb, disconnectDb } = require('../src/config/db');
-const { normalizeTargetCommodity, validateAndNormalizeRow } = require('../src/services/indiaMandiApi');
+const { normalizeStateName, normalizeTargetCommodity, validateAndNormalizeRow } = require('../src/services/indiaMandiApi');
 const { runIndiaMandiSync } = require('../src/jobs/indiaMandiSyncJob');
 const { Price, User } = require('../src/models');
 const app = require('../src/app');
@@ -111,7 +111,7 @@ describe('India Mandi API & /api/mandi/* endpoints', () => {
       }),
     });
 
-    const syncRes = await runIndiaMandiSync({ date: '2026-12-22' });
+    const syncRes = await runIndiaMandiSync({ date: '2026-12-22', states: ['Andhra Pradesh'] });
     global.fetch = origFetch;
 
     expect(syncRes.ok).toBe(true);
@@ -138,5 +138,102 @@ describe('India Mandi API & /api/mandi/* endpoints', () => {
     const statusRes = await request(app).get('/api/mandi/sync/status');
     expect(statusRes.status).toBe(200);
     expect(statusRes.body.intervalHours).toBe(3);
+  });
+
+  test('supports multi-state sync (AP + Telangana), state filtering, and independent state failure resilience', async () => {
+    expect(normalizeStateName('ap')).toBe('Andhra Pradesh');
+    expect(normalizeStateName('ts')).toBe('Telangana');
+    expect(normalizeStateName('Telangana')).toBe('Telangana');
+
+    const origFetch = global.fetch;
+    global.fetch = jest.fn().mockImplementation(async (url) => {
+      if (String(url).includes('Telangana')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            data: [
+              {
+                date: '2026-12-23',
+                state: 'Telangana',
+                district: 'Bhadradri Kothagudem',
+                market: 'Bhadrachalam APMC',
+                commodity: 'Paddy(Fine/Superfine/Grade A)',
+                variety: 'Samba Masuri',
+                grade: 'FAQ',
+                min_price: 3400,
+                max_price: 3600,
+                modal_price: 3500,
+              },
+            ],
+            meta: { source: { name: 'India Mandi API' } },
+          }),
+        };
+      }
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          data: [
+            {
+              date: '2026-12-23',
+              state: 'Andhra Pradesh',
+              district: 'Guntur',
+              market: 'Guntur',
+              commodity: 'Dry Chillies',
+              variety: 'Teja',
+              grade: 'FAQ',
+              min_price: 14000,
+              max_price: 16500,
+              modal_price: 15200,
+            },
+          ],
+          meta: { source: { name: 'India Mandi API' } },
+        }),
+      };
+    });
+
+    const multiRes = await runIndiaMandiSync({ date: '2026-12-23' });
+    expect(multiRes.ok).toBe(true);
+    expect(multiRes.byState['Andhra Pradesh'].imported).toBe(1);
+    expect(multiRes.byState.Telangana.imported).toBe(1);
+
+    const tgPrices = await request(app).get('/api/mandi/prices?state=Telangana');
+    expect(tgPrices.status).toBe(200);
+    expect(tgPrices.body.items.every((r) => r.state === 'Telangana')).toBe(true);
+
+    const allPrices = await request(app).get('/api/mandi/prices?state=all');
+    expect(allPrices.status).toBe(200);
+    expect(allPrices.body.items.some((r) => r.state === 'Telangana')).toBe(true);
+    expect(allPrices.body.items.some((r) => r.state === 'Andhra Pradesh')).toBe(true);
+
+    const cmpRes = await request(app).get('/api/mandi/compare?state=all');
+    expect(cmpRes.status).toBe(200);
+    expect(Array.isArray(cmpRes.body.stateComparison)).toBe(true);
+    expect(cmpRes.body.stateComparison.length).toBeGreaterThanOrEqual(2);
+
+    const sumRes = await request(app).get('/api/mandi/summary?state=all');
+    expect(sumRes.status).toBe(200);
+    expect(sumRes.body.districtCountByState.Telangana).toBeGreaterThanOrEqual(1);
+    expect(sumRes.body.districtCountByState['Andhra Pradesh']).toBeGreaterThanOrEqual(1);
+
+    // Partial failure: Telangana returns 404 (non-retryable), AP succeeds
+    global.fetch = jest.fn().mockImplementation(async (url) => {
+      if (String(url).includes('Telangana')) {
+        return { ok: false, status: 404, json: async () => ({}) };
+      }
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({ data: [], meta: {} }),
+      };
+    });
+
+    const partialRes = await runIndiaMandiSync({ date: '2026-12-23' });
+    global.fetch = origFetch;
+    expect(partialRes.ok).toBe(true);
+    expect(partialRes.byState['Andhra Pradesh'].ok).toBe(true);
+    expect(partialRes.byState.Telangana.ok).toBe(false);
+    expect(partialRes.byState.Telangana.error).toContain('404');
   });
 });

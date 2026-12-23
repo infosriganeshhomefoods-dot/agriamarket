@@ -40,6 +40,7 @@ function AdminPortalPage() {
     recordsUpdated: number
     duplicatesSkipped: number
     recordsRejected: number
+    byState?: Record<string, { ok: boolean; fetched: number; imported: number; updated: number; rejected: number; error: string | null }>
     lastError: string | null
   } | null>(null)
 
@@ -218,6 +219,14 @@ function AdminPortalPage() {
                   {indiaSync ? `${indiaSync.recordsFetched} / ${indiaSync.recordsImported} / ${indiaSync.recordsRejected}` : '—'}
                 </dd>
               </div>
+              {indiaSync?.byState && Object.entries(indiaSync.byState).map(([st, s]) => (
+                <div key={st} className="flex justify-between text-xs">
+                  <dt className="text-muted-foreground">{st}</dt>
+                  <dd className="font-medium tabular-nums">
+                    {s.ok ? `${s.fetched} fetched / ${s.imported} new / ${s.updated} upd / ${s.rejected} rej` : `Error: ${s.error}`}
+                  </dd>
+                </div>
+              ))}
             </dl>
             <div className="mt-4">
               <Button type="button" size="sm" onClick={syncIndiaMandiNow}>

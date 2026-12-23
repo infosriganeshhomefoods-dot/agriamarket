@@ -3,6 +3,7 @@ const mongoose = require('mongoose');
 const { AuditLog, Price } = require('../models');
 const { requireAuth, requireRole } = require('../middleware/auth');
 const { getIndiaMandiSyncStatus, runIndiaMandiSync } = require('../jobs/indiaMandiSyncJob');
+const { normalizeStateName } = require('../services/indiaMandiApi');
 
 const router = express.Router();
 
@@ -12,6 +13,9 @@ function buildFilter(query) {
     filter.classification = String(query.classification);
   } else {
     filter.classification = mongoose.trusted({ $in: ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API'] });
+  }
+  if (query.state && String(query.state).toLowerCase() !== 'all') {
+    filter.state = normalizeStateName(query.state) || String(query.state).trim();
   }
   if (query.commodity) filter.commodity = String(query.commodity).toLowerCase();
   if (query.district) filter.district = String(query.district);
@@ -59,9 +63,9 @@ router.get('/mandi/latest', async (req, res, next) => {
   }
 });
 
-router.get('/mandi/commodities', async (_req, res, next) => {
+router.get('/mandi/commodities', async (req, res, next) => {
   try {
-    const filter = { classification: mongoose.trusted({ $in: ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API'] }) };
+    const filter = buildFilter(req.query);
     const items = await Price.distinct('commodity', filter);
     return res.json({ items: items.sort() });
   } catch (err) {
@@ -92,33 +96,119 @@ router.get('/mandi/markets', async (req, res, next) => {
 router.get('/mandi/compare', async (req, res, next) => {
   try {
     const filter = buildFilter(req.query);
-    const items = await Price.find(filter).sort({ modalPrice: -1 }).limit(100);
-    return res.json({ items });
+    const [items, stateAgg, districtAgg] = await Promise.all([
+      Price.find(filter).sort({ modalPrice: -1 }).limit(100),
+      Price.aggregate([
+        { $match: filter },
+        {
+          $group: {
+            _id: { state: '$state', commodity: '$commodity' },
+            avgModalPrice: { $avg: '$modalPrice' },
+            minPrice: { $min: '$minPrice' },
+            maxPrice: { $max: '$maxPrice' },
+            markets: { $addToSet: '$market' },
+            recordsCount: { $sum: 1 },
+          },
+        },
+        {
+          $project: {
+            _id: 0,
+            state: '$_id.state',
+            commodity: '$_id.commodity',
+            avgModalPrice: { $round: ['$avgModalPrice', 2] },
+            minPrice: 1,
+            maxPrice: 1,
+            marketsCount: { $size: '$markets' },
+            recordsCount: 1,
+          },
+        },
+        { $sort: { commodity: 1, state: 1 } },
+      ]),
+      Price.aggregate([
+        { $match: filter },
+        {
+          $group: {
+            _id: { state: '$state', district: '$district' },
+            avgModalPrice: { $avg: '$modalPrice' },
+            minPrice: { $min: '$minPrice' },
+            maxPrice: { $max: '$maxPrice' },
+            markets: { $addToSet: '$market' },
+            recordsCount: { $sum: 1 },
+          },
+        },
+        {
+          $project: {
+            _id: 0,
+            state: '$_id.state',
+            district: '$_id.district',
+            avgModalPrice: { $round: ['$avgModalPrice', 2] },
+            minPrice: 1,
+            maxPrice: 1,
+            marketsCount: { $size: '$markets' },
+            recordsCount: 1,
+          },
+        },
+        { $sort: { avgModalPrice: -1 } },
+        { $limit: 30 },
+      ]),
+    ]);
+    return res.json({ items, stateComparison: stateAgg, districtComparison: districtAgg });
   } catch (err) {
     return next(err);
   }
 });
 
-router.get('/mandi/summary', async (_req, res, next) => {
+router.get('/mandi/summary', async (req, res, next) => {
   try {
-    const nonDemo = { classification: mongoose.trusted({ $in: ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API'] }) };
-    const [totalRecords, markets, districts, commodities, latestDoc, byClass] = await Promise.all([
-      Price.countDocuments(nonDemo),
-      Price.distinct('market', nonDemo),
-      Price.distinct('district', nonDemo),
-      Price.distinct('commodity', nonDemo),
-      Price.findOne(nonDemo).sort({ date: -1 }),
+    const filter = buildFilter(req.query);
+    const [totalRecords, markets, districts, states, commodities, latestDoc, byClass, stateSummary] = await Promise.all([
+      Price.countDocuments(filter),
+      Price.distinct('market', filter),
+      Price.distinct('district', filter),
+      Price.distinct('state', filter),
+      Price.distinct('commodity', filter),
+      Price.findOne(filter).sort({ date: -1 }),
       Price.aggregate([
+        { $match: filter },
         { $group: { _id: '$classification', count: { $sum: 1 } } },
       ]),
+      Price.aggregate([
+        { $match: filter },
+        {
+          $group: {
+            _id: '$state',
+            records: { $sum: 1 },
+            markets: { $addToSet: '$market' },
+            districts: { $addToSet: '$district' },
+            latestDate: { $max: '$date' },
+          },
+        },
+        {
+          $project: {
+            _id: 0,
+            state: '$_id',
+            records: 1,
+            marketsCount: { $size: '$markets' },
+            districtsCount: { $size: '$districts' },
+            latestDate: 1,
+          },
+        },
+        { $sort: { state: 1 } },
+      ]),
     ]);
+    const districtCountByState = Object.fromEntries(stateSummary.map((s) => [s.state, s.districtsCount]));
+    const marketCountByState = Object.fromEntries(stateSummary.map((s) => [s.state, s.marketsCount]));
     return res.json({
       totalRecords,
       totalMarkets: markets.length,
       totalDistricts: districts.length,
+      states: states.filter(Boolean).sort(),
       commodities: commodities.sort(),
       latestMarketDate: latestDoc ? latestDoc.date : null,
       sourceBreakdown: Object.fromEntries(byClass.map((b) => [b._id, b.count])),
+      districtCountByState,
+      marketCountByState,
+      byState: stateSummary,
       sync: getIndiaMandiSyncStatus(),
     });
   } catch (err) {

@@ -17,12 +17,14 @@ The React frontend communicates exclusively with the Express backend (`/api/mand
 
 ---
 
-## 2. Dynamic Dashboard Capabilities
+## 2. Dynamic Multi-State Dashboard Capabilities
 
-1. **Market Overview Cards:** Displays total available markets, active Andhra Pradesh districts, latest market observation date (`sourceDate`), and last backend synchronization timestamp.
-2. **Geographic & Crop Filtering:** Supports dynamic district filtering populated from `GET /api/mandi/districts?commodity=<crop>` and crop switching across Tomato, Onion, Dry Chillies, Paddy, and Maize.
-3. **Price Table with Provenance Badges:** Renders commodity, district, mandi name, variety, minimum/modal/maximum prices (`Rs/quintal`), market date, and `sourceClassification` badge (`SECONDARY_API`, `OFFICIAL_CSV`, etc.).
-4. **Refresh & Resilience:**
+1. **State Selection Dropdown:** Supports `All States (AP & Telangana)`, `Andhra Pradesh`, and `Telangana`, dynamically updating summary metrics, district dropdowns, comparison charts, and price tables.
+2. **Market Overview Cards:** Displays total available mandis and districts across both states, district count by state (`AP / TG`), latest market observation date (`sourceDate`), and last backend synchronization timestamp.
+3. **State-Wise Crop Price Comparison:** Renders separate color-coded series for **Andhra Pradesh** and **Telangana** modal prices (`₹/quintal`) across available commodities.
+4. **Geographic & Crop Filtering:** Supports dynamic district filtering populated from `GET /api/mandi/districts?commodity=<crop>&state=<state>` and crop switching across Tomato, Onion, Dry Chillies, Paddy, and Maize.
+5. **Price Table with Provenance Badges:** Renders state, district, mandi name, variety, minimum/modal/maximum prices (`Rs/quintal`), market date, and `sourceClassification` badge (`SECONDARY_API`, `OFFICIAL_CSV`, etc.).
+6. **Refresh & Resilience:**
    - Automatic UI polling every **5 minutes** (`5 * 60 * 1000` ms) against the backend cache/MongoDB store.
    - Manual **Refresh** button for immediate reload.
    - Loading state, empty state, and non-blocking error banner when the backend is unreachable.

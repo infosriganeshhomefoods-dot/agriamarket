@@ -5,6 +5,7 @@ const priceSchema = new mongoose.Schema(
     date: { type: Date, required: true },
     arrivalDate: { type: Date },
     state: { type: String, required: true, trim: true },
+    originalState: { type: String, trim: true },
     district: { type: String, required: true, trim: true },
     market: { type: String, required: true, trim: true },
     commodity: { type: String, required: true, trim: true },
@@ -41,6 +42,7 @@ const priceSchema = new mongoose.Schema(
 
 priceSchema.index({ market: 1, commodity: 1, variety: 1, grade: 1, date: 1 }, { unique: true });
 priceSchema.index({ classification: 1, commodity: 1, date: -1 });
+priceSchema.index({ state: 1, district: 1, normalizedCommodity: 1, date: -1 });
 priceSchema.index({ district: 1, normalizedCommodity: 1, date: -1 });
 
 module.exports = mongoose.model('Price', priceSchema);
