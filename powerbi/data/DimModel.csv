@@ -1,7 +1,13 @@
 ModelKey,ModelName,Family,SupportsInterval
-1,Naive,Baseline,False
-2,ARIMA,Statistical,False
-3,RandomForest,Tree Ensemble,False
-4,XGBoost,Gradient Boosting,False
-5,LightGBM_Quantile,Quantile Gradient Boosting,True
-6,IsolationForest,Anomaly Detection,False
+1,Persistence,Baseline,False
+2,SeasonalNaive,Baseline,False
+3,LightGBM,GradientBoosting,False
+4,XGBoost,GradientBoosting,False
+5,NHITS,DeepLearning,True
+6,PatchTST,DeepLearning,True
+7,TFT,DeepLearning,True
+8,DeepAR,DeepLearning,True
+9,GraphWaveNet_Geo,GNN,True
+10,GraphWaveNet_Corr,GNN,True
+11,GraphWaveNet_Combined,GNN,True
+12,Hybrid_TFT_GraphWaveNet,HybridGNN,True

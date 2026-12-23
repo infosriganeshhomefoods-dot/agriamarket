@@ -1,51 +1,189 @@
-StateKey,CropKey,ModelKey,state,crop,model,horizon_days,train_rows,test_rows,mae,rmse,coverage_80,trained_at
-1,5,1,Andhra Pradesh,chilli,Naive,7,940,237,1143.69,2370.53,,2026-12-23T15:11:56.741818+00:00
-1,5,2,Andhra Pradesh,chilli,ARIMA,7,940,237,2389.72,3617.63,,2026-12-23T15:11:56.741818+00:00
-1,5,3,Andhra Pradesh,chilli,RandomForest,7,940,237,1391.3,2169.7,,2026-12-23T15:11:56.741818+00:00
-1,5,4,Andhra Pradesh,chilli,XGBoost,7,940,237,1441.96,2205.1,,2026-12-23T15:11:56.741818+00:00
-1,5,5,Andhra Pradesh,chilli,LightGBM_Quantile,7,940,237,1502.42,2237.71,63.29,2026-12-23T15:11:56.741818+00:00
-1,2,1,Andhra Pradesh,maize,Naive,7,956,241,93.34,173.21,,2026-12-23T15:11:56.741818+00:00
-1,2,2,Andhra Pradesh,maize,ARIMA,7,956,241,146.33,241.92,,2026-12-23T15:11:56.741818+00:00
-1,2,3,Andhra Pradesh,maize,RandomForest,7,956,241,85.81,149.62,,2026-12-23T15:11:56.741818+00:00
-1,2,4,Andhra Pradesh,maize,XGBoost,7,956,241,100.01,161.09,,2026-12-23T15:11:56.741818+00:00
-1,2,5,Andhra Pradesh,maize,LightGBM_Quantile,7,956,241,114.39,166.95,75.93,2026-12-23T15:11:56.741818+00:00
-1,3,1,Andhra Pradesh,onion,Naive,7,752,190,508.66,792.01,,2026-12-23T15:11:56.741818+00:00
-1,3,2,Andhra Pradesh,onion,ARIMA,7,752,190,2791.16,3053.33,,2026-12-23T15:11:56.741818+00:00
-1,3,3,Andhra Pradesh,onion,RandomForest,7,752,190,574.9,817.01,,2026-12-23T15:11:56.741818+00:00
-1,3,4,Andhra Pradesh,onion,XGBoost,7,752,190,560.81,804.22,,2026-12-23T15:11:56.741818+00:00
-1,3,5,Andhra Pradesh,onion,LightGBM_Quantile,7,752,190,544.21,784.47,46.32,2026-12-23T15:11:56.741818+00:00
-1,1,1,Andhra Pradesh,paddy,Naive,7,1089,275,64.56,105.3,,2026-12-23T15:11:56.741818+00:00
-1,1,2,Andhra Pradesh,paddy,ARIMA,7,1089,275,82.66,115.99,,2026-12-23T15:11:56.741818+00:00
-1,1,3,Andhra Pradesh,paddy,RandomForest,7,1089,275,72.62,99.59,,2026-12-23T15:11:56.741818+00:00
-1,1,4,Andhra Pradesh,paddy,XGBoost,7,1089,275,72.53,107.05,,2026-12-23T15:11:56.741818+00:00
-1,1,5,Andhra Pradesh,paddy,LightGBM_Quantile,7,1089,275,74.95,109.56,21.45,2026-12-23T15:11:56.741818+00:00
-1,4,1,Andhra Pradesh,tomato,Naive,7,1101,277,398.88,574.37,,2026-12-23T15:11:56.741818+00:00
-1,4,2,Andhra Pradesh,tomato,ARIMA,7,1101,277,821.85,1173.31,,2026-12-23T15:11:56.741818+00:00
-1,4,3,Andhra Pradesh,tomato,RandomForest,7,1101,277,521.08,762.07,,2026-12-23T15:11:56.741818+00:00
-1,4,4,Andhra Pradesh,tomato,XGBoost,7,1101,277,511.37,723.37,,2026-12-23T15:11:56.741818+00:00
-1,4,5,Andhra Pradesh,tomato,LightGBM_Quantile,7,1101,277,460.26,650.29,44.77,2026-12-23T15:11:56.741818+00:00
-2,5,1,Telangana,chilli,Naive,7,852,215,1995.64,3857.38,,2026-12-23T15:11:56.741818+00:00
-2,5,2,Telangana,chilli,ARIMA,7,852,215,3043.65,3931.08,,2026-12-23T15:11:56.741818+00:00
-2,5,3,Telangana,chilli,RandomForest,7,852,215,2416.45,3505.1,,2026-12-23T15:11:56.741818+00:00
-2,5,4,Telangana,chilli,XGBoost,7,852,215,2563.84,3560.81,,2026-12-23T15:11:56.741818+00:00
-2,5,5,Telangana,chilli,LightGBM_Quantile,7,852,215,2481.16,3453.91,43.26,2026-12-23T15:11:56.741818+00:00
-2,2,1,Telangana,maize,Naive,7,1169,294,120.41,197.91,,2026-12-23T15:11:56.741818+00:00
-2,2,2,Telangana,maize,ARIMA,7,1169,294,131.56,194.68,,2026-12-23T15:11:56.741818+00:00
-2,2,3,Telangana,maize,RandomForest,7,1169,294,100.16,153.34,,2026-12-23T15:11:56.741818+00:00
-2,2,4,Telangana,maize,XGBoost,7,1169,294,105.35,158.89,,2026-12-23T15:11:56.741818+00:00
-2,2,5,Telangana,maize,LightGBM_Quantile,7,1169,294,103.68,156.87,59.86,2026-12-23T15:11:56.741818+00:00
-2,3,1,Telangana,onion,Naive,7,1170,295,232.45,315.95,,2026-12-23T15:11:56.741818+00:00
-2,3,2,Telangana,onion,ARIMA,7,1170,295,512.7,576.09,,2026-12-23T15:11:56.741818+00:00
-2,3,3,Telangana,onion,RandomForest,7,1170,295,233.16,283.97,,2026-12-23T15:11:56.741818+00:00
-2,3,4,Telangana,onion,XGBoost,7,1170,295,233.38,287.27,,2026-12-23T15:11:56.741818+00:00
-2,3,5,Telangana,onion,LightGBM_Quantile,7,1170,295,225.98,278.37,46.44,2026-12-23T15:11:56.741818+00:00
-2,1,1,Telangana,paddy,Naive,7,1189,299,33.07,119.76,,2026-12-23T15:11:56.741818+00:00
-2,1,2,Telangana,paddy,ARIMA,7,1189,299,35.73,85.39,,2026-12-23T15:11:56.741818+00:00
-2,1,3,Telangana,paddy,RandomForest,7,1189,299,35.07,85.0,,2026-12-23T15:11:56.741818+00:00
-2,1,4,Telangana,paddy,XGBoost,7,1189,299,37.7,91.51,,2026-12-23T15:11:56.741818+00:00
-2,1,5,Telangana,paddy,LightGBM_Quantile,7,1189,299,38.94,91.73,47.83,2026-12-23T15:11:56.741818+00:00
-2,4,1,Telangana,tomato,Naive,7,1181,298,286.56,430.46,,2026-12-23T15:11:56.741818+00:00
-2,4,2,Telangana,tomato,ARIMA,7,1181,298,775.4,1031.87,,2026-12-23T15:11:56.741818+00:00
-2,4,3,Telangana,tomato,RandomForest,7,1181,298,304.3,459.04,,2026-12-23T15:11:56.741818+00:00
-2,4,4,Telangana,tomato,XGBoost,7,1181,298,320.69,489.31,,2026-12-23T15:11:56.741818+00:00
-2,4,5,Telangana,tomato,LightGBM_Quantile,7,1181,298,317.49,435.59,57.72,2026-12-23T15:11:56.741818+00:00
+StateKey,CropKey,ModelKey,state,crop,model,phase,horizon_days,mae,rmse,smape,coverage_80,trained_at
+1,5,1,Andhra Pradesh,chilli,Persistence,phase4_baselines,7,2521.47,3927.67,16.51,,2026-12-23T17:47:27.784126+00:00
+1,5,2,Andhra Pradesh,chilli,SeasonalNaive,phase4_baselines,7,2912.53,4220.61,18.83,,2026-12-23T17:47:27.784126+00:00
+1,5,3,Andhra Pradesh,chilli,LightGBM,phase4_baselines,7,2337.26,3226.15,14.54,,2026-12-23T17:47:27.784126+00:00
+1,5,4,Andhra Pradesh,chilli,XGBoost,phase4_baselines,7,2315.37,3226.14,14.46,,2026-12-23T17:47:27.784126+00:00
+1,5,1,Andhra Pradesh,chilli,Persistence,phase4_baselines,15,3346.72,4609.21,21.0,,2026-12-23T17:47:27.784126+00:00
+1,5,2,Andhra Pradesh,chilli,SeasonalNaive,phase4_baselines,15,3508.74,4567.35,22.83,,2026-12-23T17:47:27.784126+00:00
+1,5,3,Andhra Pradesh,chilli,LightGBM,phase4_baselines,15,2960.23,3740.16,18.07,,2026-12-23T17:47:27.784126+00:00
+1,5,4,Andhra Pradesh,chilli,XGBoost,phase4_baselines,15,2980.51,3680.06,18.04,,2026-12-23T17:47:27.784126+00:00
+1,5,1,Andhra Pradesh,chilli,Persistence,phase4_baselines,30,3398.87,4527.84,21.04,,2026-12-23T17:47:27.784126+00:00
+1,5,2,Andhra Pradesh,chilli,SeasonalNaive,phase4_baselines,30,3803.05,5027.78,24.07,,2026-12-23T17:47:27.784126+00:00
+1,5,3,Andhra Pradesh,chilli,LightGBM,phase4_baselines,30,3345.8,4080.04,20.4,,2026-12-23T17:47:27.784126+00:00
+1,5,4,Andhra Pradesh,chilli,XGBoost,phase4_baselines,30,3547.34,4227.87,21.74,,2026-12-23T17:47:27.784126+00:00
+1,2,1,Andhra Pradesh,maize,Persistence,phase4_baselines,7,207.74,306.66,10.95,,2026-12-23T17:47:27.784126+00:00
+1,2,2,Andhra Pradesh,maize,SeasonalNaive,phase4_baselines,7,227.12,325.63,11.63,,2026-12-23T17:47:27.784126+00:00
+1,2,3,Andhra Pradesh,maize,LightGBM,phase4_baselines,7,243.84,303.62,12.88,,2026-12-23T17:47:27.784126+00:00
+1,2,4,Andhra Pradesh,maize,XGBoost,phase4_baselines,7,230.44,296.15,12.21,,2026-12-23T17:47:27.784126+00:00
+1,2,1,Andhra Pradesh,maize,Persistence,phase4_baselines,15,211.59,302.58,11.16,,2026-12-23T17:47:27.784126+00:00
+1,2,2,Andhra Pradesh,maize,SeasonalNaive,phase4_baselines,15,229.08,322.19,11.88,,2026-12-23T17:47:27.784126+00:00
+1,2,3,Andhra Pradesh,maize,LightGBM,phase4_baselines,15,278.67,343.6,14.82,,2026-12-23T17:47:27.784126+00:00
+1,2,4,Andhra Pradesh,maize,XGBoost,phase4_baselines,15,264.73,318.07,14.17,,2026-12-23T17:47:27.784126+00:00
+1,2,1,Andhra Pradesh,maize,Persistence,phase4_baselines,30,212.41,289.83,10.96,,2026-12-23T17:47:27.784126+00:00
+1,2,2,Andhra Pradesh,maize,SeasonalNaive,phase4_baselines,30,304.76,385.6,15.88,,2026-12-23T17:47:27.784126+00:00
+1,2,3,Andhra Pradesh,maize,LightGBM,phase4_baselines,30,251.77,281.85,13.68,,2026-12-23T17:47:27.784126+00:00
+1,2,4,Andhra Pradesh,maize,XGBoost,phase4_baselines,30,270.9,299.44,14.67,,2026-12-23T17:47:27.784126+00:00
+1,1,1,Andhra Pradesh,paddy,Persistence,phase4_baselines,7,76.56,143.9,3.12,,2026-12-23T17:47:27.784126+00:00
+1,1,2,Andhra Pradesh,paddy,SeasonalNaive,phase4_baselines,7,95.34,182.44,3.83,,2026-12-23T17:47:27.784126+00:00
+1,1,3,Andhra Pradesh,paddy,LightGBM,phase4_baselines,7,60.24,131.38,2.43,,2026-12-23T17:47:27.784126+00:00
+1,1,4,Andhra Pradesh,paddy,XGBoost,phase4_baselines,7,59.11,127.75,2.39,,2026-12-23T17:47:27.784126+00:00
+1,1,1,Andhra Pradesh,paddy,Persistence,phase4_baselines,15,76.99,149.89,3.12,,2026-12-23T17:47:27.784126+00:00
+1,1,2,Andhra Pradesh,paddy,SeasonalNaive,phase4_baselines,15,91.33,196.98,3.62,,2026-12-23T17:47:27.784126+00:00
+1,1,3,Andhra Pradesh,paddy,LightGBM,phase4_baselines,15,70.47,145.94,2.84,,2026-12-23T17:47:27.784126+00:00
+1,1,4,Andhra Pradesh,paddy,XGBoost,phase4_baselines,15,68.8,148.77,2.77,,2026-12-23T17:47:27.784126+00:00
+1,1,1,Andhra Pradesh,paddy,Persistence,phase4_baselines,30,81.63,177.13,3.28,,2026-12-23T17:47:27.784126+00:00
+1,1,2,Andhra Pradesh,paddy,SeasonalNaive,phase4_baselines,30,75.79,168.14,3.04,,2026-12-23T17:47:27.784126+00:00
+1,1,3,Andhra Pradesh,paddy,LightGBM,phase4_baselines,30,67.0,162.33,2.65,,2026-12-23T17:47:27.784126+00:00
+1,1,4,Andhra Pradesh,paddy,XGBoost,phase4_baselines,30,73.82,167.18,2.96,,2026-12-23T17:47:27.784126+00:00
+1,4,1,Andhra Pradesh,tomato,Persistence,phase4_baselines,7,386.27,567.2,21.34,,2026-12-23T17:47:27.784126+00:00
+1,4,2,Andhra Pradesh,tomato,SeasonalNaive,phase4_baselines,7,534.32,825.77,27.2,,2026-12-23T17:47:27.784126+00:00
+1,4,3,Andhra Pradesh,tomato,LightGBM,phase4_baselines,7,303.53,425.25,18.46,,2026-12-23T17:47:27.784126+00:00
+1,4,4,Andhra Pradesh,tomato,XGBoost,phase4_baselines,7,328.69,437.86,19.71,,2026-12-23T17:47:27.784126+00:00
+1,4,1,Andhra Pradesh,tomato,Persistence,phase4_baselines,15,465.95,733.33,25.89,,2026-12-23T17:47:27.784126+00:00
+1,4,2,Andhra Pradesh,tomato,SeasonalNaive,phase4_baselines,15,869.68,1261.4,41.15,,2026-12-23T17:47:27.784126+00:00
+1,4,3,Andhra Pradesh,tomato,LightGBM,phase4_baselines,15,307.08,403.9,20.48,,2026-12-23T17:47:27.784126+00:00
+1,4,4,Andhra Pradesh,tomato,XGBoost,phase4_baselines,15,312.61,400.97,20.55,,2026-12-23T17:47:27.784126+00:00
+1,4,1,Andhra Pradesh,tomato,Persistence,phase4_baselines,30,646.6,955.5,35.11,,2026-12-23T17:47:27.784126+00:00
+1,4,2,Andhra Pradesh,tomato,SeasonalNaive,phase4_baselines,30,1319.67,1668.92,61.99,,2026-12-23T17:47:27.784126+00:00
+1,4,3,Andhra Pradesh,tomato,LightGBM,phase4_baselines,30,489.64,617.92,30.38,,2026-12-23T17:47:27.784126+00:00
+1,4,4,Andhra Pradesh,tomato,XGBoost,phase4_baselines,30,468.73,627.84,29.16,,2026-12-23T17:47:27.784126+00:00
+2,5,1,Telangana,chilli,Persistence,phase4_baselines,7,3457.4,5958.59,24.86,,2026-12-23T17:47:27.784126+00:00
+2,5,2,Telangana,chilli,SeasonalNaive,phase4_baselines,7,3104.55,4600.07,23.33,,2026-12-23T17:47:27.784126+00:00
+2,5,3,Telangana,chilli,LightGBM,phase4_baselines,7,2716.28,4427.87,19.82,,2026-12-23T17:47:27.784126+00:00
+2,5,4,Telangana,chilli,XGBoost,phase4_baselines,7,2778.67,4507.74,20.24,,2026-12-23T17:47:27.784126+00:00
+2,5,1,Telangana,chilli,Persistence,phase4_baselines,15,3678.1,5658.14,25.09,,2026-12-23T17:47:27.784126+00:00
+2,5,2,Telangana,chilli,SeasonalNaive,phase4_baselines,15,3741.23,6056.93,26.7,,2026-12-23T17:47:27.784126+00:00
+2,5,3,Telangana,chilli,LightGBM,phase4_baselines,15,2942.16,4888.54,20.42,,2026-12-23T17:47:27.784126+00:00
+2,5,4,Telangana,chilli,XGBoost,phase4_baselines,15,3027.58,4828.87,20.91,,2026-12-23T17:47:27.784126+00:00
+2,5,1,Telangana,chilli,Persistence,phase4_baselines,30,4052.61,6751.02,26.54,,2026-12-23T17:47:27.784126+00:00
+2,5,2,Telangana,chilli,SeasonalNaive,phase4_baselines,30,4854.46,7670.25,34.11,,2026-12-23T17:47:27.784126+00:00
+2,5,3,Telangana,chilli,LightGBM,phase4_baselines,30,3468.11,5581.23,22.86,,2026-12-23T17:47:27.784126+00:00
+2,5,4,Telangana,chilli,XGBoost,phase4_baselines,30,3513.42,5719.84,23.4,,2026-12-23T17:47:27.784126+00:00
+2,2,1,Telangana,maize,Persistence,phase4_baselines,7,234.71,304.14,11.4,,2026-12-23T17:47:27.784126+00:00
+2,2,2,Telangana,maize,SeasonalNaive,phase4_baselines,7,221.66,289.84,10.85,,2026-12-23T17:47:27.784126+00:00
+2,2,3,Telangana,maize,LightGBM,phase4_baselines,7,176.7,225.63,8.56,,2026-12-23T17:47:27.784126+00:00
+2,2,4,Telangana,maize,XGBoost,phase4_baselines,7,174.68,222.97,8.47,,2026-12-23T17:47:27.784126+00:00
+2,2,1,Telangana,maize,Persistence,phase4_baselines,15,233.03,302.81,11.26,,2026-12-23T17:47:27.784126+00:00
+2,2,2,Telangana,maize,SeasonalNaive,phase4_baselines,15,248.17,300.92,12.06,,2026-12-23T17:47:27.784126+00:00
+2,2,3,Telangana,maize,LightGBM,phase4_baselines,15,184.76,224.02,8.86,,2026-12-23T17:47:27.784126+00:00
+2,2,4,Telangana,maize,XGBoost,phase4_baselines,15,187.63,227.65,9.01,,2026-12-23T17:47:27.784126+00:00
+2,2,1,Telangana,maize,Persistence,phase4_baselines,30,257.47,313.39,12.43,,2026-12-23T17:47:27.784126+00:00
+2,2,2,Telangana,maize,SeasonalNaive,phase4_baselines,30,257.53,317.88,12.43,,2026-12-23T17:47:27.784126+00:00
+2,2,3,Telangana,maize,LightGBM,phase4_baselines,30,216.63,251.22,10.37,,2026-12-23T17:47:27.784126+00:00
+2,2,4,Telangana,maize,XGBoost,phase4_baselines,30,213.1,250.3,10.2,,2026-12-23T17:47:27.784126+00:00
+2,3,1,Telangana,onion,Persistence,phase4_baselines,7,255.15,344.13,19.43,,2026-12-23T17:47:27.784126+00:00
+2,3,2,Telangana,onion,SeasonalNaive,phase4_baselines,7,240.24,317.23,18.36,,2026-12-23T17:47:27.784126+00:00
+2,3,3,Telangana,onion,LightGBM,phase4_baselines,7,211.1,259.3,16.69,,2026-12-23T17:47:27.784126+00:00
+2,3,4,Telangana,onion,XGBoost,phase4_baselines,7,219.03,263.69,17.28,,2026-12-23T17:47:27.784126+00:00
+2,3,1,Telangana,onion,Persistence,phase4_baselines,15,258.83,341.88,20.33,,2026-12-23T17:47:27.784126+00:00
+2,3,2,Telangana,onion,SeasonalNaive,phase4_baselines,15,279.79,355.83,21.72,,2026-12-23T17:47:27.784126+00:00
+2,3,3,Telangana,onion,LightGBM,phase4_baselines,15,264.93,324.6,20.89,,2026-12-23T17:47:27.784126+00:00
+2,3,4,Telangana,onion,XGBoost,phase4_baselines,15,275.12,323.68,21.68,,2026-12-23T17:47:27.784126+00:00
+2,3,1,Telangana,onion,Persistence,phase4_baselines,30,291.04,343.32,23.94,,2026-12-23T17:47:27.784126+00:00
+2,3,2,Telangana,onion,SeasonalNaive,phase4_baselines,30,279.97,355.37,23.13,,2026-12-23T17:47:27.784126+00:00
+2,3,3,Telangana,onion,LightGBM,phase4_baselines,30,305.1,373.79,24.83,,2026-12-23T17:47:27.784126+00:00
+2,3,4,Telangana,onion,XGBoost,phase4_baselines,30,328.74,381.81,26.43,,2026-12-23T17:47:27.784126+00:00
+2,1,1,Telangana,paddy,Persistence,phase4_baselines,7,77.98,186.61,3.24,,2026-12-23T17:47:27.784126+00:00
+2,1,2,Telangana,paddy,SeasonalNaive,phase4_baselines,7,72.5,175.53,3.01,,2026-12-23T17:47:27.784126+00:00
+2,1,3,Telangana,paddy,LightGBM,phase4_baselines,7,88.49,140.81,3.78,,2026-12-23T17:47:27.784126+00:00
+2,1,4,Telangana,paddy,XGBoost,phase4_baselines,7,88.39,142.87,3.78,,2026-12-23T17:47:27.784126+00:00
+2,1,1,Telangana,paddy,Persistence,phase4_baselines,15,81.83,190.56,3.39,,2026-12-23T17:47:27.784126+00:00
+2,1,2,Telangana,paddy,SeasonalNaive,phase4_baselines,15,81.26,188.3,3.38,,2026-12-23T17:47:27.784126+00:00
+2,1,3,Telangana,paddy,LightGBM,phase4_baselines,15,92.69,143.26,3.96,,2026-12-23T17:47:27.784126+00:00
+2,1,4,Telangana,paddy,XGBoost,phase4_baselines,15,91.17,142.64,3.89,,2026-12-23T17:47:27.784126+00:00
+2,1,1,Telangana,paddy,Persistence,phase4_baselines,30,96.05,220.23,3.98,,2026-12-23T17:47:27.784126+00:00
+2,1,2,Telangana,paddy,SeasonalNaive,phase4_baselines,30,75.37,156.56,3.23,,2026-12-23T17:47:27.784126+00:00
+2,1,3,Telangana,paddy,LightGBM,phase4_baselines,30,115.05,164.65,4.92,,2026-12-23T17:47:27.784126+00:00
+2,1,4,Telangana,paddy,XGBoost,phase4_baselines,30,122.55,175.6,5.26,,2026-12-23T17:47:27.784126+00:00
+2,4,1,Telangana,tomato,Persistence,phase4_baselines,7,308.96,485.45,23.99,,2026-12-23T17:47:27.784126+00:00
+2,4,2,Telangana,tomato,SeasonalNaive,phase4_baselines,7,405.48,630.93,30.08,,2026-12-23T17:47:27.784126+00:00
+2,4,3,Telangana,tomato,LightGBM,phase4_baselines,7,409.43,737.39,25.67,,2026-12-23T17:47:27.784126+00:00
+2,4,4,Telangana,tomato,XGBoost,phase4_baselines,7,374.31,626.29,25.49,,2026-12-23T17:47:27.784126+00:00
+2,4,1,Telangana,tomato,Persistence,phase4_baselines,15,380.56,582.94,30.03,,2026-12-23T17:47:27.784126+00:00
+2,4,2,Telangana,tomato,SeasonalNaive,phase4_baselines,15,535.45,748.75,41.5,,2026-12-23T17:47:27.784126+00:00
+2,4,3,Telangana,tomato,LightGBM,phase4_baselines,15,360.12,536.59,28.66,,2026-12-23T17:47:27.784126+00:00
+2,4,4,Telangana,tomato,XGBoost,phase4_baselines,15,371.54,585.36,28.3,,2026-12-23T17:47:27.784126+00:00
+2,4,1,Telangana,tomato,Persistence,phase4_baselines,30,502.71,763.9,41.02,,2026-12-23T17:47:27.784126+00:00
+2,4,2,Telangana,tomato,SeasonalNaive,phase4_baselines,30,696.84,980.12,51.84,,2026-12-23T17:47:27.784126+00:00
+2,4,3,Telangana,tomato,LightGBM,phase4_baselines,30,357.29,447.33,31.46,,2026-12-23T17:47:27.784126+00:00
+2,4,4,Telangana,tomato,XGBoost,phase4_baselines,30,383.11,508.87,32.08,,2026-12-23T17:47:27.784126+00:00
+1,5,5,Andhra Pradesh,chilli,NHITS,phase5_dl_gpu,30,3435.6,4275.43,22.98,49.46,2026-12-23T17:47:27.784126+00:00
+1,2,5,Andhra Pradesh,maize,NHITS,phase5_dl_gpu,30,312.95,408.29,15.42,25.93,2026-12-23T17:47:27.784126+00:00
+1,3,5,Andhra Pradesh,onion,NHITS,phase5_dl_gpu,30,287.18,357.87,28.64,42.5,2026-12-23T17:47:27.784126+00:00
+1,1,5,Andhra Pradesh,paddy,NHITS,phase5_dl_gpu,30,61.38,126.2,2.54,75.36,2026-12-23T17:47:27.784126+00:00
+1,4,5,Andhra Pradesh,tomato,NHITS,phase5_dl_gpu,30,1018.22,1365.29,41.15,47.2,2026-12-23T17:47:27.784126+00:00
+2,5,5,Telangana,chilli,NHITS,phase5_dl_gpu,30,3987.98,5532.86,32.13,56.67,2026-12-23T17:47:27.784126+00:00
+2,2,5,Telangana,maize,NHITS,phase5_dl_gpu,30,185.72,247.05,9.01,63.03,2026-12-23T17:47:27.784126+00:00
+2,3,5,Telangana,onion,NHITS,phase5_dl_gpu,30,247.01,301.13,18.91,47.32,2026-12-23T17:47:27.784126+00:00
+2,1,5,Telangana,paddy,NHITS,phase5_dl_gpu,30,71.89,123.63,3.02,67.83,2026-12-23T17:47:27.784126+00:00
+2,4,5,Telangana,tomato,NHITS,phase5_dl_gpu,30,522.43,746.44,36.18,45.11,2026-12-23T17:47:27.784126+00:00
+1,5,6,Andhra Pradesh,chilli,PatchTST,phase5_dl_gpu,30,2968.84,4015.11,20.58,54.84,2026-12-23T17:47:27.784126+00:00
+1,2,6,Andhra Pradesh,maize,PatchTST,phase5_dl_gpu,30,273.03,336.49,13.9,35.19,2026-12-23T17:47:27.784126+00:00
+1,3,6,Andhra Pradesh,onion,PatchTST,phase5_dl_gpu,30,264.54,338.83,25.47,52.5,2026-12-23T17:47:27.784126+00:00
+1,1,6,Andhra Pradesh,paddy,PatchTST,phase5_dl_gpu,30,57.5,122.45,2.38,62.32,2026-12-23T17:47:27.784126+00:00
+1,4,6,Andhra Pradesh,tomato,PatchTST,phase5_dl_gpu,30,711.19,934.48,33.18,66.4,2026-12-23T17:47:27.784126+00:00
+2,5,6,Telangana,chilli,PatchTST,phase5_dl_gpu,30,3396.25,4852.98,24.44,58.89,2026-12-23T17:47:27.784126+00:00
+2,2,6,Telangana,maize,PatchTST,phase5_dl_gpu,30,182.6,239.51,8.87,52.94,2026-12-23T17:47:27.784126+00:00
+2,3,6,Telangana,onion,PatchTST,phase5_dl_gpu,30,232.77,267.49,18.32,30.36,2026-12-23T17:47:27.784126+00:00
+2,1,6,Telangana,paddy,PatchTST,phase5_dl_gpu,30,81.24,134.52,3.39,51.05,2026-12-23T17:47:27.784126+00:00
+2,4,6,Telangana,tomato,PatchTST,phase5_dl_gpu,30,427.92,614.6,32.16,63.91,2026-12-23T17:47:27.784126+00:00
+1,5,7,Andhra Pradesh,chilli,TFT,phase5_dl_gpu,30,2521.55,3531.74,16.99,60.22,2026-12-23T17:47:27.784126+00:00
+1,2,7,Andhra Pradesh,maize,TFT,phase5_dl_gpu,30,208.31,265.26,10.99,38.89,2026-12-23T17:47:27.784126+00:00
+1,3,7,Andhra Pradesh,onion,TFT,phase5_dl_gpu,30,311.12,411.91,30.94,65.0,2026-12-23T17:47:27.784126+00:00
+1,1,7,Andhra Pradesh,paddy,TFT,phase5_dl_gpu,30,52.95,119.76,2.19,78.26,2026-12-23T17:47:27.784126+00:00
+1,4,7,Andhra Pradesh,tomato,TFT,phase5_dl_gpu,30,622.15,874.47,28.28,63.2,2026-12-23T17:47:27.784126+00:00
+2,5,7,Telangana,chilli,TFT,phase5_dl_gpu,30,3211.04,4789.05,23.43,78.89,2026-12-23T17:47:27.784126+00:00
+2,2,7,Telangana,maize,TFT,phase5_dl_gpu,30,175.1,227.7,8.56,59.66,2026-12-23T17:47:27.784126+00:00
+2,3,7,Telangana,onion,TFT,phase5_dl_gpu,30,239.54,277.64,18.73,58.04,2026-12-23T17:47:27.784126+00:00
+2,1,7,Telangana,paddy,TFT,phase5_dl_gpu,30,55.43,113.49,2.35,49.65,2026-12-23T17:47:27.784126+00:00
+2,4,7,Telangana,tomato,TFT,phase5_dl_gpu,30,391.16,569.38,29.29,61.65,2026-12-23T17:47:27.784126+00:00
+1,5,8,Andhra Pradesh,chilli,DeepAR,phase5_dl_gpu,30,2944.48,3866.66,19.43,76.34,2026-12-23T17:47:27.784126+00:00
+1,2,8,Andhra Pradesh,maize,DeepAR,phase5_dl_gpu,30,250.93,317.05,13.05,83.33,2026-12-23T17:47:27.784126+00:00
+1,3,8,Andhra Pradesh,onion,DeepAR,phase5_dl_gpu,30,453.38,516.67,45.59,70.0,2026-12-23T17:47:27.784126+00:00
+1,1,8,Andhra Pradesh,paddy,DeepAR,phase5_dl_gpu,30,61.98,120.86,2.56,84.06,2026-12-23T17:47:27.784126+00:00
+1,4,8,Andhra Pradesh,tomato,DeepAR,phase5_dl_gpu,30,987.89,1219.51,45.97,76.0,2026-12-23T17:47:27.784126+00:00
+2,5,8,Telangana,chilli,DeepAR,phase5_dl_gpu,30,2926.29,4686.48,22.22,93.33,2026-12-23T17:47:27.784126+00:00
+2,2,8,Telangana,maize,DeepAR,phase5_dl_gpu,30,201.82,252.7,9.8,78.15,2026-12-23T17:47:27.784126+00:00
+2,3,8,Telangana,onion,DeepAR,phase5_dl_gpu,30,286.43,345.76,22.31,89.29,2026-12-23T17:47:27.784126+00:00
+2,1,8,Telangana,paddy,DeepAR,phase5_dl_gpu,30,55.8,115.38,2.37,80.42,2026-12-23T17:47:27.784126+00:00
+2,4,8,Telangana,tomato,DeepAR,phase5_dl_gpu,30,551.17,691.71,40.38,81.2,2026-12-23T17:47:27.784126+00:00
+1,5,9,Andhra Pradesh,chilli,GraphWaveNet_Geo,phase6_graph_hybrid,30,3001.11,3976.68,,51.76,2026-12-23T17:47:27.784126+00:00
+1,2,9,Andhra Pradesh,maize,GraphWaveNet_Geo,phase6_graph_hybrid,30,194.21,268.89,,54.47,2026-12-23T17:47:27.784126+00:00
+1,3,9,Andhra Pradesh,onion,GraphWaveNet_Geo,phase6_graph_hybrid,30,304.43,390.54,,60.96,2026-12-23T17:47:27.784126+00:00
+1,1,9,Andhra Pradesh,paddy,GraphWaveNet_Geo,phase6_graph_hybrid,30,73.62,134.33,,65.06,2026-12-23T17:47:27.784126+00:00
+1,4,9,Andhra Pradesh,tomato,GraphWaveNet_Geo,phase6_graph_hybrid,30,715.41,1014.02,,72.27,2026-12-23T17:47:27.784126+00:00
+2,5,9,Telangana,chilli,GraphWaveNet_Geo,phase6_graph_hybrid,30,2867.13,4599.7,,40.61,2026-12-23T17:47:27.784126+00:00
+2,2,9,Telangana,maize,GraphWaveNet_Geo,phase6_graph_hybrid,30,176.98,230.53,,35.84,2026-12-23T17:47:27.784126+00:00
+2,3,9,Telangana,onion,GraphWaveNet_Geo,phase6_graph_hybrid,30,214.67,286.85,,78.49,2026-12-23T17:47:27.784126+00:00
+2,1,9,Telangana,paddy,GraphWaveNet_Geo,phase6_graph_hybrid,30,80.98,134.1,,56.54,2026-12-23T17:47:27.784126+00:00
+2,4,9,Telangana,tomato,GraphWaveNet_Geo,phase6_graph_hybrid,30,504.25,713.78,,72.94,2026-12-23T17:47:27.784126+00:00
+1,5,10,Andhra Pradesh,chilli,GraphWaveNet_Corr,phase6_graph_hybrid,30,2980.71,3912.85,,55.25,2026-12-23T17:47:27.784126+00:00
+1,2,10,Andhra Pradesh,maize,GraphWaveNet_Corr,phase6_graph_hybrid,30,200.88,271.02,,54.84,2026-12-23T17:47:27.784126+00:00
+1,3,10,Andhra Pradesh,onion,GraphWaveNet_Corr,phase6_graph_hybrid,30,312.01,391.22,,63.5,2026-12-23T17:47:27.784126+00:00
+1,1,10,Andhra Pradesh,paddy,GraphWaveNet_Corr,phase6_graph_hybrid,30,79.43,135.83,,70.25,2026-12-23T17:47:27.784126+00:00
+1,4,10,Andhra Pradesh,tomato,GraphWaveNet_Corr,phase6_graph_hybrid,30,726.76,1016.5,,82.32,2026-12-23T17:47:27.784126+00:00
+2,5,10,Telangana,chilli,GraphWaveNet_Corr,phase6_graph_hybrid,30,2875.23,4595.65,,45.37,2026-12-23T17:47:27.784126+00:00
+2,2,10,Telangana,maize,GraphWaveNet_Corr,phase6_graph_hybrid,30,174.61,228.47,,38.48,2026-12-23T17:47:27.784126+00:00
+2,3,10,Telangana,onion,GraphWaveNet_Corr,phase6_graph_hybrid,30,215.58,287.64,,81.37,2026-12-23T17:47:27.784126+00:00
+2,1,10,Telangana,paddy,GraphWaveNet_Corr,phase6_graph_hybrid,30,101.85,148.35,,38.56,2026-12-23T17:47:27.784126+00:00
+2,4,10,Telangana,tomato,GraphWaveNet_Corr,phase6_graph_hybrid,30,507.22,719.23,,74.41,2026-12-23T17:47:27.784126+00:00
+1,5,11,Andhra Pradesh,chilli,GraphWaveNet_Combined,phase6_graph_hybrid,30,2726.66,3752.95,,49.61,2026-12-23T17:47:27.784126+00:00
+1,2,11,Andhra Pradesh,maize,GraphWaveNet_Combined,phase6_graph_hybrid,30,243.65,296.63,,28.54,2026-12-23T17:47:27.784126+00:00
+1,3,11,Andhra Pradesh,onion,GraphWaveNet_Combined,phase6_graph_hybrid,30,304.5,372.74,,63.68,2026-12-23T17:47:27.784126+00:00
+1,1,11,Andhra Pradesh,paddy,GraphWaveNet_Combined,phase6_graph_hybrid,30,69.48,133.22,,67.2,2026-12-23T17:47:27.784126+00:00
+1,4,11,Andhra Pradesh,tomato,GraphWaveNet_Combined,phase6_graph_hybrid,30,882.55,1296.11,,70.78,2026-12-23T17:47:27.784126+00:00
+2,5,11,Telangana,chilli,GraphWaveNet_Combined,phase6_graph_hybrid,30,3242.72,4963.86,,41.75,2026-12-23T17:47:27.784126+00:00
+2,2,11,Telangana,maize,GraphWaveNet_Combined,phase6_graph_hybrid,30,181.28,238.76,,33.46,2026-12-23T17:47:27.784126+00:00
+2,3,11,Telangana,onion,GraphWaveNet_Combined,phase6_graph_hybrid,30,356.44,415.63,,39.41,2026-12-23T17:47:27.784126+00:00
+2,1,11,Telangana,paddy,GraphWaveNet_Combined,phase6_graph_hybrid,30,84.48,134.84,,49.25,2026-12-23T17:47:27.784126+00:00
+2,4,11,Telangana,tomato,GraphWaveNet_Combined,phase6_graph_hybrid,30,568.4,747.34,,63.26,2026-12-23T17:47:27.784126+00:00
+1,5,12,Andhra Pradesh,chilli,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,3752.67,4469.04,,16.09,2026-12-23T17:47:27.784126+00:00
+1,2,12,Andhra Pradesh,maize,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,289.68,334.46,,14.81,2026-12-23T17:47:27.784126+00:00
+1,3,12,Andhra Pradesh,onion,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,557.25,639.93,,14.49,2026-12-23T17:47:27.784126+00:00
+1,1,12,Andhra Pradesh,paddy,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,68.41,131.12,,79.75,2026-12-23T17:47:27.784126+00:00
+1,4,12,Andhra Pradesh,tomato,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,836.46,1267.13,,46.24,2026-12-23T17:47:27.784126+00:00
+2,5,12,Telangana,chilli,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,3297.64,5087.52,,21.99,2026-12-23T17:47:27.784126+00:00
+2,2,12,Telangana,maize,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,167.35,218.28,,22.91,2026-12-23T17:47:27.784126+00:00
+2,3,12,Telangana,onion,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,633.01,968.69,,53.22,2026-12-23T17:47:27.784126+00:00
+2,1,12,Telangana,paddy,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,81.35,145.6,,50.04,2026-12-23T17:47:27.784126+00:00
+2,4,12,Telangana,tomato,Hybrid_TFT_GraphWaveNet,phase6_graph_hybrid,30,496.75,687.18,,45.37,2026-12-23T17:47:27.784126+00:00
