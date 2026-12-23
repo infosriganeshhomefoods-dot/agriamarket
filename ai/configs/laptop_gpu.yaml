@@ -1,0 +1,48 @@
+# Laptop GPU Training Profile — NVIDIA GeForce RTX 3050 Laptop GPU (4096 MiB VRAM)
+hardware:
+  device: cuda
+  fallback_vram_gb: 4.0
+  system_ram_gb: 16.0
+  mixed_precision: fp16
+  simultaneous_jobs: false
+  gradient_accumulation_steps: 4
+  gradient_clip_val: 1.0
+  early_stopping_patience: 5
+
+horizons: [7, 15, 30]
+dense_end_date: "2026-04-20"
+
+models:
+  tft:
+    context_length: 64
+    hidden_size: 16
+    batch_size: 2
+    max_epochs: 20
+  patchtst:
+    context_length: 64
+    patch_size: 8
+    hidden_size: 32
+    batch_size: 2
+    max_epochs: 20
+  nhits:
+    context_length: 64
+    batch_size: 4
+    max_epochs: 20
+  deepar:
+    context_length: 64
+    hidden_size: 32
+    batch_size: 2
+    max_epochs: 20
+  graph_wavenet:
+    hidden_channels: 16
+    batch_size: 2
+    max_epochs: 20
+  hybrid_tft_gwn:
+    context_length: 64
+    hidden_size: 16
+    batch_size: 1
+    max_epochs: 20
+
+paths:
+  checkpoints_dir: "ai/checkpoints"
+  mlflow_tracking_uri: "sqlite:///ai/experiments/mlflow.db"

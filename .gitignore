@@ -6,3 +6,10 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .DS_Store
+
+# Deep learning research environment & artifacts
+.venv/
+ai/.venv/
+ai/checkpoints/
+ai/experiments/mlruns/
+ai/experiments/mlflow.db
