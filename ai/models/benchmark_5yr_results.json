@@ -1,0 +1,750 @@
+{
+  "generated_at": "2026-12-23T15:11:56.741818+00:00",
+  "horizon_days": 7,
+  "dataset": "hf_ap_ts_5yr_2021_2026.parquet + Open-Meteo 5yr weather",
+  "metrics": [
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 940,
+      "test_rows": 237,
+      "mae": 1143.69,
+      "rmse": 2370.53,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 940,
+      "test_rows": 237,
+      "mae": 2389.72,
+      "rmse": 3617.63,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 940,
+      "test_rows": 237,
+      "mae": 1391.3,
+      "rmse": 2169.7,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 940,
+      "test_rows": 237,
+      "mae": 1441.96,
+      "rmse": 2205.1,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 940,
+      "test_rows": 237,
+      "mae": 1502.42,
+      "rmse": 2237.71,
+      "coverage_80": 63.29
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 956,
+      "test_rows": 241,
+      "mae": 93.34,
+      "rmse": 173.21,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 956,
+      "test_rows": 241,
+      "mae": 146.33,
+      "rmse": 241.92,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 956,
+      "test_rows": 241,
+      "mae": 85.81,
+      "rmse": 149.62,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 956,
+      "test_rows": 241,
+      "mae": 100.01,
+      "rmse": 161.09,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 956,
+      "test_rows": 241,
+      "mae": 114.39,
+      "rmse": 166.95,
+      "coverage_80": 75.93
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 752,
+      "test_rows": 190,
+      "mae": 508.66,
+      "rmse": 792.01,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 752,
+      "test_rows": 190,
+      "mae": 2791.16,
+      "rmse": 3053.33,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 752,
+      "test_rows": 190,
+      "mae": 574.9,
+      "rmse": 817.01,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 752,
+      "test_rows": 190,
+      "mae": 560.81,
+      "rmse": 804.22,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 752,
+      "test_rows": 190,
+      "mae": 544.21,
+      "rmse": 784.47,
+      "coverage_80": 46.32
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 1089,
+      "test_rows": 275,
+      "mae": 64.56,
+      "rmse": 105.3,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 1089,
+      "test_rows": 275,
+      "mae": 82.66,
+      "rmse": 115.99,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 1089,
+      "test_rows": 275,
+      "mae": 72.62,
+      "rmse": 99.59,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 1089,
+      "test_rows": 275,
+      "mae": 72.53,
+      "rmse": 107.05,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 1089,
+      "test_rows": 275,
+      "mae": 74.95,
+      "rmse": 109.56,
+      "coverage_80": 21.45
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 1101,
+      "test_rows": 277,
+      "mae": 398.88,
+      "rmse": 574.37,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 1101,
+      "test_rows": 277,
+      "mae": 821.85,
+      "rmse": 1173.31,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 1101,
+      "test_rows": 277,
+      "mae": 521.08,
+      "rmse": 762.07,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 1101,
+      "test_rows": 277,
+      "mae": 511.37,
+      "rmse": 723.37,
+      "coverage_80": null
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 1101,
+      "test_rows": 277,
+      "mae": 460.26,
+      "rmse": 650.29,
+      "coverage_80": 44.77
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 852,
+      "test_rows": 215,
+      "mae": 1995.64,
+      "rmse": 3857.38,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 852,
+      "test_rows": 215,
+      "mae": 3043.65,
+      "rmse": 3931.08,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 852,
+      "test_rows": 215,
+      "mae": 2416.45,
+      "rmse": 3505.1,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 852,
+      "test_rows": 215,
+      "mae": 2563.84,
+      "rmse": 3560.81,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 852,
+      "test_rows": 215,
+      "mae": 2481.16,
+      "rmse": 3453.91,
+      "coverage_80": 43.26
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 1169,
+      "test_rows": 294,
+      "mae": 120.41,
+      "rmse": 197.91,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 1169,
+      "test_rows": 294,
+      "mae": 131.56,
+      "rmse": 194.68,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 1169,
+      "test_rows": 294,
+      "mae": 100.16,
+      "rmse": 153.34,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 1169,
+      "test_rows": 294,
+      "mae": 105.35,
+      "rmse": 158.89,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 1169,
+      "test_rows": 294,
+      "mae": 103.68,
+      "rmse": 156.87,
+      "coverage_80": 59.86
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 1170,
+      "test_rows": 295,
+      "mae": 232.45,
+      "rmse": 315.95,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 1170,
+      "test_rows": 295,
+      "mae": 512.7,
+      "rmse": 576.09,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 1170,
+      "test_rows": 295,
+      "mae": 233.16,
+      "rmse": 283.97,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 1170,
+      "test_rows": 295,
+      "mae": 233.38,
+      "rmse": 287.27,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 1170,
+      "test_rows": 295,
+      "mae": 225.98,
+      "rmse": 278.37,
+      "coverage_80": 46.44
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 1189,
+      "test_rows": 299,
+      "mae": 33.07,
+      "rmse": 119.76,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 1189,
+      "test_rows": 299,
+      "mae": 35.73,
+      "rmse": 85.39,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 1189,
+      "test_rows": 299,
+      "mae": 35.07,
+      "rmse": 85.0,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 1189,
+      "test_rows": 299,
+      "mae": 37.7,
+      "rmse": 91.51,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 1189,
+      "test_rows": 299,
+      "mae": 38.94,
+      "rmse": 91.73,
+      "coverage_80": 47.83
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "Naive",
+      "train_rows": 1181,
+      "test_rows": 298,
+      "mae": 286.56,
+      "rmse": 430.46,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "ARIMA",
+      "train_rows": 1181,
+      "test_rows": 298,
+      "mae": 775.4,
+      "rmse": 1031.87,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "RandomForest",
+      "train_rows": 1181,
+      "test_rows": 298,
+      "mae": 304.3,
+      "rmse": 459.04,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "XGBoost",
+      "train_rows": 1181,
+      "test_rows": 298,
+      "mae": 320.69,
+      "rmse": 489.31,
+      "coverage_80": null
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "horizon_days": 7,
+      "model": "LightGBM_Quantile",
+      "train_rows": 1181,
+      "test_rows": 298,
+      "mae": 317.49,
+      "rmse": 435.59,
+      "coverage_80": 57.72
+    }
+  ],
+  "shap_summary": [
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "naive_mae": 1143.69,
+      "top_drivers": [
+        {
+          "feature": "lag_7",
+          "shap_value": 1327.78
+        },
+        {
+          "feature": "price",
+          "shap_value": -1136.97
+        },
+        {
+          "feature": "mean_14",
+          "shap_value": 937.67
+        }
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "naive_mae": 93.34,
+      "top_drivers": [
+        {
+          "feature": "mean_7",
+          "shap_value": -76.0
+        },
+        {
+          "feature": "mean_14",
+          "shap_value": -43.69
+        },
+        {
+          "feature": "lag_3",
+          "shap_value": -19.81
+        }
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "naive_mae": 508.66,
+      "top_drivers": [
+        {
+          "feature": "price",
+          "shap_value": -264.85
+        },
+        {
+          "feature": "lag_1",
+          "shap_value": -101.96
+        },
+        {
+          "feature": "mean_7",
+          "shap_value": -85.36
+        }
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "naive_mae": 64.56,
+      "top_drivers": [
+        {
+          "feature": "price",
+          "shap_value": 164.97
+        },
+        {
+          "feature": "mean_7",
+          "shap_value": 59.03
+        },
+        {
+          "feature": "mean_14",
+          "shap_value": 18.39
+        }
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "naive_mae": 398.88,
+      "top_drivers": [
+        {
+          "feature": "price",
+          "shap_value": -379.97
+        },
+        {
+          "feature": "month",
+          "shap_value": -156.19
+        },
+        {
+          "feature": "temp_max_7",
+          "shap_value": 90.72
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "naive_mae": 1995.64,
+      "top_drivers": [
+        {
+          "feature": "price",
+          "shap_value": -822.34
+        },
+        {
+          "feature": "dow",
+          "shap_value": 475.35
+        },
+        {
+          "feature": "mean_30",
+          "shap_value": 325.79
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "naive_mae": 120.41,
+      "top_drivers": [
+        {
+          "feature": "price",
+          "shap_value": -32.93
+        },
+        {
+          "feature": "lag_14",
+          "shap_value": 24.29
+        },
+        {
+          "feature": "mean_14",
+          "shap_value": -16.36
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "naive_mae": 232.45,
+      "top_drivers": [
+        {
+          "feature": "mean_7",
+          "shap_value": -440.59
+        },
+        {
+          "feature": "price",
+          "shap_value": -317.32
+        },
+        {
+          "feature": "mean_14",
+          "shap_value": -133.44
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "naive_mae": 33.07,
+      "top_drivers": [
+        {
+          "feature": "price",
+          "shap_value": 149.41
+        },
+        {
+          "feature": "lag_3",
+          "shap_value": 15.51
+        },
+        {
+          "feature": "mean_7",
+          "shap_value": 5.7
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "naive_mae": 286.56,
+      "top_drivers": [
+        {
+          "feature": "price",
+          "shap_value": -567.92
+        },
+        {
+          "feature": "lag_1",
+          "shap_value": -137.76
+        },
+        {
+          "feature": "lag_28",
+          "shap_value": 106.18
+        }
+      ]
+    }
+  ],
+  "shocks_exported": 250
+}

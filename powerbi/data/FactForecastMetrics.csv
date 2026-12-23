@@ -1,0 +1,51 @@
+state,crop,horizon_days,model,train_rows,test_rows,mae,rmse,coverage_80
+Andhra Pradesh,chilli,7,Naive,940,237,1143.69,2370.53,
+Andhra Pradesh,chilli,7,ARIMA,940,237,2389.72,3617.63,
+Andhra Pradesh,chilli,7,RandomForest,940,237,1391.3,2169.7,
+Andhra Pradesh,chilli,7,XGBoost,940,237,1441.96,2205.1,
+Andhra Pradesh,chilli,7,LightGBM_Quantile,940,237,1502.42,2237.71,63.29
+Andhra Pradesh,maize,7,Naive,956,241,93.34,173.21,
+Andhra Pradesh,maize,7,ARIMA,956,241,146.33,241.92,
+Andhra Pradesh,maize,7,RandomForest,956,241,85.81,149.62,
+Andhra Pradesh,maize,7,XGBoost,956,241,100.01,161.09,
+Andhra Pradesh,maize,7,LightGBM_Quantile,956,241,114.39,166.95,75.93
+Andhra Pradesh,onion,7,Naive,752,190,508.66,792.01,
+Andhra Pradesh,onion,7,ARIMA,752,190,2791.16,3053.33,
+Andhra Pradesh,onion,7,RandomForest,752,190,574.9,817.01,
+Andhra Pradesh,onion,7,XGBoost,752,190,560.81,804.22,
+Andhra Pradesh,onion,7,LightGBM_Quantile,752,190,544.21,784.47,46.32
+Andhra Pradesh,paddy,7,Naive,1089,275,64.56,105.3,
+Andhra Pradesh,paddy,7,ARIMA,1089,275,82.66,115.99,
+Andhra Pradesh,paddy,7,RandomForest,1089,275,72.62,99.59,
+Andhra Pradesh,paddy,7,XGBoost,1089,275,72.53,107.05,
+Andhra Pradesh,paddy,7,LightGBM_Quantile,1089,275,74.95,109.56,21.45
+Andhra Pradesh,tomato,7,Naive,1101,277,398.88,574.37,
+Andhra Pradesh,tomato,7,ARIMA,1101,277,821.85,1173.31,
+Andhra Pradesh,tomato,7,RandomForest,1101,277,521.08,762.07,
+Andhra Pradesh,tomato,7,XGBoost,1101,277,511.37,723.37,
+Andhra Pradesh,tomato,7,LightGBM_Quantile,1101,277,460.26,650.29,44.77
+Telangana,chilli,7,Naive,852,215,1995.64,3857.38,
+Telangana,chilli,7,ARIMA,852,215,3043.65,3931.08,
+Telangana,chilli,7,RandomForest,852,215,2416.45,3505.1,
+Telangana,chilli,7,XGBoost,852,215,2563.84,3560.81,
+Telangana,chilli,7,LightGBM_Quantile,852,215,2481.16,3453.91,43.26
+Telangana,maize,7,Naive,1169,294,120.41,197.91,
+Telangana,maize,7,ARIMA,1169,294,131.56,194.68,
+Telangana,maize,7,RandomForest,1169,294,100.16,153.34,
+Telangana,maize,7,XGBoost,1169,294,105.35,158.89,
+Telangana,maize,7,LightGBM_Quantile,1169,294,103.68,156.87,59.86
+Telangana,onion,7,Naive,1170,295,232.45,315.95,
+Telangana,onion,7,ARIMA,1170,295,512.7,576.09,
+Telangana,onion,7,RandomForest,1170,295,233.16,283.97,
+Telangana,onion,7,XGBoost,1170,295,233.38,287.27,
+Telangana,onion,7,LightGBM_Quantile,1170,295,225.98,278.37,46.44
+Telangana,paddy,7,Naive,1189,299,33.07,119.76,
+Telangana,paddy,7,ARIMA,1189,299,35.73,85.39,
+Telangana,paddy,7,RandomForest,1189,299,35.07,85.0,
+Telangana,paddy,7,XGBoost,1189,299,37.7,91.51,
+Telangana,paddy,7,LightGBM_Quantile,1189,299,38.94,91.73,47.83
+Telangana,tomato,7,Naive,1181,298,286.56,430.46,
+Telangana,tomato,7,ARIMA,1181,298,775.4,1031.87,
+Telangana,tomato,7,RandomForest,1181,298,304.3,459.04,
+Telangana,tomato,7,XGBoost,1181,298,320.69,489.31,
+Telangana,tomato,7,LightGBM_Quantile,1181,298,317.49,435.59,57.72

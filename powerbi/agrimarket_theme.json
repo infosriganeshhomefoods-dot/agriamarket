@@ -1,0 +1,28 @@
+{
+  "name": "AgriMarket Intelligence AI 2.0 Executive Theme",
+  "dataColors": [
+    "#166534",
+    "#D97706",
+    "#0F766E",
+    "#B45309",
+    "#4338CA",
+    "#BE123C",
+    "#0369A1",
+    "#65A30D"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#166534",
+  "good": "#15803D",
+  "neutral": "#D97706",
+  "bad": "#DC2626",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 8 }],
+        "title": [{ "fontColor": { "solid": { "color": "#0F172A" } }, "fontSize": 12 }]
+      }
+    }
+  }
+}

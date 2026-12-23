@@ -1,39 +1,149 @@
-// AgriMarket Intelligence AI — Senior Pro-Level Power BI DAX Measures (Ch 9)
+// ============================================================================
+// AgriMarket Intelligence AI 2.0 — Senior Pro-Level Power BI DAX Measures
+// Star Schema: DimDate, DimCrop, DimMarket, FactMarketPrices,
+//              FactForecastMetrics, FactPriceShocks
+// ============================================================================
+
+// --- 1. DESCRIPTIVE KPIs ----------------------------------------------------
+
+Total Price Records = COUNTROWS(FactMarketPrices)
+
+Active Mandis = DISTINCTCOUNT(FactMarketPrices[MarketKey])
+
+Active Districts = DISTINCTCOUNT(DimMarket[district])
+
+Average Modal Price = AVERAGE(FactMarketPrices[modal_price])
+
+Median Modal Price = MEDIAN(FactMarketPrices[modal_price])
 
 Latest Modal Price =
+VAR LatestDate = MAX(FactMarketPrices[date])
+RETURN
 CALCULATE(
     AVERAGE(FactMarketPrices[modal_price]),
-    LASTDATE(DimDate[Date])
+    FactMarketPrices[date] = LatestDate
 )
 
-7D Moving Avg Price =
-AVERAGEX(
-    DATESINPERIOD(DimDate[Date], LASTDATE(DimDate[Date]), -7, DAY),
-    CALCULATE(AVERAGE(FactMarketPrices[modal_price]))
-)
+Min Observed Price = MIN(FactMarketPrices[min_price])
+
+Max Observed Price = MAX(FactMarketPrices[max_price])
+
+Average Price Spread = AVERAGE(FactMarketPrices[price_spread])
+
+Average Spread % = AVERAGE(FactMarketPrices[price_spread_pct])
 
 Price Volatility (StdDev) = STDEV.P(FactMarketPrices[modal_price])
 
-Average Arrivals = AVERAGE(FactMarketPrices[arrivals])
+Coefficient of Variation % =
+DIVIDE([Price Volatility (StdDev)], [Average Modal Price], 0)
 
-Usual Arrivals = AVERAGE(FactMarketPrices[usual_arrivals])
+// --- 2. TIME INTELLIGENCE & MOVING AVERAGES ---------------------------------
 
-Supply Index = DIVIDE([Average Arrivals], [Usual Arrivals], 1)
-
-Supply Signal =
-SWITCH(
-    TRUE(),
-    [Supply Index] > 1.2, "High Supply (Surplus Risk)",
-    [Supply Index] < 0.8, "Low Supply (Tight)",
-    "Balanced (0.8 - 1.2)"
+7D Moving Avg Price =
+AVERAGEX(
+    DATESINPERIOD(DimDate[Date], MAX(DimDate[Date]), -7, DAY),
+    [Average Modal Price]
 )
 
-Forecast Spread =
-AVERAGE(FactMarketPrices[forecast_high]) - AVERAGE(FactMarketPrices[forecast_low])
+30D Moving Avg Price =
+AVERAGEX(
+    DATESINPERIOD(DimDate[Date], MAX(DimDate[Date]), -30, DAY),
+    [Average Modal Price]
+)
 
-Forecast Upside % =
+Previous Month Avg Price =
+CALCULATE(
+    [Average Modal Price],
+    DATEADD(DimDate[Date], -1, MONTH)
+)
+
+MoM Price Change % =
 DIVIDE(
-    AVERAGE(FactMarketPrices[forecast_mid]) - [Latest Modal Price],
-    [Latest Modal Price],
+    [Average Modal Price] - [Previous Month Avg Price],
+    [Previous Month Avg Price],
     0
 )
+
+Previous Year Avg Price =
+CALCULATE(
+    [Average Modal Price],
+    SAMEPERIODLASTYEAR(DimDate[Date])
+)
+
+YoY Price Change % =
+DIVIDE(
+    [Average Modal Price] - [Previous Year Avg Price],
+    [Previous Year Avg Price],
+    0
+)
+
+// --- 3. STATE-WISE COMPARISON (AP vs TELANGANA) -----------------------------
+
+AP Avg Modal Price =
+CALCULATE(
+    [Average Modal Price],
+    DimMarket[state] = "Andhra Pradesh"
+)
+
+Telangana Avg Modal Price =
+CALCULATE(
+    [Average Modal Price],
+    DimMarket[state] = "Telangana"
+)
+
+AP vs Telangana Spread = [AP Avg Modal Price] - [Telangana Avg Modal Price]
+
+// --- 4. DIAGNOSTIC (WEATHER & PRICE SHOCKS) -------------------------------
+
+Avg Rainfall (mm) = AVERAGE(FactMarketPrices[rain_mm])
+
+Avg Max Temp (C) = AVERAGE(FactMarketPrices[temp_max])
+
+Total Price Shocks = COUNTROWS(FactPriceShocks)
+
+Avg Shock 7D Return % = AVERAGE(FactPriceShocks[ret_7d_pct])
+
+// --- 5. PREDICTIVE (ML MODEL EVALUATION) ------------------------------------
+
+Best Model MAE (INR) = MIN(FactForecastMetrics[mae])
+
+Naive Baseline MAE (INR) =
+CALCULATE(
+    AVERAGE(FactForecastMetrics[mae]),
+    FactForecastMetrics[model] = "Naive"
+)
+
+MAE Improvement vs Naive % =
+DIVIDE(
+    [Naive Baseline MAE (INR)] - [Best Model MAE (INR)],
+    [Naive Baseline MAE (INR)],
+    0
+)
+
+LightGBM 80% Coverage % =
+CALCULATE(
+    AVERAGE(FactForecastMetrics[coverage_80]),
+    FactForecastMetrics[model] = "LightGBM_Quantile"
+)
+
+// --- 6. PRESCRIPTIVE (PROFIT & STORAGE DECISION - Ch 14 & 15) ---------------
+
+Estimated Net Income (20q Direct) =
+VAR Qty = 20
+VAR Price = [Average Modal Price]
+VAR DirectTransport = 2500
+VAR DirectPacking = 800
+RETURN
+(Price * Qty) - DirectTransport - DirectPacking
+
+Estimated Net Income (20q Mandi) =
+VAR Qty = 20
+VAR Price = [Average Modal Price]
+VAR Commission = (Price * Qty) * 0.06
+VAR MandiTransport = 1000
+VAR MandiPacking = 600
+RETURN
+(Price * Qty) - Commission - MandiTransport - MandiPacking
+
+Direct Selling Advantage (INR) =
+[Estimated Net Income (20q Direct)] - [Estimated Net Income (20q Mandi)]

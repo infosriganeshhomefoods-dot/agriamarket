@@ -1,0 +1,6 @@
+CropKey,NormalizedCrop,CropName,Category,HarvestSign,TargetStorageCondition,PreservationGuidance
+1,paddy,Paddy,Grains,Most grains straw coloured,12-14% moisture,"Dry to 12-14% moisture; clean, raised, moisture-proof storage"
+2,maize,Maize,Grains,"Dry husk, hard grain",12% moisture,Dry to ~12%; control insects; hermetic storage bags
+3,onion,Onion,Vegetables,Neck fall,Ambient ventilated,Cure in shade; ventilated storage
+4,tomato,Tomato,Vegetables,Mature green to breaker stage,12-15 C (mature green),"Shade, crates, 12-15 C; process surplus into puree"
+5,chilli,Dry Chillies,Spices,Fully red for dry chilli,10% moisture,Dry to ~10% moisture; keep off damp floors; cold storage for long holding
