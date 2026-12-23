@@ -1,0 +1,7 @@
+SourceKey,SourceClassification,Provider,IsOfficial,Notes
+1,OFFICIAL_API,data.gov.in API,True,Requires authorized DATA_GOV_API_KEY
+2,OFFICIAL_CSV,data.gov.in CSV (9ef84268),True,161 verified AP snapshot rows
+3,SECONDARY_API,api.dharun.dev/v1/mandi,False,30-day rolling live mandi sync (AP & Telangana)
+4,COMMUNITY_HISTORICAL,Hugging Face (2001-2026),False,"165,891 clean rows (2021-12-01 to 2026-04-20)"
+5,LIVE_WEATHER,Open-Meteo Archive,False,"29,536 daily weather rows (8 AP + 8 TG districts)"
+6,DEMO,Local Fixtures,False,Excluded from production analytics

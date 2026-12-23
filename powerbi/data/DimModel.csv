@@ -1,0 +1,7 @@
+ModelKey,ModelName,Family,SupportsInterval
+1,Naive,Baseline,False
+2,ARIMA,Statistical,False
+3,RandomForest,Tree Ensemble,False
+4,XGBoost,Gradient Boosting,False
+5,LightGBM_Quantile,Quantile Gradient Boosting,True
+6,IsolationForest,Anomaly Detection,False

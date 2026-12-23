@@ -15,6 +15,7 @@ const adminImportRoutes = require('./routes/adminImport');
 const aiAgentRoutes = require('./routes/aiAgents');
 const mandiRoutes = require('./routes/mandi');
 const dlForecastRoutes = require('./routes/dlForecast');
+const biRoutes = require('./routes/bi');
 const { errorHandler } = require('./middleware/errorHandler');
 
 const app = express();
@@ -46,6 +47,7 @@ app.use('/api', adminRoutes);
 app.use('/api', adminImportRoutes);
 app.use('/api', aiAgentRoutes);
 app.use('/api', dlForecastRoutes);
+app.use('/api', biRoutes);
 app.use('/api', mandiRoutes);
 
 app.use((_req, res) => {

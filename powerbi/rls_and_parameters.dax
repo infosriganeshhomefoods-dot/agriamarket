@@ -1,0 +1,86 @@
+// ============================================================================
+// AgriMarket Intelligence AI 2.0 — Dynamic Parameters, Ranking, Governance & RLS
+// ============================================================================
+
+// --- 1. MARKET PERFORMANCE RANKING & ARBITRAGE ------------------------------
+
+Mandi Price Rank =
+RANKX(
+    ALLSELECTED(DimMandi[market]),
+    [Average Modal Price],
+    ,
+    DESC,
+    DENSE
+)
+
+Market Price vs State Avg =
+VAR StateAvg =
+    CALCULATE(
+        [Average Modal Price],
+        ALLEXCEPT(DimState, DimState[StateName])
+    )
+RETURN
+[Average Modal Price] - StateAvg
+
+Arbitrage Opportunity Flag =
+IF([Market Price vs State Avg] > 200, "High Arbitrage (> ₹200/q)", "Normal Spread")
+
+// --- 2. WHAT-IF SCENARIO SIMULATOR PARAMETERS -------------------------------
+// Create Numeric Range Parameters in Power BI Modeling -> New Parameter:
+// 1) 'Price Shock %' = GENERATESERIES(-30, 30, 5)
+// 2) 'Supply Shift %' = GENERATESERIES(-30, 30, 5)
+
+Simulated Price =
+VAR ShockFactor = 1 + DIVIDE(SELECTEDVALUE('Price Shock %'[Price Shock %], 0), 100, 0)
+RETURN
+[Average Modal Price] * ShockFactor
+
+Simulated Net Income (20q Direct) =
+VAR Qty = 20
+VAR SimPrice = [Simulated Price]
+RETURN
+(SimPrice * Qty) - 2500 - 800
+
+// --- 3. DYNAMIC FIELD PARAMETER (Metric Switcher) ---------------------------
+// Create in Modeling -> New Parameter -> Fields:
+Metric Selector = {
+    ("Average Modal Price", NAMEOF([Average Modal Price]), 0),
+    ("7D Moving Avg Price", NAMEOF([7D Moving Avg Price]), 1),
+    ("30D Moving Avg Price", NAMEOF([30D Moving Avg Price]), 2),
+    ("Price Volatility (StdDev)", NAMEOF([Price Volatility (StdDev)]), 3)
+}
+
+// --- 4. DATA GOVERNANCE, COMPLETENESS & FRESHNESS ---------------------------
+
+Data Completeness % =
+VAR ExpectedDays = COUNTROWS(DimDate)
+VAR ObservedDays = DISTINCTCOUNT(FactMarketPrices[DateKey])
+RETURN
+DIVIDE(ObservedDays, ExpectedDays, 0)
+
+Data Freshness (Days Since Last Record) =
+DATEDIFF(MAX(FactMarketPrices[date]), TODAY(), DAY)
+
+Official Source Records =
+CALCULATE(
+    SUM(FactDataQuality[records]),
+    FactDataQuality[source_classification] IN {"OFFICIAL_API", "OFFICIAL_CSV"}
+)
+
+Secondary Source Records =
+CALCULATE(
+    SUM(FactDataQuality[records]),
+    FactDataQuality[source_classification] = "SECONDARY_API"
+)
+
+Community Historical Records =
+CALCULATE(
+    SUM(FactDataQuality[records]),
+    FactDataQuality[source_classification] = "COMMUNITY_HISTORICAL"
+)
+
+// --- 5. ROW-LEVEL SECURITY (RLS) ROLE DEFINITIONS ---------------------------
+// Configure under Modeling -> Manage Roles:
+// Role: AP_Analyst        -> DimState[StateName] = "Andhra Pradesh"
+// Role: Telangana_Analyst -> DimState[StateName] = "Telangana"
+// Role: Executive_Admin   -> TRUE()  (Full access to both states)

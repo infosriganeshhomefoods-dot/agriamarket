@@ -1,0 +1,56 @@
+model Model
+	culture: en-IN
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+
+relationship Rel_FactPrices_Date
+	fromColumn: FactMarketPrices.DateKey
+	toColumn: DimDate.DateKey
+
+relationship Rel_FactPrices_State
+	fromColumn: FactMarketPrices.StateKey
+	toColumn: DimState.StateKey
+
+relationship Rel_FactPrices_District
+	fromColumn: FactMarketPrices.DistrictKey
+	toColumn: DimDistrict.DistrictKey
+
+relationship Rel_FactPrices_Mandi
+	fromColumn: FactMarketPrices.MandiKey
+	toColumn: DimMandi.MandiKey
+
+relationship Rel_FactPrices_Crop
+	fromColumn: FactMarketPrices.CropKey
+	toColumn: DimCrop.CropKey
+
+relationship Rel_FactPrices_Variety
+	fromColumn: FactMarketPrices.VarietyKey
+	toColumn: DimVariety.VarietyKey
+
+relationship Rel_FactPrices_Grade
+	fromColumn: FactMarketPrices.GradeKey
+	toColumn: DimGrade.GradeKey
+
+relationship Rel_FactPrices_Source
+	fromColumn: FactMarketPrices.SourceKey
+	toColumn: DimSource.SourceKey
+
+relationship Rel_FactWeather_Date
+	fromColumn: FactWeather.DateKey
+	toColumn: DimDate.DateKey
+
+relationship Rel_FactWeather_District
+	fromColumn: FactWeather.DistrictKey
+	toColumn: DimDistrict.DistrictKey
+
+relationship Rel_FactForecast_State
+	fromColumn: FactForecast.StateKey
+	toColumn: DimState.StateKey
+
+relationship Rel_FactForecast_Crop
+	fromColumn: FactForecast.CropKey
+	toColumn: DimCrop.CropKey
+
+relationship Rel_FactForecast_Model
+	fromColumn: FactForecast.ModelKey
+	toColumn: DimModel.ModelKey

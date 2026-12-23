@@ -1,0 +1,1001 @@
+DateKey,StateKey,DistrictKey,MandiKey,CropKey,SourceKey,date,state,district,market,crop,arrival_quantity,arrival_unit,arrivals_available
+20211201,1,4,9,4,4,2021-12-01,Andhra Pradesh,Chittor,Kalikiri,tomato,,,False
+20211201,1,4,11,4,4,2021-12-01,Andhra Pradesh,Chittor,Kuppam,tomato,,,False
+20211201,1,4,12,4,4,2021-12-01,Andhra Pradesh,Chittor,Madanapalli,tomato,,,False
+20211201,1,4,14,4,4,2021-12-01,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211201,1,4,19,4,4,2021-12-01,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211201,1,9,46,1,4,2021-12-01,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211201,1,9,47,5,4,2021-12-01,Andhra Pradesh,Kurnool,Kurnool,chilli,,,False
+20211201,1,9,47,2,4,2021-12-01,Andhra Pradesh,Kurnool,Kurnool,maize,,,False
+20211201,1,9,47,3,4,2021-12-01,Andhra Pradesh,Kurnool,Kurnool,onion,,,False
+20211201,1,9,49,2,4,2021-12-01,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211201,1,9,49,1,4,2021-12-01,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211201,2,13,78,1,4,2021-12-01,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211201,2,13,85,1,4,2021-12-01,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211201,2,15,92,3,4,2021-12-01,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211201,2,15,92,4,4,2021-12-01,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211201,2,17,110,1,4,2021-12-01,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211201,2,17,113,1,4,2021-12-01,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211201,2,17,119,1,4,2021-12-01,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211201,2,17,119,1,4,2021-12-01,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211201,2,17,119,1,4,2021-12-01,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211201,2,17,128,1,4,2021-12-01,Telangana,Karimnagar,Koratla,paddy,,,False
+20211201,2,17,129,1,4,2021-12-01,Telangana,Karimnagar,Mallial (Cheppial),paddy,,,False
+20211201,2,17,131,1,4,2021-12-01,Telangana,Karimnagar,Manakodur,paddy,,,False
+20211201,2,17,135,1,4,2021-12-01,Telangana,Karimnagar,Metpally,paddy,,,False
+20211201,2,17,137,1,4,2021-12-01,Telangana,Karimnagar,Pothgal,paddy,,,False
+20211201,2,17,139,1,4,2021-12-01,Telangana,Karimnagar,Pudur,paddy,,,False
+20211201,2,17,140,1,4,2021-12-01,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211201,2,17,142,1,4,2021-12-01,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211201,2,18,149,1,4,2021-12-01,Telangana,Khammam,Burgampadu,paddy,,,False
+20211201,2,18,168,1,4,2021-12-01,Telangana,Khammam,Yellandu,paddy,,,False
+20211201,2,20,173,1,4,2021-12-01,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211201,2,20,207,1,4,2021-12-01,Telangana,Mahbubnagar,Wanaparthy Road (Prbbair),paddy,,,False
+20211201,2,21,221,1,4,2021-12-01,Telangana,Medak,Siddipet,paddy,,,False
+20211201,2,21,226,2,4,2021-12-01,Telangana,Medak,Zaheerabad,maize,,,False
+20211201,2,22,229,1,4,2021-12-01,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211201,2,22,243,1,4,2021-12-01,Telangana,Nalgonda,Kodad,paddy,,,False
+20211201,2,22,244,1,4,2021-12-01,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211201,2,22,247,1,4,2021-12-01,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211201,2,22,255,1,4,2021-12-01,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211201,2,22,255,1,4,2021-12-01,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211201,2,22,255,1,4,2021-12-01,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211201,2,22,255,1,4,2021-12-01,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211201,2,23,264,1,4,2021-12-01,Telangana,Nizamabad,Armoor,paddy,,,False
+20211201,2,23,265,1,4,2021-12-01,Telangana,Nizamabad,Banswada,paddy,,,False
+20211201,2,23,266,1,4,2021-12-01,Telangana,Nizamabad,Bhiknoor,paddy,,,False
+20211201,2,27,310,1,4,2021-12-01,Telangana,Warangal,Thorrur,paddy,,,False
+20211201,2,27,313,1,4,2021-12-01,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211202,1,4,11,4,4,2021-12-02,Andhra Pradesh,Chittor,Kuppam,tomato,,,False
+20211202,1,4,12,4,4,2021-12-02,Andhra Pradesh,Chittor,Madanapalli,tomato,,,False
+20211202,1,4,14,4,4,2021-12-02,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211202,1,4,19,4,4,2021-12-02,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211202,1,9,46,1,4,2021-12-02,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211202,1,9,47,5,4,2021-12-02,Andhra Pradesh,Kurnool,Kurnool,chilli,,,False
+20211202,1,9,47,2,4,2021-12-02,Andhra Pradesh,Kurnool,Kurnool,maize,,,False
+20211202,1,9,47,3,4,2021-12-02,Andhra Pradesh,Kurnool,Kurnool,onion,,,False
+20211202,1,9,49,2,4,2021-12-02,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211202,1,9,49,1,4,2021-12-02,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211202,1,9,52,4,4,2021-12-02,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211202,2,13,78,1,4,2021-12-02,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211202,2,13,85,1,4,2021-12-02,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211202,2,15,92,3,4,2021-12-02,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211202,2,15,92,4,4,2021-12-02,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211202,2,16,101,1,4,2021-12-02,Telangana,Jagityal,Mallapur,paddy,,,False
+20211202,2,17,108,1,4,2021-12-02,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211202,2,17,110,1,4,2021-12-02,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211202,2,17,112,1,4,2021-12-02,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211202,2,17,113,1,4,2021-12-02,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211202,2,17,115,1,4,2021-12-02,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211202,2,17,115,1,4,2021-12-02,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211202,2,17,117,1,4,2021-12-02,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211202,2,17,119,1,4,2021-12-02,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211202,2,17,119,1,4,2021-12-02,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211202,2,17,128,1,4,2021-12-02,Telangana,Karimnagar,Koratla,paddy,,,False
+20211202,2,17,129,1,4,2021-12-02,Telangana,Karimnagar,Mallial (Cheppial),paddy,,,False
+20211202,2,17,133,1,4,2021-12-02,Telangana,Karimnagar,Manthani,paddy,,,False
+20211202,2,17,135,1,4,2021-12-02,Telangana,Karimnagar,Metpally,paddy,,,False
+20211202,2,17,137,1,4,2021-12-02,Telangana,Karimnagar,Pothgal,paddy,,,False
+20211202,2,17,139,1,4,2021-12-02,Telangana,Karimnagar,Pudur,paddy,,,False
+20211202,2,17,140,1,4,2021-12-02,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211202,2,17,142,1,4,2021-12-02,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211202,2,18,149,1,4,2021-12-02,Telangana,Khammam,Burgampadu,paddy,,,False
+20211202,2,18,158,1,4,2021-12-02,Telangana,Khammam,Kothagudem,paddy,,,False
+20211202,2,18,160,1,4,2021-12-02,Telangana,Khammam,Nelakondapally,paddy,,,False
+20211202,2,18,168,1,4,2021-12-02,Telangana,Khammam,Yellandu,paddy,,,False
+20211202,2,20,173,1,4,2021-12-02,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211202,2,20,187,1,4,2021-12-02,Telangana,Mahbubnagar,Kosgi,paddy,,,False
+20211202,2,20,204,1,4,2021-12-02,Telangana,Mahbubnagar,Shadnagar,paddy,,,False
+20211202,2,20,204,4,4,2021-12-02,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211202,2,20,206,1,4,2021-12-02,Telangana,Mahbubnagar,Wanaparthy Road,paddy,,,False
+20211202,2,21,214,1,4,2021-12-02,Telangana,Medak,Medak,paddy,,,False
+20211202,2,21,218,3,4,2021-12-02,Telangana,Medak,Sadasivpet,onion,,,False
+20211202,2,21,221,1,4,2021-12-02,Telangana,Medak,Siddipet,paddy,,,False
+20211202,2,22,229,1,4,2021-12-02,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211202,2,22,231,1,4,2021-12-02,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211202,2,22,232,1,4,2021-12-02,Telangana,Nalgonda,Chityal,paddy,,,False
+20211202,2,22,233,1,4,2021-12-02,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211202,2,22,234,1,4,2021-12-02,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211202,2,22,236,1,4,2021-12-02,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211202,2,22,237,1,4,2021-12-02,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211202,2,22,243,1,4,2021-12-02,Telangana,Nalgonda,Kodad,paddy,,,False
+20211202,2,22,244,1,4,2021-12-02,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211202,2,22,247,1,4,2021-12-02,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211202,2,22,249,1,4,2021-12-02,Telangana,Nalgonda,Nalgonda,paddy,,,False
+20211202,2,22,251,1,4,2021-12-02,Telangana,Nalgonda,Neredcherla,paddy,,,False
+20211202,2,22,254,1,4,2021-12-02,Telangana,Nalgonda,Ramannapet,paddy,,,False
+20211202,2,22,255,1,4,2021-12-02,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211202,2,22,255,1,4,2021-12-02,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211202,2,22,255,1,4,2021-12-02,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211202,2,22,255,1,4,2021-12-02,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211202,2,22,258,1,4,2021-12-02,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211202,2,22,260,1,4,2021-12-02,Telangana,Nalgonda,Venkateswarnagar,paddy,,,False
+20211202,2,22,261,1,4,2021-12-02,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),paddy,,,False
+20211202,2,22,263,1,4,2021-12-02,Telangana,Nalgonda,Voligonda,paddy,,,False
+20211202,2,23,264,1,4,2021-12-02,Telangana,Nizamabad,Armoor,paddy,,,False
+20211202,2,23,265,1,4,2021-12-02,Telangana,Nizamabad,Banswada,paddy,,,False
+20211202,2,23,266,1,4,2021-12-02,Telangana,Nizamabad,Bhiknoor,paddy,,,False
+20211202,2,23,268,1,4,2021-12-02,Telangana,Nizamabad,Bodhan,paddy,,,False
+20211202,2,23,272,1,4,2021-12-02,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211202,2,23,274,1,4,2021-12-02,Telangana,Nizamabad,Pitlam,paddy,,,False
+20211202,2,23,276,1,4,2021-12-02,Telangana,Nizamabad,Yellareddy,paddy,,,False
+20211202,2,25,282,3,4,2021-12-02,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),onion,,,False
+20211202,2,25,282,4,4,2021-12-02,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),tomato,,,False
+20211202,2,25,285,1,4,2021-12-02,Telangana,Ranga Reddy,Medchal,paddy,,,False
+20211202,2,25,290,1,4,2021-12-02,Telangana,Ranga Reddy,Sardarnagar,paddy,,,False
+20211202,2,27,297,1,4,2021-12-02,Telangana,Warangal,Ghanpur,paddy,,,False
+20211202,2,27,301,1,4,2021-12-02,Telangana,Warangal,Kesamudram,paddy,,,False
+20211202,2,27,310,1,4,2021-12-02,Telangana,Warangal,Thorrur,paddy,,,False
+20211202,2,27,313,1,4,2021-12-02,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211203,1,4,12,4,4,2021-12-03,Andhra Pradesh,Chittor,Madanapalli,tomato,,,False
+20211203,1,4,14,4,4,2021-12-03,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211203,1,4,19,4,4,2021-12-03,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211203,1,9,46,1,4,2021-12-03,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211203,1,9,47,5,4,2021-12-03,Andhra Pradesh,Kurnool,Kurnool,chilli,,,False
+20211203,1,9,47,2,4,2021-12-03,Andhra Pradesh,Kurnool,Kurnool,maize,,,False
+20211203,1,9,47,3,4,2021-12-03,Andhra Pradesh,Kurnool,Kurnool,onion,,,False
+20211203,1,9,49,2,4,2021-12-03,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211203,1,9,49,1,4,2021-12-03,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211203,1,9,52,3,4,2021-12-03,Andhra Pradesh,Kurnool,Pattikonda,onion,,,False
+20211203,1,9,52,4,4,2021-12-03,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211203,2,13,78,1,4,2021-12-03,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211203,2,13,83,1,4,2021-12-03,Telangana,Adilabad,Khanapur,paddy,,,False
+20211203,2,13,85,1,4,2021-12-03,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211203,2,15,92,3,4,2021-12-03,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211203,2,15,92,4,4,2021-12-03,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211203,2,15,96,3,4,2021-12-03,Telangana,Hyderabad,Gudimalkapur,onion,,,False
+20211203,2,15,96,4,4,2021-12-03,Telangana,Hyderabad,Gudimalkapur,tomato,,,False
+20211203,2,15,99,4,4,2021-12-03,Telangana,Hyderabad,L B Nagar,tomato,,,False
+20211203,2,15,100,3,4,2021-12-03,Telangana,Hyderabad,Mahboob Manison,onion,,,False
+20211203,2,16,101,1,4,2021-12-03,Telangana,Jagityal,Mallapur,paddy,,,False
+20211203,2,17,103,1,4,2021-12-03,Telangana,Karimnagar,Choppadandi,paddy,,,False
+20211203,2,17,108,1,4,2021-12-03,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211203,2,17,110,1,4,2021-12-03,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211203,2,17,112,1,4,2021-12-03,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211203,2,17,113,1,4,2021-12-03,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211203,2,17,115,1,4,2021-12-03,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211203,2,17,115,1,4,2021-12-03,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211203,2,17,117,1,4,2021-12-03,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211203,2,17,119,1,4,2021-12-03,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211203,2,17,119,1,4,2021-12-03,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211203,2,17,122,4,4,2021-12-03,Telangana,Karimnagar,Karimnagar (Rythu Bazar),tomato,,,False
+20211203,2,17,126,1,4,2021-12-03,Telangana,Karimnagar,Kathalapur,paddy,,,False
+20211203,2,17,128,1,4,2021-12-03,Telangana,Karimnagar,Koratla,paddy,,,False
+20211203,2,17,129,1,4,2021-12-03,Telangana,Karimnagar,Mallial (Cheppial),paddy,,,False
+20211203,2,17,131,1,4,2021-12-03,Telangana,Karimnagar,Manakodur,paddy,,,False
+20211203,2,17,133,1,4,2021-12-03,Telangana,Karimnagar,Manthani,paddy,,,False
+20211203,2,17,135,1,4,2021-12-03,Telangana,Karimnagar,Metpally,paddy,,,False
+20211203,2,17,137,1,4,2021-12-03,Telangana,Karimnagar,Pothgal,paddy,,,False
+20211203,2,17,139,1,4,2021-12-03,Telangana,Karimnagar,Pudur,paddy,,,False
+20211203,2,17,140,1,4,2021-12-03,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211203,2,17,142,1,4,2021-12-03,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211203,2,17,145,1,4,2021-12-03,Telangana,Karimnagar,Vemulawada,paddy,,,False
+20211203,2,18,149,1,4,2021-12-03,Telangana,Khammam,Burgampadu,paddy,,,False
+20211203,2,18,151,1,4,2021-12-03,Telangana,Khammam,Charla,paddy,,,False
+20211203,2,18,158,1,4,2021-12-03,Telangana,Khammam,Kothagudem,paddy,,,False
+20211203,2,18,160,1,4,2021-12-03,Telangana,Khammam,Nelakondapally,paddy,,,False
+20211203,2,18,168,1,4,2021-12-03,Telangana,Khammam,Yellandu,paddy,,,False
+20211203,2,20,173,1,4,2021-12-03,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211203,2,20,187,1,4,2021-12-03,Telangana,Mahbubnagar,Kosgi,paddy,,,False
+20211203,2,20,188,4,4,2021-12-03,Telangana,Mahbubnagar,Mahabubnagar (Rythu Bazar),tomato,,,False
+20211203,2,20,204,1,4,2021-12-03,Telangana,Mahbubnagar,Shadnagar,paddy,,,False
+20211203,2,20,204,4,4,2021-12-03,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211203,2,20,206,1,4,2021-12-03,Telangana,Mahbubnagar,Wanaparthy Road,paddy,,,False
+20211203,2,20,207,1,4,2021-12-03,Telangana,Mahbubnagar,Wanaparthy Road (Prbbair),paddy,,,False
+20211203,2,21,209,1,4,2021-12-03,Telangana,Medak,Dubbak,paddy,,,False
+20211203,2,21,214,1,4,2021-12-03,Telangana,Medak,Medak,paddy,,,False
+20211203,2,21,218,3,4,2021-12-03,Telangana,Medak,Sadasivpet,onion,,,False
+20211203,2,21,220,4,4,2021-12-03,Telangana,Medak,Sangareddy,tomato,,,False
+20211203,2,21,221,1,4,2021-12-03,Telangana,Medak,Siddipet,paddy,,,False
+20211203,2,21,222,3,4,2021-12-03,Telangana,Medak,Siddipet (Rythu Bazar),onion,,,False
+20211203,2,21,226,2,4,2021-12-03,Telangana,Medak,Zaheerabad,maize,,,False
+20211203,2,22,229,1,4,2021-12-03,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211203,2,22,231,1,4,2021-12-03,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211203,2,22,232,1,4,2021-12-03,Telangana,Nalgonda,Chityal,paddy,,,False
+20211203,2,22,233,1,4,2021-12-03,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211203,2,22,234,1,4,2021-12-03,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211203,2,22,236,1,4,2021-12-03,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211203,2,22,237,1,4,2021-12-03,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211203,2,22,243,1,4,2021-12-03,Telangana,Nalgonda,Kodad,paddy,,,False
+20211203,2,22,244,1,4,2021-12-03,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211203,2,22,247,1,4,2021-12-03,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211203,2,22,248,1,4,2021-12-03,Telangana,Nalgonda,Nakrekal,paddy,,,False
+20211203,2,22,249,1,4,2021-12-03,Telangana,Nalgonda,Nalgonda,paddy,,,False
+20211203,2,22,251,1,4,2021-12-03,Telangana,Nalgonda,Neredcherla,paddy,,,False
+20211203,2,22,253,1,4,2021-12-03,Telangana,Nalgonda,Nidamanoor,paddy,,,False
+20211203,2,22,254,1,4,2021-12-03,Telangana,Nalgonda,Ramannapet,paddy,,,False
+20211203,2,22,255,1,4,2021-12-03,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211203,2,22,255,1,4,2021-12-03,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211203,2,22,255,1,4,2021-12-03,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211203,2,22,255,1,4,2021-12-03,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211203,2,22,258,1,4,2021-12-03,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211203,2,22,260,1,4,2021-12-03,Telangana,Nalgonda,Venkateswarnagar,paddy,,,False
+20211203,2,22,261,1,4,2021-12-03,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),paddy,,,False
+20211203,2,22,263,1,4,2021-12-03,Telangana,Nalgonda,Voligonda,paddy,,,False
+20211203,2,23,264,1,4,2021-12-03,Telangana,Nizamabad,Armoor,paddy,,,False
+20211203,2,23,266,1,4,2021-12-03,Telangana,Nizamabad,Bhiknoor,paddy,,,False
+20211203,2,23,268,1,4,2021-12-03,Telangana,Nizamabad,Bodhan,paddy,,,False
+20211203,2,23,272,1,4,2021-12-03,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211203,2,23,272,1,4,2021-12-03,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211203,2,23,274,1,4,2021-12-03,Telangana,Nizamabad,Pitlam,paddy,,,False
+20211203,2,23,276,1,4,2021-12-03,Telangana,Nizamabad,Yellareddy,paddy,,,False
+20211203,2,25,281,4,4,2021-12-03,Telangana,Ranga Reddy,Ibrahimputnam,tomato,,,False
+20211203,2,25,282,3,4,2021-12-03,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),onion,,,False
+20211203,2,25,282,4,4,2021-12-03,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),tomato,,,False
+20211203,2,25,285,1,4,2021-12-03,Telangana,Ranga Reddy,Medchal,paddy,,,False
+20211203,2,25,286,3,4,2021-12-03,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),onion,,,False
+20211203,2,25,286,4,4,2021-12-03,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),tomato,,,False
+20211203,2,25,290,1,4,2021-12-03,Telangana,Ranga Reddy,Sardarnagar,paddy,,,False
+20211203,2,27,296,1,4,2021-12-03,Telangana,Warangal,Cherial,paddy,,,False
+20211203,2,27,298,4,4,2021-12-03,Telangana,Warangal,Hanmarkonda (Rythu Bazar),tomato,,,False
+20211203,2,27,301,1,4,2021-12-03,Telangana,Warangal,Kesamudram,paddy,,,False
+20211203,2,27,301,1,4,2021-12-03,Telangana,Warangal,Kesamudram,paddy,,,False
+20211203,2,27,310,1,4,2021-12-03,Telangana,Warangal,Thorrur,paddy,,,False
+20211203,2,27,313,1,4,2021-12-03,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211204,1,4,12,4,4,2021-12-04,Andhra Pradesh,Chittor,Madanapalli,tomato,,,False
+20211204,1,4,14,4,4,2021-12-04,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211204,1,4,19,4,4,2021-12-04,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211204,1,9,44,1,4,2021-12-04,Andhra Pradesh,Kurnool,Allagadda,paddy,,,False
+20211204,1,9,45,1,4,2021-12-04,Andhra Pradesh,Kurnool,Atmakur,paddy,,,False
+20211204,1,9,46,1,4,2021-12-04,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211204,1,9,49,2,4,2021-12-04,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211204,1,9,49,1,4,2021-12-04,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211204,1,9,52,3,4,2021-12-04,Andhra Pradesh,Kurnool,Pattikonda,onion,,,False
+20211204,1,9,52,4,4,2021-12-04,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211204,2,13,78,1,4,2021-12-04,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211204,2,13,83,1,4,2021-12-04,Telangana,Adilabad,Khanapur,paddy,,,False
+20211204,2,13,85,1,4,2021-12-04,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211204,2,15,94,3,4,2021-12-04,Telangana,Hyderabad,Erragadda (Rythu Bazar),onion,,,False
+20211204,2,15,94,4,4,2021-12-04,Telangana,Hyderabad,Erragadda (Rythu Bazar),tomato,,,False
+20211204,2,16,101,1,4,2021-12-04,Telangana,Jagityal,Mallapur,paddy,,,False
+20211204,2,17,108,1,4,2021-12-04,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211204,2,17,110,1,4,2021-12-04,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211204,2,17,112,1,4,2021-12-04,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211204,2,17,113,1,4,2021-12-04,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211204,2,17,115,1,4,2021-12-04,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211204,2,17,115,1,4,2021-12-04,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211204,2,17,117,1,4,2021-12-04,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211204,2,17,119,1,4,2021-12-04,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211204,2,17,122,4,4,2021-12-04,Telangana,Karimnagar,Karimnagar (Rythu Bazar),tomato,,,False
+20211204,2,17,126,1,4,2021-12-04,Telangana,Karimnagar,Kathalapur,paddy,,,False
+20211204,2,17,128,1,4,2021-12-04,Telangana,Karimnagar,Koratla,paddy,,,False
+20211204,2,17,129,1,4,2021-12-04,Telangana,Karimnagar,Mallial (Cheppial),paddy,,,False
+20211204,2,17,133,1,4,2021-12-04,Telangana,Karimnagar,Manthani,paddy,,,False
+20211204,2,17,135,1,4,2021-12-04,Telangana,Karimnagar,Metpally,paddy,,,False
+20211204,2,17,137,1,4,2021-12-04,Telangana,Karimnagar,Pothgal,paddy,,,False
+20211204,2,17,139,1,4,2021-12-04,Telangana,Karimnagar,Pudur,paddy,,,False
+20211204,2,17,140,1,4,2021-12-04,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211204,2,17,142,1,4,2021-12-04,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211204,2,18,149,1,4,2021-12-04,Telangana,Khammam,Burgampadu,paddy,,,False
+20211204,2,18,151,1,4,2021-12-04,Telangana,Khammam,Charla,paddy,,,False
+20211204,2,18,160,1,4,2021-12-04,Telangana,Khammam,Nelakondapally,paddy,,,False
+20211204,2,20,173,1,4,2021-12-04,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211204,2,20,187,1,4,2021-12-04,Telangana,Mahbubnagar,Kosgi,paddy,,,False
+20211204,2,20,188,4,4,2021-12-04,Telangana,Mahbubnagar,Mahabubnagar (Rythu Bazar),tomato,,,False
+20211204,2,20,204,4,4,2021-12-04,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211204,2,20,207,1,4,2021-12-04,Telangana,Mahbubnagar,Wanaparthy Road (Prbbair),paddy,,,False
+20211204,2,21,214,1,4,2021-12-04,Telangana,Medak,Medak,paddy,,,False
+20211204,2,21,220,4,4,2021-12-04,Telangana,Medak,Sangareddy,tomato,,,False
+20211204,2,21,221,1,4,2021-12-04,Telangana,Medak,Siddipet,paddy,,,False
+20211204,2,21,222,3,4,2021-12-04,Telangana,Medak,Siddipet (Rythu Bazar),onion,,,False
+20211204,2,22,229,1,4,2021-12-04,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211204,2,22,231,1,4,2021-12-04,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211204,2,22,232,1,4,2021-12-04,Telangana,Nalgonda,Chityal,paddy,,,False
+20211204,2,22,233,1,4,2021-12-04,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211204,2,22,234,1,4,2021-12-04,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211204,2,22,236,1,4,2021-12-04,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211204,2,22,237,1,4,2021-12-04,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211204,2,22,243,1,4,2021-12-04,Telangana,Nalgonda,Kodad,paddy,,,False
+20211204,2,22,244,1,4,2021-12-04,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211204,2,22,247,1,4,2021-12-04,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211204,2,22,248,1,4,2021-12-04,Telangana,Nalgonda,Nakrekal,paddy,,,False
+20211204,2,22,249,1,4,2021-12-04,Telangana,Nalgonda,Nalgonda,paddy,,,False
+20211204,2,22,251,1,4,2021-12-04,Telangana,Nalgonda,Neredcherla,paddy,,,False
+20211204,2,22,253,1,4,2021-12-04,Telangana,Nalgonda,Nidamanoor,paddy,,,False
+20211204,2,22,254,1,4,2021-12-04,Telangana,Nalgonda,Ramannapet,paddy,,,False
+20211204,2,22,258,1,4,2021-12-04,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211204,2,22,260,1,4,2021-12-04,Telangana,Nalgonda,Venkateswarnagar,paddy,,,False
+20211204,2,22,261,1,4,2021-12-04,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),paddy,,,False
+20211204,2,22,263,1,4,2021-12-04,Telangana,Nalgonda,Voligonda,paddy,,,False
+20211204,2,23,264,1,4,2021-12-04,Telangana,Nizamabad,Armoor,paddy,,,False
+20211204,2,23,265,1,4,2021-12-04,Telangana,Nizamabad,Banswada,paddy,,,False
+20211204,2,23,268,1,4,2021-12-04,Telangana,Nizamabad,Bodhan,paddy,,,False
+20211204,2,23,272,1,4,2021-12-04,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211204,2,23,274,1,4,2021-12-04,Telangana,Nizamabad,Pitlam,paddy,,,False
+20211204,2,23,275,1,4,2021-12-04,Telangana,Nizamabad,Varni,paddy,,,False
+20211204,2,23,276,1,4,2021-12-04,Telangana,Nizamabad,Yellareddy,paddy,,,False
+20211204,2,25,281,4,4,2021-12-04,Telangana,Ranga Reddy,Ibrahimputnam,tomato,,,False
+20211204,2,25,282,3,4,2021-12-04,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),onion,,,False
+20211204,2,25,282,4,4,2021-12-04,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),tomato,,,False
+20211204,2,25,285,1,4,2021-12-04,Telangana,Ranga Reddy,Medchal,paddy,,,False
+20211204,2,25,286,3,4,2021-12-04,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),onion,,,False
+20211204,2,25,286,4,4,2021-12-04,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),tomato,,,False
+20211204,2,25,290,1,4,2021-12-04,Telangana,Ranga Reddy,Sardarnagar,paddy,,,False
+20211204,2,25,291,4,4,2021-12-04,Telangana,Ranga Reddy,Shankarapally,tomato,,,False
+20211204,2,27,296,1,4,2021-12-04,Telangana,Warangal,Cherial,paddy,,,False
+20211204,2,27,297,1,4,2021-12-04,Telangana,Warangal,Ghanpur,paddy,,,False
+20211204,2,27,310,1,4,2021-12-04,Telangana,Warangal,Thorrur,paddy,,,False
+20211204,2,27,313,1,4,2021-12-04,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211205,1,4,9,4,4,2021-12-05,Andhra Pradesh,Chittor,Kalikiri,tomato,,,False
+20211205,1,4,14,4,4,2021-12-05,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211205,1,9,44,1,4,2021-12-05,Andhra Pradesh,Kurnool,Allagadda,paddy,,,False
+20211205,1,9,45,1,4,2021-12-05,Andhra Pradesh,Kurnool,Atmakur,paddy,,,False
+20211205,1,9,46,1,4,2021-12-05,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211205,1,9,49,2,4,2021-12-05,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211205,1,9,49,1,4,2021-12-05,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211205,1,9,52,3,4,2021-12-05,Andhra Pradesh,Kurnool,Pattikonda,onion,,,False
+20211205,1,9,52,4,4,2021-12-05,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211205,2,13,71,1,4,2021-12-05,Telangana,Adilabad,Asifabad,paddy,,,False
+20211205,2,13,78,1,4,2021-12-05,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211205,2,13,83,1,4,2021-12-05,Telangana,Adilabad,Khanapur,paddy,,,False
+20211205,2,13,85,1,4,2021-12-05,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211205,2,15,92,3,4,2021-12-05,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211205,2,15,92,4,4,2021-12-05,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211205,2,15,94,3,4,2021-12-05,Telangana,Hyderabad,Erragadda (Rythu Bazar),onion,,,False
+20211205,2,15,94,4,4,2021-12-05,Telangana,Hyderabad,Erragadda (Rythu Bazar),tomato,,,False
+20211205,2,15,96,3,4,2021-12-05,Telangana,Hyderabad,Gudimalkapur,onion,,,False
+20211205,2,15,96,4,4,2021-12-05,Telangana,Hyderabad,Gudimalkapur,tomato,,,False
+20211205,2,15,99,3,4,2021-12-05,Telangana,Hyderabad,L B Nagar,onion,,,False
+20211205,2,15,99,4,4,2021-12-05,Telangana,Hyderabad,L B Nagar,tomato,,,False
+20211205,2,16,101,1,4,2021-12-05,Telangana,Jagityal,Mallapur,paddy,,,False
+20211205,2,17,108,1,4,2021-12-05,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211205,2,17,110,1,4,2021-12-05,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211205,2,17,112,1,4,2021-12-05,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211205,2,17,113,1,4,2021-12-05,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211205,2,17,115,1,4,2021-12-05,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211205,2,17,115,1,4,2021-12-05,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211205,2,17,117,1,4,2021-12-05,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211205,2,17,126,1,4,2021-12-05,Telangana,Karimnagar,Kathalapur,paddy,,,False
+20211205,2,17,128,1,4,2021-12-05,Telangana,Karimnagar,Koratla,paddy,,,False
+20211205,2,17,131,1,4,2021-12-05,Telangana,Karimnagar,Manakodur,paddy,,,False
+20211205,2,17,133,1,4,2021-12-05,Telangana,Karimnagar,Manthani,paddy,,,False
+20211205,2,17,135,1,4,2021-12-05,Telangana,Karimnagar,Metpally,paddy,,,False
+20211205,2,17,140,1,4,2021-12-05,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211205,2,17,142,1,4,2021-12-05,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211205,2,18,149,1,4,2021-12-05,Telangana,Khammam,Burgampadu,paddy,,,False
+20211205,2,18,151,1,4,2021-12-05,Telangana,Khammam,Charla,paddy,,,False
+20211205,2,18,152,1,4,2021-12-05,Telangana,Khammam,Dammapet,paddy,,,False
+20211205,2,18,154,1,4,2021-12-05,Telangana,Khammam,Kallur,paddy,,,False
+20211205,2,18,158,1,4,2021-12-05,Telangana,Khammam,Kothagudem,paddy,,,False
+20211205,2,18,160,1,4,2021-12-05,Telangana,Khammam,Nelakondapally,paddy,,,False
+20211205,2,20,173,1,4,2021-12-05,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211205,2,20,187,1,4,2021-12-05,Telangana,Mahbubnagar,Kosgi,paddy,,,False
+20211205,2,20,204,4,4,2021-12-05,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211205,2,21,214,1,4,2021-12-05,Telangana,Medak,Medak,paddy,,,False
+20211205,2,21,220,4,4,2021-12-05,Telangana,Medak,Sangareddy,tomato,,,False
+20211205,2,21,222,3,4,2021-12-05,Telangana,Medak,Siddipet (Rythu Bazar),onion,,,False
+20211205,2,22,229,1,4,2021-12-05,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211205,2,22,231,1,4,2021-12-05,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211205,2,22,232,1,4,2021-12-05,Telangana,Nalgonda,Chityal,paddy,,,False
+20211205,2,22,233,1,4,2021-12-05,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211205,2,22,234,1,4,2021-12-05,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211205,2,22,236,1,4,2021-12-05,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211205,2,22,237,1,4,2021-12-05,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211205,2,22,243,1,4,2021-12-05,Telangana,Nalgonda,Kodad,paddy,,,False
+20211205,2,22,244,1,4,2021-12-05,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211205,2,22,247,1,4,2021-12-05,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211205,2,22,248,1,4,2021-12-05,Telangana,Nalgonda,Nakrekal,paddy,,,False
+20211205,2,22,249,1,4,2021-12-05,Telangana,Nalgonda,Nalgonda,paddy,,,False
+20211205,2,22,251,1,4,2021-12-05,Telangana,Nalgonda,Neredcherla,paddy,,,False
+20211205,2,22,253,1,4,2021-12-05,Telangana,Nalgonda,Nidamanoor,paddy,,,False
+20211205,2,22,254,1,4,2021-12-05,Telangana,Nalgonda,Ramannapet,paddy,,,False
+20211205,2,22,258,1,4,2021-12-05,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211205,2,22,260,1,4,2021-12-05,Telangana,Nalgonda,Venkateswarnagar,paddy,,,False
+20211205,2,22,261,1,4,2021-12-05,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),paddy,,,False
+20211205,2,22,263,1,4,2021-12-05,Telangana,Nalgonda,Voligonda,paddy,,,False
+20211205,2,23,264,1,4,2021-12-05,Telangana,Nizamabad,Armoor,paddy,,,False
+20211205,2,23,265,1,4,2021-12-05,Telangana,Nizamabad,Banswada,paddy,,,False
+20211205,2,23,268,1,4,2021-12-05,Telangana,Nizamabad,Bodhan,paddy,,,False
+20211205,2,23,272,1,4,2021-12-05,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211205,2,23,274,1,4,2021-12-05,Telangana,Nizamabad,Pitlam,paddy,,,False
+20211205,2,23,275,1,4,2021-12-05,Telangana,Nizamabad,Varni,paddy,,,False
+20211205,2,23,276,1,4,2021-12-05,Telangana,Nizamabad,Yellareddy,paddy,,,False
+20211205,2,25,281,4,4,2021-12-05,Telangana,Ranga Reddy,Ibrahimputnam,tomato,,,False
+20211205,2,25,282,3,4,2021-12-05,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),onion,,,False
+20211205,2,25,282,4,4,2021-12-05,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),tomato,,,False
+20211205,2,25,285,1,4,2021-12-05,Telangana,Ranga Reddy,Medchal,paddy,,,False
+20211205,2,25,286,3,4,2021-12-05,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),onion,,,False
+20211205,2,25,286,4,4,2021-12-05,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),tomato,,,False
+20211205,2,25,290,1,4,2021-12-05,Telangana,Ranga Reddy,Sardarnagar,paddy,,,False
+20211205,2,27,296,1,4,2021-12-05,Telangana,Warangal,Cherial,paddy,,,False
+20211205,2,27,298,4,4,2021-12-05,Telangana,Warangal,Hanmarkonda (Rythu Bazar),tomato,,,False
+20211205,2,27,313,1,4,2021-12-05,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211206,1,4,14,4,4,2021-12-06,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211206,1,4,19,4,4,2021-12-06,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211206,1,9,44,1,4,2021-12-06,Andhra Pradesh,Kurnool,Allagadda,paddy,,,False
+20211206,1,9,45,1,4,2021-12-06,Andhra Pradesh,Kurnool,Atmakur,paddy,,,False
+20211206,1,9,46,1,4,2021-12-06,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211206,1,9,47,5,4,2021-12-06,Andhra Pradesh,Kurnool,Kurnool,chilli,,,False
+20211206,1,9,47,2,4,2021-12-06,Andhra Pradesh,Kurnool,Kurnool,maize,,,False
+20211206,1,9,47,3,4,2021-12-06,Andhra Pradesh,Kurnool,Kurnool,onion,,,False
+20211206,1,9,49,2,4,2021-12-06,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211206,1,9,49,1,4,2021-12-06,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211206,1,9,52,3,4,2021-12-06,Andhra Pradesh,Kurnool,Pattikonda,onion,,,False
+20211206,1,9,52,4,4,2021-12-06,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211206,2,13,78,1,4,2021-12-06,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211206,2,13,83,1,4,2021-12-06,Telangana,Adilabad,Khanapur,paddy,,,False
+20211206,2,13,85,1,4,2021-12-06,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211206,2,15,92,3,4,2021-12-06,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211206,2,15,92,4,4,2021-12-06,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211206,2,15,94,3,4,2021-12-06,Telangana,Hyderabad,Erragadda (Rythu Bazar),onion,,,False
+20211206,2,15,94,4,4,2021-12-06,Telangana,Hyderabad,Erragadda (Rythu Bazar),tomato,,,False
+20211206,2,15,99,4,4,2021-12-06,Telangana,Hyderabad,L B Nagar,tomato,,,False
+20211206,2,15,100,3,4,2021-12-06,Telangana,Hyderabad,Mahboob Manison,onion,,,False
+20211206,2,16,101,1,4,2021-12-06,Telangana,Jagityal,Mallapur,paddy,,,False
+20211206,2,17,103,1,4,2021-12-06,Telangana,Karimnagar,Choppadandi,paddy,,,False
+20211206,2,17,107,1,4,2021-12-06,Telangana,Karimnagar,Dharmaram,paddy,,,False
+20211206,2,17,108,1,4,2021-12-06,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211206,2,17,110,1,4,2021-12-06,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211206,2,17,112,1,4,2021-12-06,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211206,2,17,113,1,4,2021-12-06,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211206,2,17,115,1,4,2021-12-06,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211206,2,17,115,1,4,2021-12-06,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211206,2,17,117,1,4,2021-12-06,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211206,2,17,119,1,4,2021-12-06,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211206,2,17,119,1,4,2021-12-06,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211206,2,17,119,1,4,2021-12-06,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211206,2,17,126,1,4,2021-12-06,Telangana,Karimnagar,Kathalapur,paddy,,,False
+20211206,2,17,128,1,4,2021-12-06,Telangana,Karimnagar,Koratla,paddy,,,False
+20211206,2,17,129,1,4,2021-12-06,Telangana,Karimnagar,Mallial (Cheppial),paddy,,,False
+20211206,2,17,133,1,4,2021-12-06,Telangana,Karimnagar,Manthani,paddy,,,False
+20211206,2,17,135,1,4,2021-12-06,Telangana,Karimnagar,Metpally,paddy,,,False
+20211206,2,17,139,1,4,2021-12-06,Telangana,Karimnagar,Pudur,paddy,,,False
+20211206,2,17,140,1,4,2021-12-06,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211206,2,17,142,1,4,2021-12-06,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211206,2,18,149,1,4,2021-12-06,Telangana,Khammam,Burgampadu,paddy,,,False
+20211206,2,18,151,1,4,2021-12-06,Telangana,Khammam,Charla,paddy,,,False
+20211206,2,18,152,1,4,2021-12-06,Telangana,Khammam,Dammapet,paddy,,,False
+20211206,2,18,154,1,4,2021-12-06,Telangana,Khammam,Kallur,paddy,,,False
+20211206,2,18,158,1,4,2021-12-06,Telangana,Khammam,Kothagudem,paddy,,,False
+20211206,2,18,160,1,4,2021-12-06,Telangana,Khammam,Nelakondapally,paddy,,,False
+20211206,2,18,168,2,4,2021-12-06,Telangana,Khammam,Yellandu,maize,,,False
+20211206,2,18,168,1,4,2021-12-06,Telangana,Khammam,Yellandu,paddy,,,False
+20211206,2,20,173,1,4,2021-12-06,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211206,2,20,187,1,4,2021-12-06,Telangana,Mahbubnagar,Kosgi,paddy,,,False
+20211206,2,20,188,4,4,2021-12-06,Telangana,Mahbubnagar,Mahabubnagar (Rythu Bazar),tomato,,,False
+20211206,2,20,204,1,4,2021-12-06,Telangana,Mahbubnagar,Shadnagar,paddy,,,False
+20211206,2,20,204,4,4,2021-12-06,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211206,2,20,206,1,4,2021-12-06,Telangana,Mahbubnagar,Wanaparthy Road,paddy,,,False
+20211206,2,20,207,1,4,2021-12-06,Telangana,Mahbubnagar,Wanaparthy Road (Prbbair),paddy,,,False
+20211206,2,21,209,1,4,2021-12-06,Telangana,Medak,Dubbak,paddy,,,False
+20211206,2,21,214,1,4,2021-12-06,Telangana,Medak,Medak,paddy,,,False
+20211206,2,21,218,3,4,2021-12-06,Telangana,Medak,Sadasivpet,onion,,,False
+20211206,2,21,221,1,4,2021-12-06,Telangana,Medak,Siddipet,paddy,,,False
+20211206,2,21,222,3,4,2021-12-06,Telangana,Medak,Siddipet (Rythu Bazar),onion,,,False
+20211206,2,21,226,2,4,2021-12-06,Telangana,Medak,Zaheerabad,maize,,,False
+20211206,2,22,229,1,4,2021-12-06,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211206,2,22,231,1,4,2021-12-06,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211206,2,22,233,1,4,2021-12-06,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211206,2,22,234,1,4,2021-12-06,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211206,2,22,236,1,4,2021-12-06,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211206,2,22,237,1,4,2021-12-06,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211206,2,22,240,1,4,2021-12-06,Telangana,Nalgonda,Huzurnagar,paddy,,,False
+20211206,2,22,243,1,4,2021-12-06,Telangana,Nalgonda,Kodad,paddy,,,False
+20211206,2,22,244,1,4,2021-12-06,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211206,2,22,246,4,4,2021-12-06,Telangana,Nalgonda,Miryalguda (Rythu Bazar),tomato,,,False
+20211206,2,22,247,1,4,2021-12-06,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211206,2,22,248,1,4,2021-12-06,Telangana,Nalgonda,Nakrekal,paddy,,,False
+20211206,2,22,249,1,4,2021-12-06,Telangana,Nalgonda,Nalgonda,paddy,,,False
+20211206,2,22,251,1,4,2021-12-06,Telangana,Nalgonda,Neredcherla,paddy,,,False
+20211206,2,22,253,1,4,2021-12-06,Telangana,Nalgonda,Nidamanoor,paddy,,,False
+20211206,2,22,254,1,4,2021-12-06,Telangana,Nalgonda,Ramannapet,paddy,,,False
+20211206,2,22,255,1,4,2021-12-06,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211206,2,22,255,1,4,2021-12-06,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211206,2,22,255,1,4,2021-12-06,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211206,2,22,255,1,4,2021-12-06,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211206,2,22,258,1,4,2021-12-06,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211206,2,22,260,1,4,2021-12-06,Telangana,Nalgonda,Venkateswarnagar,paddy,,,False
+20211206,2,22,261,1,4,2021-12-06,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),paddy,,,False
+20211206,2,22,263,1,4,2021-12-06,Telangana,Nalgonda,Voligonda,paddy,,,False
+20211206,2,23,264,1,4,2021-12-06,Telangana,Nizamabad,Armoor,paddy,,,False
+20211206,2,23,265,1,4,2021-12-06,Telangana,Nizamabad,Banswada,paddy,,,False
+20211206,2,23,266,1,4,2021-12-06,Telangana,Nizamabad,Bhiknoor,paddy,,,False
+20211206,2,23,268,1,4,2021-12-06,Telangana,Nizamabad,Bodhan,paddy,,,False
+20211206,2,23,272,1,4,2021-12-06,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211206,2,23,272,1,4,2021-12-06,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211206,2,23,274,1,4,2021-12-06,Telangana,Nizamabad,Pitlam,paddy,,,False
+20211206,2,23,275,1,4,2021-12-06,Telangana,Nizamabad,Varni,paddy,,,False
+20211206,2,23,276,1,4,2021-12-06,Telangana,Nizamabad,Yellareddy,paddy,,,False
+20211206,2,25,281,4,4,2021-12-06,Telangana,Ranga Reddy,Ibrahimputnam,tomato,,,False
+20211206,2,25,285,1,4,2021-12-06,Telangana,Ranga Reddy,Medchal,paddy,,,False
+20211206,2,25,286,3,4,2021-12-06,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),onion,,,False
+20211206,2,25,286,4,4,2021-12-06,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),tomato,,,False
+20211206,2,25,290,1,4,2021-12-06,Telangana,Ranga Reddy,Sardarnagar,paddy,,,False
+20211206,2,27,296,1,4,2021-12-06,Telangana,Warangal,Cherial,paddy,,,False
+20211206,2,27,298,4,4,2021-12-06,Telangana,Warangal,Hanmarkonda (Rythu Bazar),tomato,,,False
+20211206,2,27,301,1,4,2021-12-06,Telangana,Warangal,Kesamudram,paddy,,,False
+20211206,2,27,310,1,4,2021-12-06,Telangana,Warangal,Thorrur,paddy,,,False
+20211206,2,27,313,1,4,2021-12-06,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211207,1,4,14,4,4,2021-12-07,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211207,1,4,19,4,4,2021-12-07,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211207,1,9,44,1,4,2021-12-07,Andhra Pradesh,Kurnool,Allagadda,paddy,,,False
+20211207,1,9,45,1,4,2021-12-07,Andhra Pradesh,Kurnool,Atmakur,paddy,,,False
+20211207,1,9,46,1,4,2021-12-07,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211207,1,9,47,5,4,2021-12-07,Andhra Pradesh,Kurnool,Kurnool,chilli,,,False
+20211207,1,9,47,2,4,2021-12-07,Andhra Pradesh,Kurnool,Kurnool,maize,,,False
+20211207,1,9,47,3,4,2021-12-07,Andhra Pradesh,Kurnool,Kurnool,onion,,,False
+20211207,1,9,49,2,4,2021-12-07,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211207,1,9,49,1,4,2021-12-07,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211207,1,9,52,3,4,2021-12-07,Andhra Pradesh,Kurnool,Pattikonda,onion,,,False
+20211207,1,9,52,4,4,2021-12-07,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211207,2,13,71,1,4,2021-12-07,Telangana,Adilabad,Asifabad,paddy,,,False
+20211207,2,13,78,1,4,2021-12-07,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211207,2,13,85,1,4,2021-12-07,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211207,2,15,92,3,4,2021-12-07,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211207,2,15,92,4,4,2021-12-07,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211207,2,15,96,3,4,2021-12-07,Telangana,Hyderabad,Gudimalkapur,onion,,,False
+20211207,2,15,96,4,4,2021-12-07,Telangana,Hyderabad,Gudimalkapur,tomato,,,False
+20211207,2,15,99,4,4,2021-12-07,Telangana,Hyderabad,L B Nagar,tomato,,,False
+20211207,2,15,100,3,4,2021-12-07,Telangana,Hyderabad,Mahboob Manison,onion,,,False
+20211207,2,16,101,1,4,2021-12-07,Telangana,Jagityal,Mallapur,paddy,,,False
+20211207,2,17,103,1,4,2021-12-07,Telangana,Karimnagar,Choppadandi,paddy,,,False
+20211207,2,17,108,1,4,2021-12-07,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211207,2,17,110,1,4,2021-12-07,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211207,2,17,112,1,4,2021-12-07,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211207,2,17,113,1,4,2021-12-07,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211207,2,17,115,1,4,2021-12-07,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211207,2,17,115,1,4,2021-12-07,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211207,2,17,117,1,4,2021-12-07,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211207,2,17,119,1,4,2021-12-07,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211207,2,17,119,1,4,2021-12-07,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211207,2,17,119,1,4,2021-12-07,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211207,2,17,122,4,4,2021-12-07,Telangana,Karimnagar,Karimnagar (Rythu Bazar),tomato,,,False
+20211207,2,17,126,1,4,2021-12-07,Telangana,Karimnagar,Kathalapur,paddy,,,False
+20211207,2,17,128,1,4,2021-12-07,Telangana,Karimnagar,Koratla,paddy,,,False
+20211207,2,17,133,1,4,2021-12-07,Telangana,Karimnagar,Manthani,paddy,,,False
+20211207,2,17,139,1,4,2021-12-07,Telangana,Karimnagar,Pudur,paddy,,,False
+20211207,2,17,140,1,4,2021-12-07,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211207,2,17,142,1,4,2021-12-07,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211207,2,18,149,1,4,2021-12-07,Telangana,Khammam,Burgampadu,paddy,,,False
+20211207,2,18,152,1,4,2021-12-07,Telangana,Khammam,Dammapet,paddy,,,False
+20211207,2,18,154,1,4,2021-12-07,Telangana,Khammam,Kallur,paddy,,,False
+20211207,2,18,158,1,4,2021-12-07,Telangana,Khammam,Kothagudem,paddy,,,False
+20211207,2,18,168,2,4,2021-12-07,Telangana,Khammam,Yellandu,maize,,,False
+20211207,2,18,168,1,4,2021-12-07,Telangana,Khammam,Yellandu,paddy,,,False
+20211207,2,20,173,1,4,2021-12-07,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211207,2,20,187,1,4,2021-12-07,Telangana,Mahbubnagar,Kosgi,paddy,,,False
+20211207,2,20,188,4,4,2021-12-07,Telangana,Mahbubnagar,Mahabubnagar (Rythu Bazar),tomato,,,False
+20211207,2,20,204,4,4,2021-12-07,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211207,2,20,207,1,4,2021-12-07,Telangana,Mahbubnagar,Wanaparthy Road (Prbbair),paddy,,,False
+20211207,2,21,214,1,4,2021-12-07,Telangana,Medak,Medak,paddy,,,False
+20211207,2,21,218,3,4,2021-12-07,Telangana,Medak,Sadasivpet,onion,,,False
+20211207,2,21,221,1,4,2021-12-07,Telangana,Medak,Siddipet,paddy,,,False
+20211207,2,21,222,3,4,2021-12-07,Telangana,Medak,Siddipet (Rythu Bazar),onion,,,False
+20211207,2,21,226,2,4,2021-12-07,Telangana,Medak,Zaheerabad,maize,,,False
+20211207,2,22,229,1,4,2021-12-07,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211207,2,22,231,1,4,2021-12-07,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211207,2,22,232,1,4,2021-12-07,Telangana,Nalgonda,Chityal,paddy,,,False
+20211207,2,22,233,1,4,2021-12-07,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211207,2,22,234,1,4,2021-12-07,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211207,2,22,236,1,4,2021-12-07,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211207,2,22,237,1,4,2021-12-07,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211207,2,22,240,1,4,2021-12-07,Telangana,Nalgonda,Huzurnagar,paddy,,,False
+20211207,2,22,243,1,4,2021-12-07,Telangana,Nalgonda,Kodad,paddy,,,False
+20211207,2,22,244,1,4,2021-12-07,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211207,2,22,246,4,4,2021-12-07,Telangana,Nalgonda,Miryalguda (Rythu Bazar),tomato,,,False
+20211207,2,22,247,1,4,2021-12-07,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211207,2,22,248,1,4,2021-12-07,Telangana,Nalgonda,Nakrekal,paddy,,,False
+20211207,2,22,249,1,4,2021-12-07,Telangana,Nalgonda,Nalgonda,paddy,,,False
+20211207,2,22,251,1,4,2021-12-07,Telangana,Nalgonda,Neredcherla,paddy,,,False
+20211207,2,22,253,1,4,2021-12-07,Telangana,Nalgonda,Nidamanoor,paddy,,,False
+20211207,2,22,254,1,4,2021-12-07,Telangana,Nalgonda,Ramannapet,paddy,,,False
+20211207,2,22,255,1,4,2021-12-07,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211207,2,22,255,1,4,2021-12-07,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211207,2,22,255,1,4,2021-12-07,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211207,2,22,255,1,4,2021-12-07,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211207,2,22,258,1,4,2021-12-07,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211207,2,22,260,1,4,2021-12-07,Telangana,Nalgonda,Venkateswarnagar,paddy,,,False
+20211207,2,22,261,1,4,2021-12-07,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),paddy,,,False
+20211207,2,22,263,1,4,2021-12-07,Telangana,Nalgonda,Voligonda,paddy,,,False
+20211207,2,23,264,1,4,2021-12-07,Telangana,Nizamabad,Armoor,paddy,,,False
+20211207,2,23,265,1,4,2021-12-07,Telangana,Nizamabad,Banswada,paddy,,,False
+20211207,2,23,266,1,4,2021-12-07,Telangana,Nizamabad,Bhiknoor,paddy,,,False
+20211207,2,23,268,1,4,2021-12-07,Telangana,Nizamabad,Bodhan,paddy,,,False
+20211207,2,23,272,1,4,2021-12-07,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211207,2,23,272,1,4,2021-12-07,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211207,2,23,275,1,4,2021-12-07,Telangana,Nizamabad,Varni,paddy,,,False
+20211207,2,23,276,1,4,2021-12-07,Telangana,Nizamabad,Yellareddy,paddy,,,False
+20211207,2,25,281,4,4,2021-12-07,Telangana,Ranga Reddy,Ibrahimputnam,tomato,,,False
+20211207,2,25,282,3,4,2021-12-07,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),onion,,,False
+20211207,2,25,282,4,4,2021-12-07,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),tomato,,,False
+20211207,2,25,290,1,4,2021-12-07,Telangana,Ranga Reddy,Sardarnagar,paddy,,,False
+20211207,2,27,296,1,4,2021-12-07,Telangana,Warangal,Cherial,paddy,,,False
+20211207,2,27,297,1,4,2021-12-07,Telangana,Warangal,Ghanpur,paddy,,,False
+20211207,2,27,298,4,4,2021-12-07,Telangana,Warangal,Hanmarkonda (Rythu Bazar),tomato,,,False
+20211207,2,27,301,1,4,2021-12-07,Telangana,Warangal,Kesamudram,paddy,,,False
+20211207,2,27,310,1,4,2021-12-07,Telangana,Warangal,Thorrur,paddy,,,False
+20211207,2,27,313,1,4,2021-12-07,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211208,1,4,14,4,4,2021-12-08,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211208,1,4,19,4,4,2021-12-08,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211208,1,9,44,1,4,2021-12-08,Andhra Pradesh,Kurnool,Allagadda,paddy,,,False
+20211208,1,9,45,1,4,2021-12-08,Andhra Pradesh,Kurnool,Atmakur,paddy,,,False
+20211208,1,9,46,1,4,2021-12-08,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211208,1,9,47,5,4,2021-12-08,Andhra Pradesh,Kurnool,Kurnool,chilli,,,False
+20211208,1,9,47,2,4,2021-12-08,Andhra Pradesh,Kurnool,Kurnool,maize,,,False
+20211208,1,9,47,3,4,2021-12-08,Andhra Pradesh,Kurnool,Kurnool,onion,,,False
+20211208,1,9,49,2,4,2021-12-08,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211208,1,9,49,1,4,2021-12-08,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211208,1,9,52,3,4,2021-12-08,Andhra Pradesh,Kurnool,Pattikonda,onion,,,False
+20211208,1,9,52,4,4,2021-12-08,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211208,2,13,78,1,4,2021-12-08,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211208,2,13,85,1,4,2021-12-08,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211208,2,15,92,3,4,2021-12-08,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211208,2,15,92,4,4,2021-12-08,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211208,2,15,96,3,4,2021-12-08,Telangana,Hyderabad,Gudimalkapur,onion,,,False
+20211208,2,15,96,4,4,2021-12-08,Telangana,Hyderabad,Gudimalkapur,tomato,,,False
+20211208,2,15,99,4,4,2021-12-08,Telangana,Hyderabad,L B Nagar,tomato,,,False
+20211208,2,15,100,3,4,2021-12-08,Telangana,Hyderabad,Mahboob Manison,onion,,,False
+20211208,2,16,101,1,4,2021-12-08,Telangana,Jagityal,Mallapur,paddy,,,False
+20211208,2,17,108,1,4,2021-12-08,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211208,2,17,110,1,4,2021-12-08,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211208,2,17,112,1,4,2021-12-08,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211208,2,17,113,1,4,2021-12-08,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211208,2,17,115,1,4,2021-12-08,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211208,2,17,115,1,4,2021-12-08,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211208,2,17,117,1,4,2021-12-08,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211208,2,17,119,1,4,2021-12-08,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211208,2,17,119,1,4,2021-12-08,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211208,2,17,126,1,4,2021-12-08,Telangana,Karimnagar,Kathalapur,paddy,,,False
+20211208,2,17,128,1,4,2021-12-08,Telangana,Karimnagar,Koratla,paddy,,,False
+20211208,2,17,129,1,4,2021-12-08,Telangana,Karimnagar,Mallial (Cheppial),paddy,,,False
+20211208,2,17,133,1,4,2021-12-08,Telangana,Karimnagar,Manthani,paddy,,,False
+20211208,2,17,135,1,4,2021-12-08,Telangana,Karimnagar,Metpally,paddy,,,False
+20211208,2,17,139,1,4,2021-12-08,Telangana,Karimnagar,Pudur,paddy,,,False
+20211208,2,17,140,1,4,2021-12-08,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211208,2,17,142,1,4,2021-12-08,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211208,2,17,145,1,4,2021-12-08,Telangana,Karimnagar,Vemulawada,paddy,,,False
+20211208,2,18,149,1,4,2021-12-08,Telangana,Khammam,Burgampadu,paddy,,,False
+20211208,2,18,152,1,4,2021-12-08,Telangana,Khammam,Dammapet,paddy,,,False
+20211208,2,18,154,1,4,2021-12-08,Telangana,Khammam,Kallur,paddy,,,False
+20211208,2,18,158,1,4,2021-12-08,Telangana,Khammam,Kothagudem,paddy,,,False
+20211208,2,18,168,2,4,2021-12-08,Telangana,Khammam,Yellandu,maize,,,False
+20211208,2,18,168,1,4,2021-12-08,Telangana,Khammam,Yellandu,paddy,,,False
+20211208,2,20,173,1,4,2021-12-08,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211208,2,20,204,1,4,2021-12-08,Telangana,Mahbubnagar,Shadnagar,paddy,,,False
+20211208,2,20,204,4,4,2021-12-08,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211208,2,20,206,1,4,2021-12-08,Telangana,Mahbubnagar,Wanaparthy Road,paddy,,,False
+20211208,2,20,207,1,4,2021-12-08,Telangana,Mahbubnagar,Wanaparthy Road (Prbbair),paddy,,,False
+20211208,2,21,209,1,4,2021-12-08,Telangana,Medak,Dubbak,paddy,,,False
+20211208,2,21,214,1,4,2021-12-08,Telangana,Medak,Medak,paddy,,,False
+20211208,2,21,218,3,4,2021-12-08,Telangana,Medak,Sadasivpet,onion,,,False
+20211208,2,21,220,4,4,2021-12-08,Telangana,Medak,Sangareddy,tomato,,,False
+20211208,2,21,221,1,4,2021-12-08,Telangana,Medak,Siddipet,paddy,,,False
+20211208,2,21,222,3,4,2021-12-08,Telangana,Medak,Siddipet (Rythu Bazar),onion,,,False
+20211208,2,21,226,2,4,2021-12-08,Telangana,Medak,Zaheerabad,maize,,,False
+20211208,2,22,229,1,4,2021-12-08,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211208,2,22,231,1,4,2021-12-08,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211208,2,22,232,1,4,2021-12-08,Telangana,Nalgonda,Chityal,paddy,,,False
+20211208,2,22,233,1,4,2021-12-08,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211208,2,22,234,1,4,2021-12-08,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211208,2,22,236,1,4,2021-12-08,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211208,2,22,237,1,4,2021-12-08,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211208,2,22,238,1,4,2021-12-08,Telangana,Nalgonda,Halia,paddy,,,False
+20211208,2,22,240,1,4,2021-12-08,Telangana,Nalgonda,Huzurnagar,paddy,,,False
+20211208,2,22,243,1,4,2021-12-08,Telangana,Nalgonda,Kodad,paddy,,,False
+20211208,2,22,244,1,4,2021-12-08,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211208,2,22,246,4,4,2021-12-08,Telangana,Nalgonda,Miryalguda (Rythu Bazar),tomato,,,False
+20211208,2,22,247,1,4,2021-12-08,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211208,2,22,248,1,4,2021-12-08,Telangana,Nalgonda,Nakrekal,paddy,,,False
+20211208,2,22,249,1,4,2021-12-08,Telangana,Nalgonda,Nalgonda,paddy,,,False
+20211208,2,22,251,1,4,2021-12-08,Telangana,Nalgonda,Neredcherla,paddy,,,False
+20211208,2,22,253,1,4,2021-12-08,Telangana,Nalgonda,Nidamanoor,paddy,,,False
+20211208,2,22,254,1,4,2021-12-08,Telangana,Nalgonda,Ramannapet,paddy,,,False
+20211208,2,22,255,1,4,2021-12-08,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211208,2,22,255,1,4,2021-12-08,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211208,2,22,255,1,4,2021-12-08,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211208,2,22,255,1,4,2021-12-08,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211208,2,22,258,1,4,2021-12-08,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211208,2,22,258,1,4,2021-12-08,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211208,2,22,260,1,4,2021-12-08,Telangana,Nalgonda,Venkateswarnagar,paddy,,,False
+20211208,2,22,261,1,4,2021-12-08,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),paddy,,,False
+20211208,2,22,263,1,4,2021-12-08,Telangana,Nalgonda,Voligonda,paddy,,,False
+20211208,2,23,264,1,4,2021-12-08,Telangana,Nizamabad,Armoor,paddy,,,False
+20211208,2,23,265,1,4,2021-12-08,Telangana,Nizamabad,Banswada,paddy,,,False
+20211208,2,23,266,1,4,2021-12-08,Telangana,Nizamabad,Bhiknoor,paddy,,,False
+20211208,2,23,268,1,4,2021-12-08,Telangana,Nizamabad,Bodhan,paddy,,,False
+20211208,2,23,272,1,4,2021-12-08,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211208,2,23,272,1,4,2021-12-08,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211208,2,23,274,1,4,2021-12-08,Telangana,Nizamabad,Pitlam,paddy,,,False
+20211208,2,25,281,4,4,2021-12-08,Telangana,Ranga Reddy,Ibrahimputnam,tomato,,,False
+20211208,2,25,285,1,4,2021-12-08,Telangana,Ranga Reddy,Medchal,paddy,,,False
+20211208,2,25,286,3,4,2021-12-08,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),onion,,,False
+20211208,2,25,286,4,4,2021-12-08,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),tomato,,,False
+20211208,2,25,290,1,4,2021-12-08,Telangana,Ranga Reddy,Sardarnagar,paddy,,,False
+20211208,2,25,291,4,4,2021-12-08,Telangana,Ranga Reddy,Shankarapally,tomato,,,False
+20211208,2,27,296,1,4,2021-12-08,Telangana,Warangal,Cherial,paddy,,,False
+20211208,2,27,297,1,4,2021-12-08,Telangana,Warangal,Ghanpur,paddy,,,False
+20211208,2,27,301,1,4,2021-12-08,Telangana,Warangal,Kesamudram,paddy,,,False
+20211208,2,27,310,1,4,2021-12-08,Telangana,Warangal,Thorrur,paddy,,,False
+20211208,2,27,313,1,4,2021-12-08,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211208,2,27,313,1,4,2021-12-08,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211209,1,4,14,4,4,2021-12-09,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211209,1,4,19,4,4,2021-12-09,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211209,1,9,44,1,4,2021-12-09,Andhra Pradesh,Kurnool,Allagadda,paddy,,,False
+20211209,1,9,45,1,4,2021-12-09,Andhra Pradesh,Kurnool,Atmakur,paddy,,,False
+20211209,1,9,46,1,4,2021-12-09,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211209,1,9,47,5,4,2021-12-09,Andhra Pradesh,Kurnool,Kurnool,chilli,,,False
+20211209,1,9,47,2,4,2021-12-09,Andhra Pradesh,Kurnool,Kurnool,maize,,,False
+20211209,1,9,47,3,4,2021-12-09,Andhra Pradesh,Kurnool,Kurnool,onion,,,False
+20211209,1,9,49,2,4,2021-12-09,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211209,1,9,49,1,4,2021-12-09,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211209,1,9,52,3,4,2021-12-09,Andhra Pradesh,Kurnool,Pattikonda,onion,,,False
+20211209,1,9,52,4,4,2021-12-09,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211209,2,13,71,1,4,2021-12-09,Telangana,Adilabad,Asifabad,paddy,,,False
+20211209,2,13,78,1,4,2021-12-09,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211209,2,13,83,1,4,2021-12-09,Telangana,Adilabad,Khanapur,paddy,,,False
+20211209,2,13,85,1,4,2021-12-09,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211209,2,15,92,3,4,2021-12-09,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211209,2,15,92,4,4,2021-12-09,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211209,2,15,94,3,4,2021-12-09,Telangana,Hyderabad,Erragadda (Rythu Bazar),onion,,,False
+20211209,2,15,94,4,4,2021-12-09,Telangana,Hyderabad,Erragadda (Rythu Bazar),tomato,,,False
+20211209,2,15,96,3,4,2021-12-09,Telangana,Hyderabad,Gudimalkapur,onion,,,False
+20211209,2,15,96,4,4,2021-12-09,Telangana,Hyderabad,Gudimalkapur,tomato,,,False
+20211209,2,15,99,4,4,2021-12-09,Telangana,Hyderabad,L B Nagar,tomato,,,False
+20211209,2,15,100,3,4,2021-12-09,Telangana,Hyderabad,Mahboob Manison,onion,,,False
+20211209,2,16,101,1,4,2021-12-09,Telangana,Jagityal,Mallapur,paddy,,,False
+20211209,2,17,108,1,4,2021-12-09,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211209,2,17,110,1,4,2021-12-09,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211209,2,17,112,1,4,2021-12-09,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211209,2,17,113,1,4,2021-12-09,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211209,2,17,115,1,4,2021-12-09,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211209,2,17,115,1,4,2021-12-09,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211209,2,17,117,1,4,2021-12-09,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211209,2,17,119,1,4,2021-12-09,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211209,2,17,119,1,4,2021-12-09,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211209,2,17,119,1,4,2021-12-09,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211209,2,17,122,4,4,2021-12-09,Telangana,Karimnagar,Karimnagar (Rythu Bazar),tomato,,,False
+20211209,2,17,126,1,4,2021-12-09,Telangana,Karimnagar,Kathalapur,paddy,,,False
+20211209,2,17,128,1,4,2021-12-09,Telangana,Karimnagar,Koratla,paddy,,,False
+20211209,2,17,133,1,4,2021-12-09,Telangana,Karimnagar,Manthani,paddy,,,False
+20211209,2,17,135,1,4,2021-12-09,Telangana,Karimnagar,Metpally,paddy,,,False
+20211209,2,17,139,1,4,2021-12-09,Telangana,Karimnagar,Pudur,paddy,,,False
+20211209,2,17,140,1,4,2021-12-09,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211209,2,17,142,1,4,2021-12-09,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211209,2,18,149,1,4,2021-12-09,Telangana,Khammam,Burgampadu,paddy,,,False
+20211209,2,18,152,1,4,2021-12-09,Telangana,Khammam,Dammapet,paddy,,,False
+20211209,2,18,154,1,4,2021-12-09,Telangana,Khammam,Kallur,paddy,,,False
+20211209,2,18,158,1,4,2021-12-09,Telangana,Khammam,Kothagudem,paddy,,,False
+20211209,2,18,168,2,4,2021-12-09,Telangana,Khammam,Yellandu,maize,,,False
+20211209,2,18,168,1,4,2021-12-09,Telangana,Khammam,Yellandu,paddy,,,False
+20211209,2,20,173,1,4,2021-12-09,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211209,2,20,181,2,4,2021-12-09,Telangana,Mahbubnagar,Gadwal (Lezza),maize,,,False
+20211209,2,20,188,4,4,2021-12-09,Telangana,Mahbubnagar,Mahabubnagar (Rythu Bazar),tomato,,,False
+20211209,2,20,190,2,4,2021-12-09,Telangana,Mahbubnagar,Mahbubnagar,maize,,,False
+20211209,2,20,204,2,4,2021-12-09,Telangana,Mahbubnagar,Shadnagar,maize,,,False
+20211209,2,20,204,1,4,2021-12-09,Telangana,Mahbubnagar,Shadnagar,paddy,,,False
+20211209,2,20,204,4,4,2021-12-09,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211209,2,21,209,1,4,2021-12-09,Telangana,Medak,Dubbak,paddy,,,False
+20211209,2,21,211,2,4,2021-12-09,Telangana,Medak,Gajwel,maize,,,False
+20211209,2,21,214,1,4,2021-12-09,Telangana,Medak,Medak,paddy,,,False
+20211209,2,21,218,3,4,2021-12-09,Telangana,Medak,Sadasivpet,onion,,,False
+20211209,2,21,220,4,4,2021-12-09,Telangana,Medak,Sangareddy,tomato,,,False
+20211209,2,21,221,2,4,2021-12-09,Telangana,Medak,Siddipet,maize,,,False
+20211209,2,21,221,1,4,2021-12-09,Telangana,Medak,Siddipet,paddy,,,False
+20211209,2,21,222,3,4,2021-12-09,Telangana,Medak,Siddipet (Rythu Bazar),onion,,,False
+20211209,2,21,226,2,4,2021-12-09,Telangana,Medak,Zaheerabad,maize,,,False
+20211209,2,22,229,1,4,2021-12-09,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211209,2,22,231,1,4,2021-12-09,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211209,2,22,232,1,4,2021-12-09,Telangana,Nalgonda,Chityal,paddy,,,False
+20211209,2,22,233,1,4,2021-12-09,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211209,2,22,234,1,4,2021-12-09,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211209,2,22,236,1,4,2021-12-09,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211209,2,22,237,1,4,2021-12-09,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211209,2,22,238,1,4,2021-12-09,Telangana,Nalgonda,Halia,paddy,,,False
+20211209,2,22,240,1,4,2021-12-09,Telangana,Nalgonda,Huzurnagar,paddy,,,False
+20211209,2,22,243,1,4,2021-12-09,Telangana,Nalgonda,Kodad,paddy,,,False
+20211209,2,22,244,1,4,2021-12-09,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211209,2,22,246,4,4,2021-12-09,Telangana,Nalgonda,Miryalguda (Rythu Bazar),tomato,,,False
+20211209,2,22,247,1,4,2021-12-09,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211209,2,22,248,1,4,2021-12-09,Telangana,Nalgonda,Nakrekal,paddy,,,False
+20211209,2,22,249,1,4,2021-12-09,Telangana,Nalgonda,Nalgonda,paddy,,,False
+20211209,2,22,253,1,4,2021-12-09,Telangana,Nalgonda,Nidamanoor,paddy,,,False
+20211209,2,22,254,1,4,2021-12-09,Telangana,Nalgonda,Ramannapet,paddy,,,False
+20211209,2,22,255,1,4,2021-12-09,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211209,2,22,255,1,4,2021-12-09,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211209,2,22,255,1,4,2021-12-09,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211209,2,22,255,1,4,2021-12-09,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211209,2,22,258,1,4,2021-12-09,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211209,2,22,260,1,4,2021-12-09,Telangana,Nalgonda,Venkateswarnagar,paddy,,,False
+20211209,2,22,263,1,4,2021-12-09,Telangana,Nalgonda,Voligonda,paddy,,,False
+20211209,2,23,264,1,4,2021-12-09,Telangana,Nizamabad,Armoor,paddy,,,False
+20211209,2,23,265,1,4,2021-12-09,Telangana,Nizamabad,Banswada,paddy,,,False
+20211209,2,23,267,2,4,2021-12-09,Telangana,Nizamabad,Bichkunda,maize,,,False
+20211209,2,23,268,1,4,2021-12-09,Telangana,Nizamabad,Bodhan,paddy,,,False
+20211209,2,23,270,2,4,2021-12-09,Telangana,Nizamabad,Kamareddy,maize,,,False
+20211209,2,23,272,1,4,2021-12-09,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211209,2,23,272,1,4,2021-12-09,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211209,2,23,276,1,4,2021-12-09,Telangana,Nizamabad,Yellareddy,paddy,,,False
+20211209,2,25,281,4,4,2021-12-09,Telangana,Ranga Reddy,Ibrahimputnam,tomato,,,False
+20211209,2,25,282,3,4,2021-12-09,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),onion,,,False
+20211209,2,25,282,4,4,2021-12-09,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),tomato,,,False
+20211209,2,25,285,1,4,2021-12-09,Telangana,Ranga Reddy,Medchal,paddy,,,False
+20211209,2,25,286,3,4,2021-12-09,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),onion,,,False
+20211209,2,25,286,4,4,2021-12-09,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),tomato,,,False
+20211209,2,25,290,1,4,2021-12-09,Telangana,Ranga Reddy,Sardarnagar,paddy,,,False
+20211209,2,25,291,4,4,2021-12-09,Telangana,Ranga Reddy,Shankarapally,tomato,,,False
+20211209,2,25,294,2,4,2021-12-09,Telangana,Ranga Reddy,Vikarabad,maize,,,False
+20211209,2,27,296,1,4,2021-12-09,Telangana,Warangal,Cherial,paddy,,,False
+20211209,2,27,297,1,4,2021-12-09,Telangana,Warangal,Ghanpur,paddy,,,False
+20211209,2,27,298,4,4,2021-12-09,Telangana,Warangal,Hanmarkonda (Rythu Bazar),tomato,,,False
+20211209,2,27,301,1,4,2021-12-09,Telangana,Warangal,Kesamudram,paddy,,,False
+20211209,2,27,310,1,4,2021-12-09,Telangana,Warangal,Thorrur,paddy,,,False
+20211209,2,27,313,1,4,2021-12-09,Telangana,Warangal,Wardhannapet,paddy,,,False
+20211210,1,4,9,4,4,2021-12-10,Andhra Pradesh,Chittor,Kalikiri,tomato,,,False
+20211210,1,4,14,4,4,2021-12-10,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211210,1,4,19,4,4,2021-12-10,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211210,1,9,44,1,4,2021-12-10,Andhra Pradesh,Kurnool,Allagadda,paddy,,,False
+20211210,1,9,45,1,4,2021-12-10,Andhra Pradesh,Kurnool,Atmakur,paddy,,,False
+20211210,1,9,46,1,4,2021-12-10,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211210,1,9,47,5,4,2021-12-10,Andhra Pradesh,Kurnool,Kurnool,chilli,,,False
+20211210,1,9,47,2,4,2021-12-10,Andhra Pradesh,Kurnool,Kurnool,maize,,,False
+20211210,1,9,47,3,4,2021-12-10,Andhra Pradesh,Kurnool,Kurnool,onion,,,False
+20211210,1,9,49,2,4,2021-12-10,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211210,1,9,49,1,4,2021-12-10,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211210,1,9,52,3,4,2021-12-10,Andhra Pradesh,Kurnool,Pattikonda,onion,,,False
+20211210,1,9,52,4,4,2021-12-10,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211210,2,13,71,1,4,2021-12-10,Telangana,Adilabad,Asifabad,paddy,,,False
+20211210,2,13,78,1,4,2021-12-10,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211210,2,13,83,1,4,2021-12-10,Telangana,Adilabad,Khanapur,paddy,,,False
+20211210,2,13,85,1,4,2021-12-10,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211210,2,15,92,3,4,2021-12-10,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211210,2,15,92,4,4,2021-12-10,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211210,2,15,96,3,4,2021-12-10,Telangana,Hyderabad,Gudimalkapur,onion,,,False
+20211210,2,15,96,4,4,2021-12-10,Telangana,Hyderabad,Gudimalkapur,tomato,,,False
+20211210,2,15,99,4,4,2021-12-10,Telangana,Hyderabad,L B Nagar,tomato,,,False
+20211210,2,15,100,3,4,2021-12-10,Telangana,Hyderabad,Mahboob Manison,onion,,,False
+20211210,2,16,101,1,4,2021-12-10,Telangana,Jagityal,Mallapur,paddy,,,False
+20211210,2,17,108,1,4,2021-12-10,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211210,2,17,110,1,4,2021-12-10,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211210,2,17,112,1,4,2021-12-10,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211210,2,17,113,1,4,2021-12-10,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211210,2,17,115,1,4,2021-12-10,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211210,2,17,115,1,4,2021-12-10,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211210,2,17,117,1,4,2021-12-10,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211210,2,17,119,2,4,2021-12-10,Telangana,Karimnagar,Jagtial,maize,,,False
+20211210,2,17,119,1,4,2021-12-10,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211210,2,17,119,1,4,2021-12-10,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211210,2,17,119,1,4,2021-12-10,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211210,2,17,122,4,4,2021-12-10,Telangana,Karimnagar,Karimnagar (Rythu Bazar),tomato,,,False
+20211210,2,17,128,1,4,2021-12-10,Telangana,Karimnagar,Koratla,paddy,,,False
+20211210,2,17,133,1,4,2021-12-10,Telangana,Karimnagar,Manthani,paddy,,,False
+20211210,2,17,134,1,4,2021-12-10,Telangana,Karimnagar,Medipally,paddy,,,False
+20211210,2,17,135,1,4,2021-12-10,Telangana,Karimnagar,Metpally,paddy,,,False
+20211210,2,17,140,1,4,2021-12-10,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211210,2,17,142,1,4,2021-12-10,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211210,2,17,145,1,4,2021-12-10,Telangana,Karimnagar,Vemulawada,paddy,,,False
+20211210,2,18,149,1,4,2021-12-10,Telangana,Khammam,Burgampadu,paddy,,,False
+20211210,2,18,158,1,4,2021-12-10,Telangana,Khammam,Kothagudem,paddy,,,False
+20211210,2,18,168,2,4,2021-12-10,Telangana,Khammam,Yellandu,maize,,,False
+20211210,2,18,168,1,4,2021-12-10,Telangana,Khammam,Yellandu,paddy,,,False
+20211210,2,20,169,2,4,2021-12-10,Telangana,Mahbubnagar,Achampet,maize,,,False
+20211210,2,20,173,1,4,2021-12-10,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211210,2,20,181,2,4,2021-12-10,Telangana,Mahbubnagar,Gadwal (Lezza),maize,,,False
+20211210,2,20,190,2,4,2021-12-10,Telangana,Mahbubnagar,Mahbubnagar,maize,,,False
+20211210,2,20,191,2,4,2021-12-10,Telangana,Mahbubnagar,Mahbubnagar (Nawabpet),maize,,,False
+20211210,2,20,204,2,4,2021-12-10,Telangana,Mahbubnagar,Shadnagar,maize,,,False
+20211210,2,20,204,1,4,2021-12-10,Telangana,Mahbubnagar,Shadnagar,paddy,,,False
+20211210,2,20,204,4,4,2021-12-10,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211210,2,20,206,1,4,2021-12-10,Telangana,Mahbubnagar,Wanaparthy Road,paddy,,,False
+20211210,2,21,214,1,4,2021-12-10,Telangana,Medak,Medak,paddy,,,False
+20211210,2,21,218,2,4,2021-12-10,Telangana,Medak,Sadasivpet,maize,,,False
+20211210,2,21,218,3,4,2021-12-10,Telangana,Medak,Sadasivpet,onion,,,False
+20211210,2,21,220,4,4,2021-12-10,Telangana,Medak,Sangareddy,tomato,,,False
+20211210,2,21,221,2,4,2021-12-10,Telangana,Medak,Siddipet,maize,,,False
+20211210,2,21,221,1,4,2021-12-10,Telangana,Medak,Siddipet,paddy,,,False
+20211210,2,21,226,2,4,2021-12-10,Telangana,Medak,Zaheerabad,maize,,,False
+20211210,2,22,229,1,4,2021-12-10,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211210,2,22,231,1,4,2021-12-10,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211210,2,22,232,1,4,2021-12-10,Telangana,Nalgonda,Chityal,paddy,,,False
+20211210,2,22,233,1,4,2021-12-10,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211210,2,22,234,1,4,2021-12-10,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211210,2,22,236,1,4,2021-12-10,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211210,2,22,237,1,4,2021-12-10,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211210,2,22,240,1,4,2021-12-10,Telangana,Nalgonda,Huzurnagar,paddy,,,False
+20211210,2,22,243,1,4,2021-12-10,Telangana,Nalgonda,Kodad,paddy,,,False
+20211210,2,22,244,1,4,2021-12-10,Telangana,Nalgonda,Miryalaguda,paddy,,,False
+20211210,2,22,246,4,4,2021-12-10,Telangana,Nalgonda,Miryalguda (Rythu Bazar),tomato,,,False
+20211210,2,22,247,1,4,2021-12-10,Telangana,Nalgonda,Mothkur,paddy,,,False
+20211210,2,22,248,1,4,2021-12-10,Telangana,Nalgonda,Nakrekal,paddy,,,False
+20211210,2,22,249,1,4,2021-12-10,Telangana,Nalgonda,Nalgonda,paddy,,,False
+20211210,2,22,251,1,4,2021-12-10,Telangana,Nalgonda,Neredcherla,paddy,,,False
+20211210,2,22,253,1,4,2021-12-10,Telangana,Nalgonda,Nidamanoor,paddy,,,False
+20211210,2,22,254,1,4,2021-12-10,Telangana,Nalgonda,Ramannapet,paddy,,,False
+20211210,2,22,255,1,4,2021-12-10,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211210,2,22,255,1,4,2021-12-10,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211210,2,22,255,1,4,2021-12-10,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211210,2,22,255,1,4,2021-12-10,Telangana,Nalgonda,Suryapeta,paddy,,,False
+20211210,2,22,258,1,4,2021-12-10,Telangana,Nalgonda,Tirumalagiri,paddy,,,False
+20211210,2,22,260,1,4,2021-12-10,Telangana,Nalgonda,Venkateswarnagar,paddy,,,False
+20211210,2,22,261,1,4,2021-12-10,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),paddy,,,False
+20211210,2,22,263,1,4,2021-12-10,Telangana,Nalgonda,Voligonda,paddy,,,False
+20211210,2,23,264,1,4,2021-12-10,Telangana,Nizamabad,Armoor,paddy,,,False
+20211210,2,23,265,1,4,2021-12-10,Telangana,Nizamabad,Banswada,paddy,,,False
+20211210,2,23,266,1,4,2021-12-10,Telangana,Nizamabad,Bhiknoor,paddy,,,False
+20211210,2,23,267,2,4,2021-12-10,Telangana,Nizamabad,Bichkunda,maize,,,False
+20211210,2,23,268,1,4,2021-12-10,Telangana,Nizamabad,Bodhan,paddy,,,False
+20211210,2,23,269,2,4,2021-12-10,Telangana,Nizamabad,Gandhari,maize,,,False
+20211210,2,23,270,2,4,2021-12-10,Telangana,Nizamabad,Kamareddy,maize,,,False
+20211210,2,23,272,1,4,2021-12-10,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211210,2,23,272,1,4,2021-12-10,Telangana,Nizamabad,Nizamabad,paddy,,,False
+20211210,2,23,274,1,4,2021-12-10,Telangana,Nizamabad,Pitlam,paddy,,,False
+20211210,2,23,276,1,4,2021-12-10,Telangana,Nizamabad,Yellareddy,paddy,,,False
+20211210,2,25,281,4,4,2021-12-10,Telangana,Ranga Reddy,Ibrahimputnam,tomato,,,False
+20211210,2,25,285,1,4,2021-12-10,Telangana,Ranga Reddy,Medchal,paddy,,,False
+20211210,2,25,286,3,4,2021-12-10,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),onion,,,False
+20211210,2,25,286,4,4,2021-12-10,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),tomato,,,False
+20211210,2,25,290,1,4,2021-12-10,Telangana,Ranga Reddy,Sardarnagar,paddy,,,False
+20211210,2,27,296,1,4,2021-12-10,Telangana,Warangal,Cherial,paddy,,,False
+20211210,2,27,297,1,4,2021-12-10,Telangana,Warangal,Ghanpur,paddy,,,False
+20211210,2,27,301,1,4,2021-12-10,Telangana,Warangal,Kesamudram,paddy,,,False
+20211210,2,27,310,1,4,2021-12-10,Telangana,Warangal,Thorrur,paddy,,,False
+20211211,1,4,14,4,4,2021-12-11,Andhra Pradesh,Chittor,Mulakalacheruvu,tomato,,,False
+20211211,1,4,19,4,4,2021-12-11,Andhra Pradesh,Chittor,Vayalapadu,tomato,,,False
+20211211,1,9,45,1,4,2021-12-11,Andhra Pradesh,Kurnool,Atmakur,paddy,,,False
+20211211,1,9,46,1,4,2021-12-11,Andhra Pradesh,Kurnool,Banaganapalli,paddy,,,False
+20211211,1,9,47,5,4,2021-12-11,Andhra Pradesh,Kurnool,Kurnool,chilli,,,False
+20211211,1,9,47,2,4,2021-12-11,Andhra Pradesh,Kurnool,Kurnool,maize,,,False
+20211211,1,9,47,3,4,2021-12-11,Andhra Pradesh,Kurnool,Kurnool,onion,,,False
+20211211,1,9,49,2,4,2021-12-11,Andhra Pradesh,Kurnool,Nandikotkur,maize,,,False
+20211211,1,9,49,1,4,2021-12-11,Andhra Pradesh,Kurnool,Nandikotkur,paddy,,,False
+20211211,1,9,52,3,4,2021-12-11,Andhra Pradesh,Kurnool,Pattikonda,onion,,,False
+20211211,1,9,52,4,4,2021-12-11,Andhra Pradesh,Kurnool,Pattikonda,tomato,,,False
+20211211,2,13,71,1,4,2021-12-11,Telangana,Adilabad,Asifabad,paddy,,,False
+20211211,2,13,78,1,4,2021-12-11,Telangana,Adilabad,Chinnoar,paddy,,,False
+20211211,2,13,83,1,4,2021-12-11,Telangana,Adilabad,Khanapur,paddy,,,False
+20211211,2,13,85,1,4,2021-12-11,Telangana,Adilabad,Laxettipet,paddy,,,False
+20211211,2,15,92,3,4,2021-12-11,Telangana,Hyderabad,Bowenpally,onion,,,False
+20211211,2,15,92,4,4,2021-12-11,Telangana,Hyderabad,Bowenpally,tomato,,,False
+20211211,2,15,96,3,4,2021-12-11,Telangana,Hyderabad,Gudimalkapur,onion,,,False
+20211211,2,15,96,4,4,2021-12-11,Telangana,Hyderabad,Gudimalkapur,tomato,,,False
+20211211,2,15,99,4,4,2021-12-11,Telangana,Hyderabad,L B Nagar,tomato,,,False
+20211211,2,15,100,3,4,2021-12-11,Telangana,Hyderabad,Mahboob Manison,onion,,,False
+20211211,2,16,101,1,4,2021-12-11,Telangana,Jagityal,Mallapur,paddy,,,False
+20211211,2,17,103,1,4,2021-12-11,Telangana,Karimnagar,Choppadandi,paddy,,,False
+20211211,2,17,108,1,4,2021-12-11,Telangana,Karimnagar,Gangadhara,paddy,,,False
+20211211,2,17,110,1,4,2021-12-11,Telangana,Karimnagar,Gollapally,paddy,,,False
+20211211,2,17,112,1,4,2021-12-11,Telangana,Karimnagar,Gopalraopet,paddy,,,False
+20211211,2,17,113,1,4,2021-12-11,Telangana,Karimnagar,Husnabad,paddy,,,False
+20211211,2,17,115,1,4,2021-12-11,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211211,2,17,115,1,4,2021-12-11,Telangana,Karimnagar,Huzzurabad,paddy,,,False
+20211211,2,17,117,1,4,2021-12-11,Telangana,Karimnagar,Ibrahimpatnam,paddy,,,False
+20211211,2,17,119,2,4,2021-12-11,Telangana,Karimnagar,Jagtial,maize,,,False
+20211211,2,17,119,1,4,2021-12-11,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211211,2,17,119,1,4,2021-12-11,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211211,2,17,119,1,4,2021-12-11,Telangana,Karimnagar,Jagtial,paddy,,,False
+20211211,2,17,126,1,4,2021-12-11,Telangana,Karimnagar,Kathalapur,paddy,,,False
+20211211,2,17,128,1,4,2021-12-11,Telangana,Karimnagar,Koratla,paddy,,,False
+20211211,2,17,133,1,4,2021-12-11,Telangana,Karimnagar,Manthani,paddy,,,False
+20211211,2,17,134,2,4,2021-12-11,Telangana,Karimnagar,Medipally,maize,,,False
+20211211,2,17,135,1,4,2021-12-11,Telangana,Karimnagar,Metpally,paddy,,,False
+20211211,2,17,139,1,4,2021-12-11,Telangana,Karimnagar,Pudur,paddy,,,False
+20211211,2,17,140,1,4,2021-12-11,Telangana,Karimnagar,Sircilla,paddy,,,False
+20211211,2,17,142,1,4,2021-12-11,Telangana,Karimnagar,Sultanabad,paddy,,,False
+20211211,2,17,145,1,4,2021-12-11,Telangana,Karimnagar,Vemulawada,paddy,,,False
+20211211,2,18,149,1,4,2021-12-11,Telangana,Khammam,Burgampadu,paddy,,,False
+20211211,2,18,152,1,4,2021-12-11,Telangana,Khammam,Dammapet,paddy,,,False
+20211211,2,18,158,1,4,2021-12-11,Telangana,Khammam,Kothagudem,paddy,,,False
+20211211,2,18,160,1,4,2021-12-11,Telangana,Khammam,Nelakondapally,paddy,,,False
+20211211,2,18,168,2,4,2021-12-11,Telangana,Khammam,Yellandu,maize,,,False
+20211211,2,18,168,1,4,2021-12-11,Telangana,Khammam,Yellandu,paddy,,,False
+20211211,2,20,173,1,4,2021-12-11,Telangana,Mahbubnagar,Amangal,paddy,,,False
+20211211,2,20,190,2,4,2021-12-11,Telangana,Mahbubnagar,Mahbubnagar,maize,,,False
+20211211,2,20,204,2,4,2021-12-11,Telangana,Mahbubnagar,Shadnagar,maize,,,False
+20211211,2,20,204,1,4,2021-12-11,Telangana,Mahbubnagar,Shadnagar,paddy,,,False
+20211211,2,20,204,4,4,2021-12-11,Telangana,Mahbubnagar,Shadnagar,tomato,,,False
+20211211,2,20,206,1,4,2021-12-11,Telangana,Mahbubnagar,Wanaparthy Road,paddy,,,False
+20211211,2,20,207,1,4,2021-12-11,Telangana,Mahbubnagar,Wanaparthy Road (Prbbair),paddy,,,False
+20211211,2,21,209,1,4,2021-12-11,Telangana,Medak,Dubbak,paddy,,,False
+20211211,2,21,214,1,4,2021-12-11,Telangana,Medak,Medak,paddy,,,False
+20211211,2,21,218,2,4,2021-12-11,Telangana,Medak,Sadasivpet,maize,,,False
+20211211,2,21,218,3,4,2021-12-11,Telangana,Medak,Sadasivpet,onion,,,False
+20211211,2,21,220,4,4,2021-12-11,Telangana,Medak,Sangareddy,tomato,,,False
+20211211,2,21,221,2,4,2021-12-11,Telangana,Medak,Siddipet,maize,,,False
+20211211,2,21,221,1,4,2021-12-11,Telangana,Medak,Siddipet,paddy,,,False
+20211211,2,22,229,1,4,2021-12-11,Telangana,Nalgonda,Bhongir,paddy,,,False
+20211211,2,22,231,1,4,2021-12-11,Telangana,Nalgonda,Chandur (Mungodu),paddy,,,False
+20211211,2,22,232,1,4,2021-12-11,Telangana,Nalgonda,Chityal,paddy,,,False
+20211211,2,22,233,1,4,2021-12-11,Telangana,Nalgonda,Choutuppal,paddy,,,False
+20211211,2,22,234,1,4,2021-12-11,Telangana,Nalgonda,Devarakonda,paddy,,,False
+20211211,2,22,236,1,4,2021-12-11,Telangana,Nalgonda,Devarkonda (Dindi),paddy,,,False
+20211211,2,22,237,1,4,2021-12-11,Telangana,Nalgonda,Devarkonda (Mallepalli),paddy,,,False
+20211211,2,22,238,1,4,2021-12-11,Telangana,Nalgonda,Halia,paddy,,,False

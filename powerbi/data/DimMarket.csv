@@ -1,314 +1,314 @@
-MarketKey,state,district,market,RecordCount,FirstDate,LastDate
-1,Andhra Pradesh,Alluri Sitharama Raju,Rampachodvaram APMC,15,2025-12-05,2026-02-09
-2,Andhra Pradesh,Anantapur,Anantapur,2,2025-09-19,2025-09-20
-3,Andhra Pradesh,Anantapur,Hindupur,75,2024-05-27,2025-11-04
-4,Andhra Pradesh,Anantapur,Hindupur APMC,4,2025-12-02,2026-01-09
-5,Andhra Pradesh,Anantapur,Kadiri,44,2024-10-15,2025-01-21
-6,Andhra Pradesh,Anantapur,Rayadurg,72,2021-12-13,2024-02-28
-7,Andhra Pradesh,Anantapur,Tenakallu,25,2024-11-28,2025-01-21
-8,Andhra Pradesh,Annamayya,Valmikipuram APMC,44,2025-12-03,2026-04-20
-9,Andhra Pradesh,Chittor,Kalikiri,1009,2021-12-01,2025-11-05
-10,Andhra Pradesh,Chittor,Kalikiri APMC,45,2025-12-04,2026-04-20
-11,Andhra Pradesh,Chittor,Kuppam,2,2021-12-01,2021-12-02
-12,Andhra Pradesh,Chittor,Madanapalli,1126,2021-12-01,2025-11-05
-13,Andhra Pradesh,Chittor,Madanapalli APMC,40,2025-12-04,2026-04-20
-14,Andhra Pradesh,Chittor,Mulakalacheruvu,897,2021-12-01,2025-11-05
-15,Andhra Pradesh,Chittor,Palamaner,606,2022-01-01,2025-11-05
-16,Andhra Pradesh,Chittor,Palamaner APMC,32,2025-12-04,2026-04-12
-17,Andhra Pradesh,Chittor,Punganur,1099,2022-01-01,2025-11-02
-18,Andhra Pradesh,Chittor,Punganur APMC,39,2025-12-04,2026-04-20
-19,Andhra Pradesh,Chittor,Vayalapadu,939,2021-12-01,2025-11-05
-20,Andhra Pradesh,Cuddapah,Jammalamadugu,2,2024-12-17,2024-12-31
-21,Andhra Pradesh,Cuddapah,Proddatur,3,2025-01-18,2025-01-21
-22,Andhra Pradesh,Cuddapah,Pulivendala,4,2025-01-18,2025-01-22
-23,Andhra Pradesh,East Godavari,Anaparthy,4,2023-04-25,2023-05-02
-24,Andhra Pradesh,East Godavari,Jaggampet,69,2023-04-20,2025-11-05
-25,Andhra Pradesh,East Godavari,Jaggampet APMC,16,2025-12-16,2026-04-20
-26,Andhra Pradesh,East Godavari,Kakinada,12,2025-01-17,2025-03-18
-27,Andhra Pradesh,East Godavari,Karapa,266,2023-04-20,2025-01-23
-28,Andhra Pradesh,East Godavari,Peddapuram,193,2023-04-24,2025-03-10
-29,Andhra Pradesh,East Godavari,Pithapuram,197,2023-04-20,2023-12-29
-30,Andhra Pradesh,East Godavari,Prattipadu,49,2023-06-07,2025-01-24
-31,Andhra Pradesh,East Godavari,Rajahmundry,1557,2022-01-03,2025-10-18
-32,Andhra Pradesh,East Godavari,Sampara,318,2023-04-20,2025-01-10
-33,Andhra Pradesh,East Godavari,Tuni,59,2023-04-20,2025-01-23
-34,Andhra Pradesh,Guntur,Guntur,4006,2022-01-03,2025-11-05
-35,Andhra Pradesh,Guntur,Guntur APMC,135,2025-12-01,2026-04-20
-36,Andhra Pradesh,Guntur,Pidugurala (Palnadu),1175,2023-06-05,2025-11-05
-37,Andhra Pradesh,Krishna,Divi,16,2024-06-01,2025-10-31
-38,Andhra Pradesh,Krishna,Divi APMC,9,2025-12-03,2026-02-27
-39,Andhra Pradesh,Krishna,Jaggayyapeta,4,2025-01-24,2025-01-30
-40,Andhra Pradesh,Krishna,Mylavaram,154,2023-04-21,2025-06-02
-41,Andhra Pradesh,Krishna,Nuzvid,13,2024-05-09,2024-07-29
-42,Andhra Pradesh,Krishna,Tiruvuru,1364,2023-04-20,2025-11-05
-43,Andhra Pradesh,Krishna,Tiruvuru APMC,3,2025-12-08,2025-12-09
-44,Andhra Pradesh,Kurnool,Allagadda,385,2021-12-04,2024-03-13
-45,Andhra Pradesh,Kurnool,Atmakur,1541,2021-12-04,2024-03-15
-46,Andhra Pradesh,Kurnool,Banaganapalli,764,2021-12-01,2024-03-15
-47,Andhra Pradesh,Kurnool,Kurnool,2185,2021-12-01,2025-11-05
-48,Andhra Pradesh,Kurnool,Kurnool APMC,96,2025-12-03,2026-04-20
-49,Andhra Pradesh,Kurnool,Nandikotkur,1745,2021-12-01,2024-05-30
-50,Andhra Pradesh,Kurnool,Nandyal,263,2024-06-04,2025-11-05
-51,Andhra Pradesh,Kurnool,Nandyal APMC,22,2025-12-06,2026-02-02
-52,Andhra Pradesh,Kurnool,Pattikonda,1575,2021-12-02,2025-11-05
-53,Andhra Pradesh,Kurnool,Pattikonda APMC,29,2025-12-04,2026-02-01
-54,Andhra Pradesh,Kurnool,Yemmiganur,22,2025-01-28,2025-10-19
-55,Andhra Pradesh,Kurnool,Yemmiganur APMC,5,2026-01-13,2026-04-15
-56,Andhra Pradesh,Nellore,Atmakur (SPS),127,2025-01-27,2025-10-15
-57,Andhra Pradesh,Nellore,Atmakur (SPS) APMC,12,2026-03-10,2026-04-20
-58,Andhra Pradesh,Nellore,Gudur,103,2024-06-04,2025-09-25
-59,Andhra Pradesh,Nellore,Nellore,5,2024-06-18,2025-10-30
-60,Andhra Pradesh,Nellore,Rapur,119,2024-09-13,2025-10-28
-61,Andhra Pradesh,Nellore,Rapur APMC,11,2025-12-18,2026-04-18
-62,Andhra Pradesh,Nellore,Vakadu,1,2024-08-03,2024-08-03
-63,Andhra Pradesh,Nellore,Venkatagiri,39,2024-08-13,2024-12-10
-64,Andhra Pradesh,Visakhapatnam,Chintapally,4,2025-01-22,2025-02-20
-65,Andhra Pradesh,Visakhapatnam,Chintapally APMC,1,2025-12-23,2025-12-23
-66,Andhra Pradesh,West Godavari,Chintalapudi,288,2022-01-01,2024-11-07
-67,Andhra Pradesh,West Godavari,Gopalavaram,1,2025-01-27,2025-01-27
-68,Andhra Pradesh,West Godavari,Polavaram,4,2022-01-03,2022-01-27
-69,Andhra Pradesh,West Godavari,Tanuku,493,2022-01-01,2023-12-30
-70,Telangana,Adilabad,Adilabad (Rythu Bazar),405,2022-02-12,2024-12-03
-71,Telangana,Adilabad,Asifabad,601,2021-12-05,2025-10-17
-72,Telangana,Adilabad,Asifabad APMC,3,2025-12-03,2026-01-01
-73,Telangana,Adilabad,Bellampally APMC,1,2026-04-17,2026-04-17
-74,Telangana,Adilabad,Bhainsa,579,2022-01-22,2025-10-15
-75,Telangana,Adilabad,Bhainsa APMC,3,2026-03-25,2026-04-18
-76,Telangana,Adilabad,Boath,95,2021-12-12,2025-11-04
-77,Telangana,Adilabad,Boath APMC,5,2025-12-22,2026-03-31
-78,Telangana,Adilabad,Chinnoar,275,2021-12-01,2025-10-09
-79,Telangana,Adilabad,Indravelly (Utnoor),119,2022-11-29,2024-12-26
-80,Telangana,Adilabad,Jainath,572,2021-12-31,2025-10-18
-81,Telangana,Adilabad,Kagaznagar,425,2022-04-18,2024-12-19
-82,Telangana,Adilabad,Kagaznagar APMC,8,2025-12-22,2026-02-15
-83,Telangana,Adilabad,Khanapur,722,2021-12-03,2025-08-14
-84,Telangana,Adilabad,Kuber,23,2022-10-05,2022-11-01
-85,Telangana,Adilabad,Laxettipet,284,2021-12-01,2025-09-21
-86,Telangana,Adilabad,Mancharial,398,2022-03-01,2025-10-27
-87,Telangana,Adilabad,Mancharial APMC,20,2025-12-04,2026-04-20
-88,Telangana,Adilabad,Nirmal,1,2022-05-13,2022-05-13
-89,Telangana,Adilabad,Nirmal APMC,2,2026-04-17,2026-04-19
-90,Telangana,Adilabad,Sarangapur,417,2022-03-23,2024-09-16
-91,Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,54,2025-12-04,2026-04-18
-92,Telangana,Hyderabad,Bowenpally,2273,2021-12-01,2025-11-05
-93,Telangana,Hyderabad,Bowenpally APMC,97,2025-12-04,2026-04-18
-94,Telangana,Hyderabad,Erragadda (Rythu Bazar),849,2021-12-04,2025-07-05
-95,Telangana,Hyderabad,Gaddiannaram APMC,4,2026-03-28,2026-04-09
-96,Telangana,Hyderabad,Gudimalkapur,2490,2021-12-03,2025-11-05
-97,Telangana,Hyderabad,Gudimalkapur APMC,93,2025-12-03,2026-04-18
-98,Telangana,Hyderabad,Hyderabad (F&V) APMC,156,2025-12-01,2026-04-20
-99,Telangana,Hyderabad,L B Nagar,1329,2021-12-03,2025-09-04
-100,Telangana,Hyderabad,Mahboob Manison,5125,2021-12-03,2025-11-05
-101,Telangana,Jagityal,Mallapur,807,2021-12-02,2024-05-06
-102,Telangana,Jagityal,Mallapur APMC,6,2025-12-06,2026-04-20
-103,Telangana,Karimnagar,Choppadandi,1693,2021-12-03,2025-11-04
-104,Telangana,Karimnagar,Choppadandi APMC,44,2025-12-04,2026-04-13
-105,Telangana,Karimnagar,Dharmapuri,786,2022-02-01,2025-05-21
-106,Telangana,Karimnagar,Dharmapuri APMC,3,2025-12-10,2025-12-22
-107,Telangana,Karimnagar,Dharmaram,1076,2021-12-06,2025-10-18
-108,Telangana,Karimnagar,Gangadhara,1358,2021-12-02,2025-11-05
-109,Telangana,Karimnagar,Gangadhara APMC,1,2026-04-20,2026-04-20
-110,Telangana,Karimnagar,Gollapally,704,2021-12-01,2025-08-21
-111,Telangana,Karimnagar,Gollapally APMC,2,2025-12-05,2025-12-06
-112,Telangana,Karimnagar,Gopalraopet,899,2021-12-02,2025-01-09
-113,Telangana,Karimnagar,Husnabad,980,2021-12-01,2025-10-31
-114,Telangana,Karimnagar,Husnabad APMC,30,2025-12-04,2026-04-20
-115,Telangana,Karimnagar,Huzzurabad,2463,2021-12-02,2025-11-04
-116,Telangana,Karimnagar,Huzzurabad APMC,30,2025-12-06,2026-04-20
-117,Telangana,Karimnagar,Ibrahimpatnam,902,2021-12-02,2025-11-03
-118,Telangana,Karimnagar,Ibrahimpatnam APMC,12,2025-12-03,2026-04-19
-119,Telangana,Karimnagar,Jagtial,2168,2021-12-01,2025-11-03
-120,Telangana,Karimnagar,Jagtial APMC,55,2025-12-03,2026-04-08
-121,Telangana,Karimnagar,Karimnagar,548,2022-01-07,2025-11-01
-122,Telangana,Karimnagar,Karimnagar (Rythu Bazar),297,2021-12-03,2025-05-16
-123,Telangana,Karimnagar,Karimnagar APMC,8,2025-12-10,2026-04-17
-124,Telangana,Karimnagar,Kataram,181,2022-03-15,2024-06-24
-125,Telangana,Karimnagar,Kataram APMC,1,2026-03-30,2026-03-30
-126,Telangana,Karimnagar,Kathalapur,774,2021-12-03,2024-05-23
-127,Telangana,Karimnagar,Kathalapur APMC,1,2025-12-10,2025-12-10
-128,Telangana,Karimnagar,Koratla,872,2021-12-01,2024-11-02
-129,Telangana,Karimnagar,Mallial (Cheppial),981,2021-12-01,2025-11-04
-130,Telangana,Karimnagar,Mallial (Cheppial) APMC,3,2026-04-06,2026-04-17
-131,Telangana,Karimnagar,Manakodur,1724,2021-12-01,2025-10-31
-132,Telangana,Karimnagar,Manakodur APMC,38,2025-12-08,2026-04-17
-133,Telangana,Karimnagar,Manthani,708,2021-12-02,2025-05-17
-134,Telangana,Karimnagar,Medipally,541,2021-12-10,2025-10-29
-135,Telangana,Karimnagar,Metpally,697,2021-12-01,2024-11-30
-136,Telangana,Karimnagar,Metpally APMC,2,2025-12-07,2025-12-17
-137,Telangana,Karimnagar,Pothgal,553,2021-12-01,2024-12-26
-138,Telangana,Karimnagar,Pothgal APMC,1,2026-04-16,2026-04-16
-139,Telangana,Karimnagar,Pudur,939,2021-12-01,2025-10-25
-140,Telangana,Karimnagar,Sircilla,955,2021-12-01,2025-07-30
-141,Telangana,Karimnagar,Sircilla APMC,8,2025-12-04,2026-02-13
-142,Telangana,Karimnagar,Sultanabad,693,2021-12-01,2024-04-24
-143,Telangana,Karimnagar,Sultanabad APMC,1,2025-12-04,2025-12-04
-144,Telangana,Karimnagar,V.Saidapur APMC,90,2025-12-03,2026-04-18
-145,Telangana,Karimnagar,Vemulawada,1020,2021-12-03,2025-11-02
-146,Telangana,Karimnagar,Vemulawada APMC,10,2025-12-05,2026-03-30
-147,Telangana,Khammam,Bhadrachalam,1036,2022-01-01,2025-11-03
-148,Telangana,Khammam,Bhadrachalam APMC,18,2025-12-13,2026-01-31
-149,Telangana,Khammam,Burgampadu,1033,2021-12-01,2025-11-05
-150,Telangana,Khammam,Burgampadu APMC,26,2025-12-07,2026-04-19
-151,Telangana,Khammam,Charla,1135,2021-12-03,2025-10-30
-152,Telangana,Khammam,Dammapet,1099,2021-12-05,2025-08-20
-153,Telangana,Khammam,Dammapet APMC,47,2025-12-06,2026-04-20
-154,Telangana,Khammam,Kallur,787,2021-12-05,2025-11-03
-155,Telangana,Khammam,Kallur APMC,27,2025-12-06,2026-04-16
-156,Telangana,Khammam,Khammam,1666,2022-01-03,2025-11-02
-157,Telangana,Khammam,Khammam APMC,19,2025-12-31,2026-03-26
-158,Telangana,Khammam,Kothagudem,764,2021-12-02,2025-11-04
-159,Telangana,Khammam,Madhira,159,2022-04-17,2024-11-07
-160,Telangana,Khammam,Nelakondapally,900,2021-12-02,2025-10-28
-161,Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",181,2024-04-05,2025-09-10
-162,Telangana,Khammam,"Pavilion Ground,Khammam,RBZ APMC",5,2025-12-11,2026-01-04
-163,Telangana,Khammam,Sathupalli (Rythu Bazar),2,2022-01-05,2022-01-05
-164,Telangana,Khammam,Sattupalli,966,2022-01-01,2025-11-04
-165,Telangana,Khammam,"Sattupalli (ramalayam),RBZ",170,2024-04-04,2025-09-10
-166,Telangana,Khammam,"Sattupalli (ramalayam),RBZ APMC",4,2025-12-12,2026-04-05
-167,Telangana,Khammam,Wyra,1283,2022-01-01,2025-11-01
-168,Telangana,Khammam,Yellandu,759,2021-12-01,2025-11-04
-169,Telangana,Mahbubnagar,Achampet,241,2021-12-10,2025-10-24
-170,Telangana,Mahbubnagar,Achampet (Amrabad),64,2022-05-12,2025-01-07
-171,Telangana,Mahbubnagar,Achampet APMC,6,2025-12-09,2026-04-15
-172,Telangana,Mahbubnagar,Alampur,581,2022-01-03,2025-09-19
-173,Telangana,Mahbubnagar,Amangal,463,2021-12-01,2024-04-24
-174,Telangana,Mahbubnagar,Atmakur,417,2022-08-01,2024-03-30
-175,Telangana,Mahbubnagar,Badepalli,1646,2022-01-01,2025-10-27
-176,Telangana,Mahbubnagar,Badepalli APMC,4,2026-03-28,2026-04-15
-177,Telangana,Mahbubnagar,Devarakadra,1034,2022-01-01,2025-11-03
-178,Telangana,Mahbubnagar,Devarakadra APMC,18,2025-12-06,2026-04-18
-179,Telangana,Mahbubnagar,Enkoor APMC,12,2026-01-12,2026-04-06
-180,Telangana,Mahbubnagar,Gadwal,521,2022-01-04,2025-10-30
-181,Telangana,Mahbubnagar,Gadwal (Lezza),522,2021-12-09,2025-07-28
-182,Telangana,Mahbubnagar,Gadwal APMC,10,2025-12-06,2026-04-11
-183,Telangana,Mahbubnagar,Kalwakurthy,983,2022-03-01,2025-10-26
-184,Telangana,Mahbubnagar,Kalwakurthy APMC,1,2026-04-19,2026-04-19
-185,Telangana,Mahbubnagar,Kollapur,446,2022-01-06,2025-11-02
-186,Telangana,Mahbubnagar,Kollapur APMC,2,2025-12-17,2025-12-18
-187,Telangana,Mahbubnagar,Kosgi,535,2021-12-02,2023-12-25
-188,Telangana,Mahbubnagar,Mahabubnagar (Rythu Bazar),628,2021-12-03,2025-11-01
-189,Telangana,Mahbubnagar,Mahabubnagar (Rythu Bazar) APMC,7,2026-02-23,2026-04-17
-190,Telangana,Mahbubnagar,Mahbubnagar,1011,2021-12-09,2025-11-04
-191,Telangana,Mahbubnagar,Mahbubnagar (Nawabpet),411,2021-12-10,2025-11-02
-192,Telangana,Mahbubnagar,Mahbubnagar (Nawabpet) APMC,18,2025-12-03,2026-04-19
-193,Telangana,Mahbubnagar,Mahbubnagar APMC,26,2025-12-04,2026-04-20
-194,Telangana,Mahbubnagar,Makthal,475,2022-02-01,2025-02-13
-195,Telangana,Mahbubnagar,Makthal APMC,2,2026-04-19,2026-04-20
-196,Telangana,Mahbubnagar,Nagarkurnool,783,2022-01-03,2025-11-04
-197,Telangana,Mahbubnagar,Nagarkurnool (Talkapalli),553,2022-01-07,2025-10-18
-198,Telangana,Mahbubnagar,Nagarkurnool (Talkapalli) APMC,1,2026-04-15,2026-04-15
-199,Telangana,Mahbubnagar,Nagarkurnool APMC,30,2025-12-06,2026-04-11
-200,Telangana,Mahbubnagar,Narayanpet,932,2022-01-03,2025-11-04
-201,Telangana,Mahbubnagar,Narayanpet APMC,32,2025-12-05,2026-04-20
-202,Telangana,Mahbubnagar,Nelakondapally APMC,10,2025-12-07,2026-04-10
-203,Telangana,Mahbubnagar,Sathupally APMC,62,2025-12-06,2026-04-20
-204,Telangana,Mahbubnagar,Shadnagar,1687,2021-12-02,2025-11-05
-205,Telangana,Mahbubnagar,Shadnagar APMC,39,2025-12-04,2026-04-19
-206,Telangana,Mahbubnagar,Wanaparthy Road,485,2021-12-02,2024-04-04
-207,Telangana,Mahbubnagar,Wanaparthy Road (Prbbair),746,2021-12-01,2025-10-16
-208,Telangana,Mahbubnagar,Wanaparthy town,463,2022-03-28,2025-10-15
-209,Telangana,Medak,Dubbak,776,2021-12-03,2025-10-27
-210,Telangana,Medak,Dubbak APMC,12,2025-12-31,2026-04-16
-211,Telangana,Medak,Gajwel,608,2021-12-09,2025-10-31
-212,Telangana,Medak,Gajwel APMC,7,2026-03-26,2026-04-16
-213,Telangana,Medak,Jogipet,134,2022-01-10,2025-03-10
-214,Telangana,Medak,Medak,639,2021-12-02,2024-03-05
-215,Telangana,Medak,Narayankhed,30,2022-07-31,2022-11-14
-216,Telangana,Medak,Narsapur,748,2022-01-02,2025-09-16
-217,Telangana,Medak,Ramayampet,199,2022-01-06,2023-05-05
-218,Telangana,Medak,Sadasivpet,1255,2021-12-02,2025-11-03
-219,Telangana,Medak,Sadasivpet APMC,17,2025-12-02,2026-04-18
-220,Telangana,Medak,Sangareddy,699,2021-12-03,2024-10-03
-221,Telangana,Medak,Siddipet,1091,2021-12-01,2025-11-03
-222,Telangana,Medak,Siddipet (Rythu Bazar),322,2021-12-03,2024-08-05
-223,Telangana,Medak,Siddipet APMC,3,2026-04-15,2026-04-20
-224,Telangana,Medak,Togguta,585,2022-01-01,2023-10-06
-225,Telangana,Medak,Vantamamidi,503,2022-03-03,2025-11-05
-226,Telangana,Medak,Zaheerabad,541,2021-12-01,2025-11-03
-227,Telangana,Medak,Zaheerabad APMC,27,2025-12-04,2026-04-11
-228,Telangana,Nalgonda,Aler,18,2022-10-14,2025-05-13
-229,Telangana,Nalgonda,Bhongir,878,2021-12-01,2025-10-01
-230,Telangana,Nalgonda,Chandur,627,2022-01-01,2023-10-04
-231,Telangana,Nalgonda,Chandur (Mungodu),662,2021-12-02,2023-10-04
-232,Telangana,Nalgonda,Chityal,776,2021-12-02,2024-04-01
-233,Telangana,Nalgonda,Choutuppal,926,2021-12-02,2025-10-29
-234,Telangana,Nalgonda,Devarakonda,1567,2021-12-02,2025-11-02
-235,Telangana,Nalgonda,Devarakonda APMC,35,2025-12-05,2026-04-20
-236,Telangana,Nalgonda,Devarkonda (Dindi),1501,2021-12-02,2025-09-03
-237,Telangana,Nalgonda,Devarkonda (Mallepalli),1496,2021-12-02,2025-09-03
-238,Telangana,Nalgonda,Halia,978,2021-12-08,2024-04-04
-239,Telangana,Nalgonda,Huzumnagar (Garidepally),434,2024-07-03,2025-11-04
-240,Telangana,Nalgonda,Huzurnagar,1280,2021-12-06,2025-11-04
-241,Telangana,Nalgonda,Huzurnagar (Matampally),426,2024-07-03,2025-11-04
-242,Telangana,Nalgonda,Huzurnagar APMC,34,2025-12-03,2026-04-19
-243,Telangana,Nalgonda,Kodad,1326,2021-12-01,2025-10-25
-244,Telangana,Nalgonda,Miryalaguda,2035,2021-12-01,2025-11-03
-245,Telangana,Nalgonda,Miryalaguda APMC,34,2025-12-21,2026-04-14
-246,Telangana,Nalgonda,Miryalguda (Rythu Bazar),1162,2021-12-06,2024-06-10
-247,Telangana,Nalgonda,Mothkur,801,2021-12-01,2024-05-09
-248,Telangana,Nalgonda,Nakrekal,936,2021-12-03,2025-10-17
-249,Telangana,Nalgonda,Nalgonda,386,2021-12-02,2024-04-10
-250,Telangana,Nalgonda,Nalgonda APMC,4,2026-03-28,2026-04-19
-251,Telangana,Nalgonda,Neredcherla,1265,2021-12-02,2025-11-02
-252,Telangana,Nalgonda,Neredcherla APMC,25,2025-12-05,2026-04-20
-253,Telangana,Nalgonda,Nidamanoor,630,2021-12-03,2025-11-02
-254,Telangana,Nalgonda,Ramannapet,973,2021-12-02,2024-11-29
-255,Telangana,Nalgonda,Suryapeta,2960,2021-12-01,2025-11-04
-256,Telangana,Nalgonda,Suryapeta APMC,141,2025-12-04,2026-04-20
-257,Telangana,Nalgonda,Thungathurthy,405,2022-11-28,2025-11-05
-258,Telangana,Nalgonda,Tirumalagiri,2144,2021-12-02,2025-11-04
-259,Telangana,Nalgonda,Tirumalagiri APMC,18,2026-02-18,2026-04-18
-260,Telangana,Nalgonda,Venkateswarnagar,1695,2021-12-02,2025-10-28
-261,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),694,2021-12-02,2025-04-27
-262,Telangana,Nalgonda,Venkateswarnagar APMC,3,2026-03-28,2026-04-09
-263,Telangana,Nalgonda,Voligonda,989,2021-12-02,2024-11-29
-264,Telangana,Nizamabad,Armoor,793,2021-12-01,2024-04-03
-265,Telangana,Nizamabad,Banswada,863,2021-12-01,2024-04-02
-266,Telangana,Nizamabad,Bhiknoor,777,2021-12-01,2024-04-06
-267,Telangana,Nizamabad,Bichkunda,941,2021-12-09,2024-04-04
-268,Telangana,Nizamabad,Bodhan,762,2021-12-02,2024-04-03
-269,Telangana,Nizamabad,Gandhari,615,2021-12-10,2023-10-09
-270,Telangana,Nizamabad,Kamareddy,694,2021-12-09,2024-04-01
-271,Telangana,Nizamabad,Madnoor,13,2021-12-19,2022-10-01
-272,Telangana,Nizamabad,Nizamabad,719,2021-12-02,2025-11-05
-273,Telangana,Nizamabad,Nizamabad APMC,6,2025-12-04,2025-12-31
-274,Telangana,Nizamabad,Pitlam,752,2021-12-02,2024-04-03
-275,Telangana,Nizamabad,Varni,268,2021-12-04,2023-08-24
-276,Telangana,Nizamabad,Yellareddy,589,2021-12-02,2024-04-03
-277,Telangana,Rajanna Siricilla,Boinpalli APMC,1,2025-12-09,2025-12-09
-278,Telangana,Rajanna Siricilla,Konaraopet APMC,1,2026-04-16,2026-04-16
-279,Telangana,Ranga Reddy,Chevella,1017,2022-02-20,2025-11-01
-280,Telangana,Ranga Reddy,Chevella APMC,50,2025-12-03,2026-04-19
-281,Telangana,Ranga Reddy,Ibrahimputnam,756,2021-12-03,2025-10-18
-282,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),1736,2021-12-02,2025-11-04
-283,Telangana,Ranga Reddy,"Kukatpally,RBZ APMC",57,2026-01-09,2026-04-19
-284,Telangana,Ranga Reddy,Marapally,67,2022-01-03,2025-10-28
-285,Telangana,Ranga Reddy,Medchal,1388,2021-12-02,2024-04-04
-286,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),3081,2021-12-03,2025-11-05
-287,Telangana,Ranga Reddy,Pargi,656,2022-01-14,2025-10-17
-288,Telangana,Ranga Reddy,Pargi APMC,8,2025-12-05,2026-02-14
-289,Telangana,Ranga Reddy,"Ramakrisnapuram,RBZ",993,2022-10-10,2024-07-05
-290,Telangana,Ranga Reddy,Sardarnagar,396,2021-12-02,2024-07-19
-291,Telangana,Ranga Reddy,Shankarapally,196,2021-12-04,2025-07-15
-292,Telangana,Ranga Reddy,Tanduru,572,2022-01-03,2025-11-04
-293,Telangana,Ranga Reddy,Tanduru APMC,11,2025-12-03,2026-04-16
-294,Telangana,Ranga Reddy,Vikarabad,351,2021-12-09,2025-02-03
-295,Telangana,Vikarabad,Dharur APMC,1,2026-04-18,2026-04-18
-296,Telangana,Warangal,Cherial,845,2021-12-03,2025-05-21
-297,Telangana,Warangal,Ghanpur,378,2021-12-02,2025-10-22
-298,Telangana,Warangal,Hanmarkonda (Rythu Bazar),979,2021-12-03,2024-11-23
-299,Telangana,Warangal,Jangaon,1226,2022-01-01,2025-11-02
-300,Telangana,Warangal,Jangaon APMC,14,2025-12-04,2026-01-20
-301,Telangana,Warangal,Kesamudram,1491,2021-12-02,2025-10-28
-302,Telangana,Warangal,Kesamudram APMC,32,2025-12-10,2026-04-16
-303,Telangana,Warangal,Kodakandal,10,2024-10-14,2025-09-26
-304,Telangana,Warangal,Mahabubabad,934,2021-12-14,2024-12-17
-305,Telangana,Warangal,Mulugu,168,2022-04-08,2024-11-21
-306,Telangana,Warangal,Mulugu APMC,1,2026-04-17,2026-04-17
-307,Telangana,Warangal,Narsampet,624,2022-02-03,2025-11-03
-308,Telangana,Warangal,Narsampet (Nekonda),19,2024-09-18,2024-10-29
-309,Telangana,Warangal,Narsampet APMC,8,2026-03-14,2026-04-19
-310,Telangana,Warangal,Thorrur,559,2021-12-01,2024-03-30
-311,Telangana,Warangal,Warangal,3982,2022-01-03,2025-11-05
-312,Telangana,Warangal,Warangal APMC,107,2025-12-12,2026-04-19
-313,Telangana,Warangal,Wardhannapet,255,2021-12-01,2024-05-04
+MarketKey,state,district,market,RecordCount,FirstDate,LastDate,StateKey,DistrictKey
+1,Andhra Pradesh,Alluri Sitharama Raju,Rampachodvaram APMC,15,2025-12-05,2026-02-09,1,1
+2,Andhra Pradesh,Anantapur,Anantapur,2,2025-09-19,2025-09-20,1,2
+3,Andhra Pradesh,Anantapur,Hindupur,75,2024-05-27,2025-11-04,1,2
+4,Andhra Pradesh,Anantapur,Hindupur APMC,4,2025-12-02,2026-01-09,1,2
+5,Andhra Pradesh,Anantapur,Kadiri,44,2024-10-15,2025-01-21,1,2
+6,Andhra Pradesh,Anantapur,Rayadurg,72,2021-12-13,2024-02-28,1,2
+7,Andhra Pradesh,Anantapur,Tenakallu,25,2024-11-28,2025-01-21,1,2
+8,Andhra Pradesh,Annamayya,Valmikipuram APMC,44,2025-12-03,2026-04-20,1,3
+9,Andhra Pradesh,Chittor,Kalikiri,1009,2021-12-01,2025-11-05,1,4
+10,Andhra Pradesh,Chittor,Kalikiri APMC,45,2025-12-04,2026-04-20,1,4
+11,Andhra Pradesh,Chittor,Kuppam,2,2021-12-01,2021-12-02,1,4
+12,Andhra Pradesh,Chittor,Madanapalli,1126,2021-12-01,2025-11-05,1,4
+13,Andhra Pradesh,Chittor,Madanapalli APMC,40,2025-12-04,2026-04-20,1,4
+14,Andhra Pradesh,Chittor,Mulakalacheruvu,897,2021-12-01,2025-11-05,1,4
+15,Andhra Pradesh,Chittor,Palamaner,606,2022-01-01,2025-11-05,1,4
+16,Andhra Pradesh,Chittor,Palamaner APMC,32,2025-12-04,2026-04-12,1,4
+17,Andhra Pradesh,Chittor,Punganur,1099,2022-01-01,2025-11-02,1,4
+18,Andhra Pradesh,Chittor,Punganur APMC,39,2025-12-04,2026-04-20,1,4
+19,Andhra Pradesh,Chittor,Vayalapadu,939,2021-12-01,2025-11-05,1,4
+20,Andhra Pradesh,Cuddapah,Jammalamadugu,2,2024-12-17,2024-12-31,1,5
+21,Andhra Pradesh,Cuddapah,Proddatur,3,2025-01-18,2025-01-21,1,5
+22,Andhra Pradesh,Cuddapah,Pulivendala,4,2025-01-18,2025-01-22,1,5
+23,Andhra Pradesh,East Godavari,Anaparthy,4,2023-04-25,2023-05-02,1,6
+24,Andhra Pradesh,East Godavari,Jaggampet,69,2023-04-20,2025-11-05,1,6
+25,Andhra Pradesh,East Godavari,Jaggampet APMC,16,2025-12-16,2026-04-20,1,6
+26,Andhra Pradesh,East Godavari,Kakinada,12,2025-01-17,2025-03-18,1,6
+27,Andhra Pradesh,East Godavari,Karapa,266,2023-04-20,2025-01-23,1,6
+28,Andhra Pradesh,East Godavari,Peddapuram,193,2023-04-24,2025-03-10,1,6
+29,Andhra Pradesh,East Godavari,Pithapuram,197,2023-04-20,2023-12-29,1,6
+30,Andhra Pradesh,East Godavari,Prattipadu,49,2023-06-07,2025-01-24,1,6
+31,Andhra Pradesh,East Godavari,Rajahmundry,1557,2022-01-03,2025-10-18,1,6
+32,Andhra Pradesh,East Godavari,Sampara,318,2023-04-20,2025-01-10,1,6
+33,Andhra Pradesh,East Godavari,Tuni,59,2023-04-20,2025-01-23,1,6
+34,Andhra Pradesh,Guntur,Guntur,4006,2022-01-03,2025-11-05,1,7
+35,Andhra Pradesh,Guntur,Guntur APMC,135,2025-12-01,2026-04-20,1,7
+36,Andhra Pradesh,Guntur,Pidugurala (Palnadu),1175,2023-06-05,2025-11-05,1,7
+37,Andhra Pradesh,Krishna,Divi,16,2024-06-01,2025-10-31,1,8
+38,Andhra Pradesh,Krishna,Divi APMC,9,2025-12-03,2026-02-27,1,8
+39,Andhra Pradesh,Krishna,Jaggayyapeta,4,2025-01-24,2025-01-30,1,8
+40,Andhra Pradesh,Krishna,Mylavaram,154,2023-04-21,2025-06-02,1,8
+41,Andhra Pradesh,Krishna,Nuzvid,13,2024-05-09,2024-07-29,1,8
+42,Andhra Pradesh,Krishna,Tiruvuru,1364,2023-04-20,2025-11-05,1,8
+43,Andhra Pradesh,Krishna,Tiruvuru APMC,3,2025-12-08,2025-12-09,1,8
+44,Andhra Pradesh,Kurnool,Allagadda,385,2021-12-04,2024-03-13,1,9
+45,Andhra Pradesh,Kurnool,Atmakur,1541,2021-12-04,2024-03-15,1,9
+46,Andhra Pradesh,Kurnool,Banaganapalli,764,2021-12-01,2024-03-15,1,9
+47,Andhra Pradesh,Kurnool,Kurnool,2185,2021-12-01,2025-11-05,1,9
+48,Andhra Pradesh,Kurnool,Kurnool APMC,96,2025-12-03,2026-04-20,1,9
+49,Andhra Pradesh,Kurnool,Nandikotkur,1745,2021-12-01,2024-05-30,1,9
+50,Andhra Pradesh,Kurnool,Nandyal,263,2024-06-04,2025-11-05,1,9
+51,Andhra Pradesh,Kurnool,Nandyal APMC,22,2025-12-06,2026-02-02,1,9
+52,Andhra Pradesh,Kurnool,Pattikonda,1575,2021-12-02,2025-11-05,1,9
+53,Andhra Pradesh,Kurnool,Pattikonda APMC,29,2025-12-04,2026-02-01,1,9
+54,Andhra Pradesh,Kurnool,Yemmiganur,22,2025-01-28,2025-10-19,1,9
+55,Andhra Pradesh,Kurnool,Yemmiganur APMC,5,2026-01-13,2026-04-15,1,9
+56,Andhra Pradesh,Nellore,Atmakur (SPS),127,2025-01-27,2025-10-15,1,10
+57,Andhra Pradesh,Nellore,Atmakur (SPS) APMC,12,2026-03-10,2026-04-20,1,10
+58,Andhra Pradesh,Nellore,Gudur,103,2024-06-04,2025-09-25,1,10
+59,Andhra Pradesh,Nellore,Nellore,5,2024-06-18,2025-10-30,1,10
+60,Andhra Pradesh,Nellore,Rapur,119,2024-09-13,2025-10-28,1,10
+61,Andhra Pradesh,Nellore,Rapur APMC,11,2025-12-18,2026-04-18,1,10
+62,Andhra Pradesh,Nellore,Vakadu,1,2024-08-03,2024-08-03,1,10
+63,Andhra Pradesh,Nellore,Venkatagiri,39,2024-08-13,2024-12-10,1,10
+64,Andhra Pradesh,Visakhapatnam,Chintapally,4,2025-01-22,2025-02-20,1,11
+65,Andhra Pradesh,Visakhapatnam,Chintapally APMC,1,2025-12-23,2025-12-23,1,11
+66,Andhra Pradesh,West Godavari,Chintalapudi,288,2022-01-01,2024-11-07,1,12
+67,Andhra Pradesh,West Godavari,Gopalavaram,1,2025-01-27,2025-01-27,1,12
+68,Andhra Pradesh,West Godavari,Polavaram,4,2022-01-03,2022-01-27,1,12
+69,Andhra Pradesh,West Godavari,Tanuku,493,2022-01-01,2023-12-30,1,12
+70,Telangana,Adilabad,Adilabad (Rythu Bazar),405,2022-02-12,2024-12-03,2,13
+71,Telangana,Adilabad,Asifabad,601,2021-12-05,2025-10-17,2,13
+72,Telangana,Adilabad,Asifabad APMC,3,2025-12-03,2026-01-01,2,13
+73,Telangana,Adilabad,Bellampally APMC,1,2026-04-17,2026-04-17,2,13
+74,Telangana,Adilabad,Bhainsa,579,2022-01-22,2025-10-15,2,13
+75,Telangana,Adilabad,Bhainsa APMC,3,2026-03-25,2026-04-18,2,13
+76,Telangana,Adilabad,Boath,95,2021-12-12,2025-11-04,2,13
+77,Telangana,Adilabad,Boath APMC,5,2025-12-22,2026-03-31,2,13
+78,Telangana,Adilabad,Chinnoar,275,2021-12-01,2025-10-09,2,13
+79,Telangana,Adilabad,Indravelly (Utnoor),119,2022-11-29,2024-12-26,2,13
+80,Telangana,Adilabad,Jainath,572,2021-12-31,2025-10-18,2,13
+81,Telangana,Adilabad,Kagaznagar,425,2022-04-18,2024-12-19,2,13
+82,Telangana,Adilabad,Kagaznagar APMC,8,2025-12-22,2026-02-15,2,13
+83,Telangana,Adilabad,Khanapur,722,2021-12-03,2025-08-14,2,13
+84,Telangana,Adilabad,Kuber,23,2022-10-05,2022-11-01,2,13
+85,Telangana,Adilabad,Laxettipet,284,2021-12-01,2025-09-21,2,13
+86,Telangana,Adilabad,Mancharial,398,2022-03-01,2025-10-27,2,13
+87,Telangana,Adilabad,Mancharial APMC,20,2025-12-04,2026-04-20,2,13
+88,Telangana,Adilabad,Nirmal,1,2022-05-13,2022-05-13,2,13
+89,Telangana,Adilabad,Nirmal APMC,2,2026-04-17,2026-04-19,2,13
+90,Telangana,Adilabad,Sarangapur,417,2022-03-23,2024-09-16,2,13
+91,Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,54,2025-12-04,2026-04-18,2,14
+92,Telangana,Hyderabad,Bowenpally,2273,2021-12-01,2025-11-05,2,15
+93,Telangana,Hyderabad,Bowenpally APMC,97,2025-12-04,2026-04-18,2,15
+94,Telangana,Hyderabad,Erragadda (Rythu Bazar),849,2021-12-04,2025-07-05,2,15
+95,Telangana,Hyderabad,Gaddiannaram APMC,4,2026-03-28,2026-04-09,2,15
+96,Telangana,Hyderabad,Gudimalkapur,2490,2021-12-03,2025-11-05,2,15
+97,Telangana,Hyderabad,Gudimalkapur APMC,93,2025-12-03,2026-04-18,2,15
+98,Telangana,Hyderabad,Hyderabad (F&V) APMC,156,2025-12-01,2026-04-20,2,15
+99,Telangana,Hyderabad,L B Nagar,1329,2021-12-03,2025-09-04,2,15
+100,Telangana,Hyderabad,Mahboob Manison,5125,2021-12-03,2025-11-05,2,15
+101,Telangana,Jagityal,Mallapur,807,2021-12-02,2024-05-06,2,16
+102,Telangana,Jagityal,Mallapur APMC,6,2025-12-06,2026-04-20,2,16
+103,Telangana,Karimnagar,Choppadandi,1693,2021-12-03,2025-11-04,2,17
+104,Telangana,Karimnagar,Choppadandi APMC,44,2025-12-04,2026-04-13,2,17
+105,Telangana,Karimnagar,Dharmapuri,786,2022-02-01,2025-05-21,2,17
+106,Telangana,Karimnagar,Dharmapuri APMC,3,2025-12-10,2025-12-22,2,17
+107,Telangana,Karimnagar,Dharmaram,1076,2021-12-06,2025-10-18,2,17
+108,Telangana,Karimnagar,Gangadhara,1358,2021-12-02,2025-11-05,2,17
+109,Telangana,Karimnagar,Gangadhara APMC,1,2026-04-20,2026-04-20,2,17
+110,Telangana,Karimnagar,Gollapally,704,2021-12-01,2025-08-21,2,17
+111,Telangana,Karimnagar,Gollapally APMC,2,2025-12-05,2025-12-06,2,17
+112,Telangana,Karimnagar,Gopalraopet,899,2021-12-02,2025-01-09,2,17
+113,Telangana,Karimnagar,Husnabad,980,2021-12-01,2025-10-31,2,17
+114,Telangana,Karimnagar,Husnabad APMC,30,2025-12-04,2026-04-20,2,17
+115,Telangana,Karimnagar,Huzzurabad,2463,2021-12-02,2025-11-04,2,17
+116,Telangana,Karimnagar,Huzzurabad APMC,30,2025-12-06,2026-04-20,2,17
+117,Telangana,Karimnagar,Ibrahimpatnam,902,2021-12-02,2025-11-03,2,17
+118,Telangana,Karimnagar,Ibrahimpatnam APMC,12,2025-12-03,2026-04-19,2,17
+119,Telangana,Karimnagar,Jagtial,2168,2021-12-01,2025-11-03,2,17
+120,Telangana,Karimnagar,Jagtial APMC,55,2025-12-03,2026-04-08,2,17
+121,Telangana,Karimnagar,Karimnagar,548,2022-01-07,2025-11-01,2,17
+122,Telangana,Karimnagar,Karimnagar (Rythu Bazar),297,2021-12-03,2025-05-16,2,17
+123,Telangana,Karimnagar,Karimnagar APMC,8,2025-12-10,2026-04-17,2,17
+124,Telangana,Karimnagar,Kataram,181,2022-03-15,2024-06-24,2,17
+125,Telangana,Karimnagar,Kataram APMC,1,2026-03-30,2026-03-30,2,17
+126,Telangana,Karimnagar,Kathalapur,774,2021-12-03,2024-05-23,2,17
+127,Telangana,Karimnagar,Kathalapur APMC,1,2025-12-10,2025-12-10,2,17
+128,Telangana,Karimnagar,Koratla,872,2021-12-01,2024-11-02,2,17
+129,Telangana,Karimnagar,Mallial (Cheppial),981,2021-12-01,2025-11-04,2,17
+130,Telangana,Karimnagar,Mallial (Cheppial) APMC,3,2026-04-06,2026-04-17,2,17
+131,Telangana,Karimnagar,Manakodur,1724,2021-12-01,2025-10-31,2,17
+132,Telangana,Karimnagar,Manakodur APMC,38,2025-12-08,2026-04-17,2,17
+133,Telangana,Karimnagar,Manthani,708,2021-12-02,2025-05-17,2,17
+134,Telangana,Karimnagar,Medipally,541,2021-12-10,2025-10-29,2,17
+135,Telangana,Karimnagar,Metpally,697,2021-12-01,2024-11-30,2,17
+136,Telangana,Karimnagar,Metpally APMC,2,2025-12-07,2025-12-17,2,17
+137,Telangana,Karimnagar,Pothgal,553,2021-12-01,2024-12-26,2,17
+138,Telangana,Karimnagar,Pothgal APMC,1,2026-04-16,2026-04-16,2,17
+139,Telangana,Karimnagar,Pudur,939,2021-12-01,2025-10-25,2,17
+140,Telangana,Karimnagar,Sircilla,955,2021-12-01,2025-07-30,2,17
+141,Telangana,Karimnagar,Sircilla APMC,8,2025-12-04,2026-02-13,2,17
+142,Telangana,Karimnagar,Sultanabad,693,2021-12-01,2024-04-24,2,17
+143,Telangana,Karimnagar,Sultanabad APMC,1,2025-12-04,2025-12-04,2,17
+144,Telangana,Karimnagar,V.Saidapur APMC,90,2025-12-03,2026-04-18,2,17
+145,Telangana,Karimnagar,Vemulawada,1020,2021-12-03,2025-11-02,2,17
+146,Telangana,Karimnagar,Vemulawada APMC,10,2025-12-05,2026-03-30,2,17
+147,Telangana,Khammam,Bhadrachalam,1036,2022-01-01,2025-11-03,2,18
+148,Telangana,Khammam,Bhadrachalam APMC,18,2025-12-13,2026-01-31,2,18
+149,Telangana,Khammam,Burgampadu,1033,2021-12-01,2025-11-05,2,18
+150,Telangana,Khammam,Burgampadu APMC,26,2025-12-07,2026-04-19,2,18
+151,Telangana,Khammam,Charla,1135,2021-12-03,2025-10-30,2,18
+152,Telangana,Khammam,Dammapet,1099,2021-12-05,2025-08-20,2,18
+153,Telangana,Khammam,Dammapet APMC,47,2025-12-06,2026-04-20,2,18
+154,Telangana,Khammam,Kallur,787,2021-12-05,2025-11-03,2,18
+155,Telangana,Khammam,Kallur APMC,27,2025-12-06,2026-04-16,2,18
+156,Telangana,Khammam,Khammam,1666,2022-01-03,2025-11-02,2,18
+157,Telangana,Khammam,Khammam APMC,19,2025-12-31,2026-03-26,2,18
+158,Telangana,Khammam,Kothagudem,764,2021-12-02,2025-11-04,2,18
+159,Telangana,Khammam,Madhira,159,2022-04-17,2024-11-07,2,18
+160,Telangana,Khammam,Nelakondapally,900,2021-12-02,2025-10-28,2,18
+161,Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",181,2024-04-05,2025-09-10,2,18
+162,Telangana,Khammam,"Pavilion Ground,Khammam,RBZ APMC",5,2025-12-11,2026-01-04,2,18
+163,Telangana,Khammam,Sathupalli (Rythu Bazar),2,2022-01-05,2022-01-05,2,18
+164,Telangana,Khammam,Sattupalli,966,2022-01-01,2025-11-04,2,18
+165,Telangana,Khammam,"Sattupalli (ramalayam),RBZ",170,2024-04-04,2025-09-10,2,18
+166,Telangana,Khammam,"Sattupalli (ramalayam),RBZ APMC",4,2025-12-12,2026-04-05,2,18
+167,Telangana,Khammam,Wyra,1283,2022-01-01,2025-11-01,2,18
+168,Telangana,Khammam,Yellandu,759,2021-12-01,2025-11-04,2,18
+169,Telangana,Mahbubnagar,Achampet,241,2021-12-10,2025-10-24,2,20
+170,Telangana,Mahbubnagar,Achampet (Amrabad),64,2022-05-12,2025-01-07,2,20
+171,Telangana,Mahbubnagar,Achampet APMC,6,2025-12-09,2026-04-15,2,20
+172,Telangana,Mahbubnagar,Alampur,581,2022-01-03,2025-09-19,2,20
+173,Telangana,Mahbubnagar,Amangal,463,2021-12-01,2024-04-24,2,20
+174,Telangana,Mahbubnagar,Atmakur,417,2022-08-01,2024-03-30,2,20
+175,Telangana,Mahbubnagar,Badepalli,1646,2022-01-01,2025-10-27,2,20
+176,Telangana,Mahbubnagar,Badepalli APMC,4,2026-03-28,2026-04-15,2,20
+177,Telangana,Mahbubnagar,Devarakadra,1034,2022-01-01,2025-11-03,2,20
+178,Telangana,Mahbubnagar,Devarakadra APMC,18,2025-12-06,2026-04-18,2,20
+179,Telangana,Mahbubnagar,Enkoor APMC,12,2026-01-12,2026-04-06,2,20
+180,Telangana,Mahbubnagar,Gadwal,521,2022-01-04,2025-10-30,2,20
+181,Telangana,Mahbubnagar,Gadwal (Lezza),522,2021-12-09,2025-07-28,2,20
+182,Telangana,Mahbubnagar,Gadwal APMC,10,2025-12-06,2026-04-11,2,20
+183,Telangana,Mahbubnagar,Kalwakurthy,983,2022-03-01,2025-10-26,2,20
+184,Telangana,Mahbubnagar,Kalwakurthy APMC,1,2026-04-19,2026-04-19,2,20
+185,Telangana,Mahbubnagar,Kollapur,446,2022-01-06,2025-11-02,2,20
+186,Telangana,Mahbubnagar,Kollapur APMC,2,2025-12-17,2025-12-18,2,20
+187,Telangana,Mahbubnagar,Kosgi,535,2021-12-02,2023-12-25,2,20
+188,Telangana,Mahbubnagar,Mahabubnagar (Rythu Bazar),628,2021-12-03,2025-11-01,2,20
+189,Telangana,Mahbubnagar,Mahabubnagar (Rythu Bazar) APMC,7,2026-02-23,2026-04-17,2,20
+190,Telangana,Mahbubnagar,Mahbubnagar,1011,2021-12-09,2025-11-04,2,20
+191,Telangana,Mahbubnagar,Mahbubnagar (Nawabpet),411,2021-12-10,2025-11-02,2,20
+192,Telangana,Mahbubnagar,Mahbubnagar (Nawabpet) APMC,18,2025-12-03,2026-04-19,2,20
+193,Telangana,Mahbubnagar,Mahbubnagar APMC,26,2025-12-04,2026-04-20,2,20
+194,Telangana,Mahbubnagar,Makthal,475,2022-02-01,2025-02-13,2,20
+195,Telangana,Mahbubnagar,Makthal APMC,2,2026-04-19,2026-04-20,2,20
+196,Telangana,Mahbubnagar,Nagarkurnool,783,2022-01-03,2025-11-04,2,20
+197,Telangana,Mahbubnagar,Nagarkurnool (Talkapalli),553,2022-01-07,2025-10-18,2,20
+198,Telangana,Mahbubnagar,Nagarkurnool (Talkapalli) APMC,1,2026-04-15,2026-04-15,2,20
+199,Telangana,Mahbubnagar,Nagarkurnool APMC,30,2025-12-06,2026-04-11,2,20
+200,Telangana,Mahbubnagar,Narayanpet,932,2022-01-03,2025-11-04,2,20
+201,Telangana,Mahbubnagar,Narayanpet APMC,32,2025-12-05,2026-04-20,2,20
+202,Telangana,Mahbubnagar,Nelakondapally APMC,10,2025-12-07,2026-04-10,2,20
+203,Telangana,Mahbubnagar,Sathupally APMC,62,2025-12-06,2026-04-20,2,20
+204,Telangana,Mahbubnagar,Shadnagar,1687,2021-12-02,2025-11-05,2,20
+205,Telangana,Mahbubnagar,Shadnagar APMC,39,2025-12-04,2026-04-19,2,20
+206,Telangana,Mahbubnagar,Wanaparthy Road,485,2021-12-02,2024-04-04,2,20
+207,Telangana,Mahbubnagar,Wanaparthy Road (Prbbair),746,2021-12-01,2025-10-16,2,20
+208,Telangana,Mahbubnagar,Wanaparthy town,463,2022-03-28,2025-10-15,2,20
+209,Telangana,Medak,Dubbak,776,2021-12-03,2025-10-27,2,21
+210,Telangana,Medak,Dubbak APMC,12,2025-12-31,2026-04-16,2,21
+211,Telangana,Medak,Gajwel,608,2021-12-09,2025-10-31,2,21
+212,Telangana,Medak,Gajwel APMC,7,2026-03-26,2026-04-16,2,21
+213,Telangana,Medak,Jogipet,134,2022-01-10,2025-03-10,2,21
+214,Telangana,Medak,Medak,639,2021-12-02,2024-03-05,2,21
+215,Telangana,Medak,Narayankhed,30,2022-07-31,2022-11-14,2,21
+216,Telangana,Medak,Narsapur,748,2022-01-02,2025-09-16,2,21
+217,Telangana,Medak,Ramayampet,199,2022-01-06,2023-05-05,2,21
+218,Telangana,Medak,Sadasivpet,1255,2021-12-02,2025-11-03,2,21
+219,Telangana,Medak,Sadasivpet APMC,17,2025-12-02,2026-04-18,2,21
+220,Telangana,Medak,Sangareddy,699,2021-12-03,2024-10-03,2,21
+221,Telangana,Medak,Siddipet,1091,2021-12-01,2025-11-03,2,21
+222,Telangana,Medak,Siddipet (Rythu Bazar),322,2021-12-03,2024-08-05,2,21
+223,Telangana,Medak,Siddipet APMC,3,2026-04-15,2026-04-20,2,21
+224,Telangana,Medak,Togguta,585,2022-01-01,2023-10-06,2,21
+225,Telangana,Medak,Vantamamidi,503,2022-03-03,2025-11-05,2,21
+226,Telangana,Medak,Zaheerabad,541,2021-12-01,2025-11-03,2,21
+227,Telangana,Medak,Zaheerabad APMC,27,2025-12-04,2026-04-11,2,21
+228,Telangana,Nalgonda,Aler,18,2022-10-14,2025-05-13,2,22
+229,Telangana,Nalgonda,Bhongir,878,2021-12-01,2025-10-01,2,22
+230,Telangana,Nalgonda,Chandur,627,2022-01-01,2023-10-04,2,22
+231,Telangana,Nalgonda,Chandur (Mungodu),662,2021-12-02,2023-10-04,2,22
+232,Telangana,Nalgonda,Chityal,776,2021-12-02,2024-04-01,2,22
+233,Telangana,Nalgonda,Choutuppal,926,2021-12-02,2025-10-29,2,22
+234,Telangana,Nalgonda,Devarakonda,1567,2021-12-02,2025-11-02,2,22
+235,Telangana,Nalgonda,Devarakonda APMC,35,2025-12-05,2026-04-20,2,22
+236,Telangana,Nalgonda,Devarkonda (Dindi),1501,2021-12-02,2025-09-03,2,22
+237,Telangana,Nalgonda,Devarkonda (Mallepalli),1496,2021-12-02,2025-09-03,2,22
+238,Telangana,Nalgonda,Halia,978,2021-12-08,2024-04-04,2,22
+239,Telangana,Nalgonda,Huzumnagar (Garidepally),434,2024-07-03,2025-11-04,2,22
+240,Telangana,Nalgonda,Huzurnagar,1280,2021-12-06,2025-11-04,2,22
+241,Telangana,Nalgonda,Huzurnagar (Matampally),426,2024-07-03,2025-11-04,2,22
+242,Telangana,Nalgonda,Huzurnagar APMC,34,2025-12-03,2026-04-19,2,22
+243,Telangana,Nalgonda,Kodad,1326,2021-12-01,2025-10-25,2,22
+244,Telangana,Nalgonda,Miryalaguda,2035,2021-12-01,2025-11-03,2,22
+245,Telangana,Nalgonda,Miryalaguda APMC,34,2025-12-21,2026-04-14,2,22
+246,Telangana,Nalgonda,Miryalguda (Rythu Bazar),1162,2021-12-06,2024-06-10,2,22
+247,Telangana,Nalgonda,Mothkur,801,2021-12-01,2024-05-09,2,22
+248,Telangana,Nalgonda,Nakrekal,936,2021-12-03,2025-10-17,2,22
+249,Telangana,Nalgonda,Nalgonda,386,2021-12-02,2024-04-10,2,22
+250,Telangana,Nalgonda,Nalgonda APMC,4,2026-03-28,2026-04-19,2,22
+251,Telangana,Nalgonda,Neredcherla,1265,2021-12-02,2025-11-02,2,22
+252,Telangana,Nalgonda,Neredcherla APMC,25,2025-12-05,2026-04-20,2,22
+253,Telangana,Nalgonda,Nidamanoor,630,2021-12-03,2025-11-02,2,22
+254,Telangana,Nalgonda,Ramannapet,973,2021-12-02,2024-11-29,2,22
+255,Telangana,Nalgonda,Suryapeta,2960,2021-12-01,2025-11-04,2,22
+256,Telangana,Nalgonda,Suryapeta APMC,141,2025-12-04,2026-04-20,2,22
+257,Telangana,Nalgonda,Thungathurthy,405,2022-11-28,2025-11-05,2,22
+258,Telangana,Nalgonda,Tirumalagiri,2144,2021-12-02,2025-11-04,2,22
+259,Telangana,Nalgonda,Tirumalagiri APMC,18,2026-02-18,2026-04-18,2,22
+260,Telangana,Nalgonda,Venkateswarnagar,1695,2021-12-02,2025-10-28,2,22
+261,Telangana,Nalgonda,Venkateswarnagar (Chintapalli),694,2021-12-02,2025-04-27,2,22
+262,Telangana,Nalgonda,Venkateswarnagar APMC,3,2026-03-28,2026-04-09,2,22
+263,Telangana,Nalgonda,Voligonda,989,2021-12-02,2024-11-29,2,22
+264,Telangana,Nizamabad,Armoor,793,2021-12-01,2024-04-03,2,23
+265,Telangana,Nizamabad,Banswada,863,2021-12-01,2024-04-02,2,23
+266,Telangana,Nizamabad,Bhiknoor,777,2021-12-01,2024-04-06,2,23
+267,Telangana,Nizamabad,Bichkunda,941,2021-12-09,2024-04-04,2,23
+268,Telangana,Nizamabad,Bodhan,762,2021-12-02,2024-04-03,2,23
+269,Telangana,Nizamabad,Gandhari,615,2021-12-10,2023-10-09,2,23
+270,Telangana,Nizamabad,Kamareddy,694,2021-12-09,2024-04-01,2,23
+271,Telangana,Nizamabad,Madnoor,13,2021-12-19,2022-10-01,2,23
+272,Telangana,Nizamabad,Nizamabad,719,2021-12-02,2025-11-05,2,23
+273,Telangana,Nizamabad,Nizamabad APMC,6,2025-12-04,2025-12-31,2,23
+274,Telangana,Nizamabad,Pitlam,752,2021-12-02,2024-04-03,2,23
+275,Telangana,Nizamabad,Varni,268,2021-12-04,2023-08-24,2,23
+276,Telangana,Nizamabad,Yellareddy,589,2021-12-02,2024-04-03,2,23
+277,Telangana,Rajanna Siricilla,Boinpalli APMC,1,2025-12-09,2025-12-09,2,24
+278,Telangana,Rajanna Siricilla,Konaraopet APMC,1,2026-04-16,2026-04-16,2,24
+279,Telangana,Ranga Reddy,Chevella,1017,2022-02-20,2025-11-01,2,25
+280,Telangana,Ranga Reddy,Chevella APMC,50,2025-12-03,2026-04-19,2,25
+281,Telangana,Ranga Reddy,Ibrahimputnam,756,2021-12-03,2025-10-18,2,25
+282,Telangana,Ranga Reddy,Kukatpally (Rythu Bazar),1736,2021-12-02,2025-11-04,2,25
+283,Telangana,Ranga Reddy,"Kukatpally,RBZ APMC",57,2026-01-09,2026-04-19,2,25
+284,Telangana,Ranga Reddy,Marapally,67,2022-01-03,2025-10-28,2,25
+285,Telangana,Ranga Reddy,Medchal,1388,2021-12-02,2024-04-04,2,25
+286,Telangana,Ranga Reddy,Mehndipatnam (Rythu Bazar),3081,2021-12-03,2025-11-05,2,25
+287,Telangana,Ranga Reddy,Pargi,656,2022-01-14,2025-10-17,2,25
+288,Telangana,Ranga Reddy,Pargi APMC,8,2025-12-05,2026-02-14,2,25
+289,Telangana,Ranga Reddy,"Ramakrisnapuram,RBZ",993,2022-10-10,2024-07-05,2,25
+290,Telangana,Ranga Reddy,Sardarnagar,396,2021-12-02,2024-07-19,2,25
+291,Telangana,Ranga Reddy,Shankarapally,196,2021-12-04,2025-07-15,2,25
+292,Telangana,Ranga Reddy,Tanduru,572,2022-01-03,2025-11-04,2,25
+293,Telangana,Ranga Reddy,Tanduru APMC,11,2025-12-03,2026-04-16,2,25
+294,Telangana,Ranga Reddy,Vikarabad,351,2021-12-09,2025-02-03,2,25
+295,Telangana,Vikarabad,Dharur APMC,1,2026-04-18,2026-04-18,2,26
+296,Telangana,Warangal,Cherial,845,2021-12-03,2025-05-21,2,27
+297,Telangana,Warangal,Ghanpur,378,2021-12-02,2025-10-22,2,27
+298,Telangana,Warangal,Hanmarkonda (Rythu Bazar),979,2021-12-03,2024-11-23,2,27
+299,Telangana,Warangal,Jangaon,1226,2022-01-01,2025-11-02,2,27
+300,Telangana,Warangal,Jangaon APMC,14,2025-12-04,2026-01-20,2,27
+301,Telangana,Warangal,Kesamudram,1491,2021-12-02,2025-10-28,2,27
+302,Telangana,Warangal,Kesamudram APMC,32,2025-12-10,2026-04-16,2,27
+303,Telangana,Warangal,Kodakandal,10,2024-10-14,2025-09-26,2,27
+304,Telangana,Warangal,Mahabubabad,934,2021-12-14,2024-12-17,2,27
+305,Telangana,Warangal,Mulugu,168,2022-04-08,2024-11-21,2,27
+306,Telangana,Warangal,Mulugu APMC,1,2026-04-17,2026-04-17,2,27
+307,Telangana,Warangal,Narsampet,624,2022-02-03,2025-11-03,2,27
+308,Telangana,Warangal,Narsampet (Nekonda),19,2024-09-18,2024-10-29,2,27
+309,Telangana,Warangal,Narsampet APMC,8,2026-03-14,2026-04-19,2,27
+310,Telangana,Warangal,Thorrur,559,2021-12-01,2024-03-30,2,27
+311,Telangana,Warangal,Warangal,3982,2022-01-03,2025-11-05,2,27
+312,Telangana,Warangal,Warangal APMC,107,2025-12-12,2026-04-19,2,27
+313,Telangana,Warangal,Wardhannapet,255,2021-12-01,2024-05-04,2,27

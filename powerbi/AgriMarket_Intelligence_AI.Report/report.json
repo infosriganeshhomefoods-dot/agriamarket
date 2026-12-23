@@ -1,0 +1,16 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.59\",\"type\":2}}}",
+  "layoutOptimization": 0,
+  "sections": [
+    { "name": "ReportSection01", "displayName": "01 Executive Command Centre", "ordinal": 0, "width": 1280, "height": 720 },
+    { "name": "ReportSection02", "displayName": "02 State & District Intelligence", "ordinal": 1, "width": 1280, "height": 720 },
+    { "name": "ReportSection03", "displayName": "03 Mandi Explorer", "ordinal": 2, "width": 1280, "height": 720 },
+    { "name": "ReportSection04", "displayName": "04 Crop Intelligence", "ordinal": 3, "width": 1280, "height": 720 },
+    { "name": "ReportSection05", "displayName": "05 Price Forecasting", "ordinal": 4, "width": 1280, "height": 720 },
+    { "name": "ReportSection06", "displayName": "06 AI & Explainability", "ordinal": 5, "width": 1280, "height": 720 },
+    { "name": "ReportSection07", "displayName": "07 Weather Intelligence", "ordinal": 6, "width": 1280, "height": 720 },
+    { "name": "ReportSection08", "displayName": "08 Supply & Arrival Analytics", "ordinal": 7, "width": 1280, "height": 720 },
+    { "name": "ReportSection09", "displayName": "09 Risk & Early Warning", "ordinal": 8, "width": 1280, "height": 720 },
+    { "name": "ReportSection10", "displayName": "10 Data Quality & Administration", "ordinal": 9, "width": 1280, "height": 720 }
+  ]
+}
