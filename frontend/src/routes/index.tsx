@@ -49,12 +49,53 @@ function Home() {
 
   return (
     <main>
+      <QuickAppBar />
       <Hero />
       <LiveMonitoringStrip live={live} />
       <CropStrip />
       <WorkedExample />
       <Journey />
     </main>
+  )
+}
+
+function QuickAppBar() {
+  const { t } = useLang()
+  const quickCards = [
+    { to: '/market', emoji: '🍅', title: { en: 'Live Prices', te: 'ధరలు' }, tag: 'AP & TG', bg: 'bg-orange-50 border-orange-200' },
+    { to: '/sell', emoji: '🚚', title: { en: 'Direct Sell', te: 'అమ్మకం' }, tag: '0% Fee', bg: 'bg-emerald-50 border-emerald-200' },
+    { to: '/health', emoji: '🌿', title: { en: 'Leaf AI', te: 'ఆరోగ్యం' }, tag: 'CNN + Soil', bg: 'bg-lime-50 border-lime-200' },
+    { to: '/storage', emoji: '❄️', title: { en: 'Cold Storage', te: 'నిల్వ' }, tag: 'Nearby', bg: 'bg-sky-50 border-sky-200' },
+    { to: '/insurance', emoji: '🛡️', title: { en: 'PMFBY', te: 'బీమా' }, tag: 'Assist', bg: 'bg-amber-50 border-amber-200' },
+    { to: '/analytics', emoji: '📊', title: { en: 'Power BI', te: 'అనలిటిక్స్' }, tag: '10 Pages', bg: 'bg-purple-50 border-purple-200' },
+  ] as const
+
+  return (
+    <section className="border-b bg-background px-4 py-3 sm:px-6">
+      <div className="mx-auto max-w-content">
+        <p className="mb-2 text-xs font-bold uppercase tracking-wider text-muted-foreground">
+          {t({ en: "What's on your farm today?", te: 'ఈ రోజు మీ పంటకు ఏమి కావాలి?' })}
+        </p>
+        <div className="flex gap-2.5 overflow-x-auto pb-1">
+          {quickCards.map((c) => (
+            <Link
+              key={c.to}
+              to={c.to}
+              className={cn(
+                'flex min-w-[104px] shrink-0 flex-col items-center rounded-2xl border px-3 py-2.5 text-center shadow-xs transition-transform active:scale-95',
+                c.bg,
+              )}
+            >
+              <span className="text-2xl leading-none">{c.emoji}</span>
+              <span className="mt-1.5 text-xs font-bold text-foreground">{t(c.title)}</span>
+              <span className="mt-0.5 rounded-full bg-white/80 px-2 py-0.5 text-[10px] font-semibold text-muted-foreground">
+                {c.tag}
+              </span>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
   )
 }
 

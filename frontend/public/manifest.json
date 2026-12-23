@@ -1,0 +1,16 @@
+{
+  "name": "AgriMarket Intelligence AI 2.0",
+  "short_name": "AgriMarket AI",
+  "description": "Real-time & 5-year mandi price forecasts, direct selling, and crop health for Andhra Pradesh & Telangana.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#fc8019",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

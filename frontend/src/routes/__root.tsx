@@ -4,7 +4,7 @@ import { Toaster } from '@/components/ui/sonner'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { NotFoundPage } from '@/components/error-pages'
 import { AiChatbot } from '@/components/site/AiChatbot'
-import { DashboardSidebar, SiteFooter, SiteHeader } from '@/components/site/shell'
+import { DashboardSidebar, MobileBottomNav, SiteFooter, SiteHeader } from '@/components/site/shell'
 import { AuthProvider } from '@/lib/auth'
 import { LangSync } from '@/lib/i18n'
 
@@ -33,6 +33,14 @@ export const Route = createRootRoute({
         content: siteDescription,
       },
       {
+        name: 'theme-color',
+        content: '#fc8019',
+      },
+      {
+        name: 'apple-mobile-web-app-capable',
+        content: 'yes',
+      },
+      {
         property: 'og:title',
         content: siteName,
       },
@@ -55,6 +63,10 @@ export const Route = createRootRoute({
         type: 'image/svg+xml',
         href: '/favicon.svg',
       },
+      {
+        rel: 'manifest',
+        href: '/manifest.json',
+      },
     ],
   }),
   shellComponent: RootDocument,
@@ -72,11 +84,12 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           <TooltipProvider>
             <LangSync />
             <SiteHeader />
-            <div className="min-h-[calc(100vh-8rem)] lg:grid lg:grid-cols-[248px_1fr]">
+            <div className="min-h-[calc(100vh-8rem)] pb-20 lg:grid lg:grid-cols-[248px_1fr] lg:pb-0">
               <DashboardSidebar />
               <div className="min-w-0">{children}</div>
             </div>
             <SiteFooter />
+            <MobileBottomNav />
             <AiChatbot />
           </TooltipProvider>
         </AuthProvider>

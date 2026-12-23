@@ -6,6 +6,7 @@ import {
   Building2,
   Home,
   Leaf,
+  MapPin,
   Menu,
   ShieldCheck,
   Store,
@@ -125,16 +126,16 @@ export function SiteHeader() {
   const { lang, t } = useLang()
   const { user, clearSession } = useAuth()
   return (
-    <header className="bg-brinjal text-white shadow-sm">
-      <div className="mx-auto flex max-w-full flex-wrap items-center justify-between gap-3 px-4 py-2 sm:px-6">
+    <header className="sticky top-0 z-30 bg-brinjal text-white shadow-sm">
+      <div className="mx-auto flex max-w-full flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6">
         <Link
           to="/"
-          className="flex min-h-11 items-center gap-2.5 rounded-sm text-lg font-bold outline-none focus-visible:ring-2 focus-visible:ring-marigold sm:text-xl"
+          className="flex min-h-11 items-center gap-2.5 rounded-sm text-base font-bold outline-none focus-visible:ring-2 focus-visible:ring-marigold sm:text-xl"
         >
           <img src="/favicon.svg" alt="" className="size-7" />
-          <span>AgriMarket Intelligence AI</span>
+          <span>AgriMarket AI</span>
         </Link>
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="flex flex-wrap items-center gap-2 sm:gap-3">
           <div className="flex items-center gap-2 text-xs">
             {user ? (
               <>
@@ -183,7 +184,46 @@ export function SiteHeader() {
           </div>
         </div>
       </div>
+      <Link
+        to="/market"
+        className="flex items-center justify-between border-t border-white/10 bg-black/15 px-4 py-1.5 text-xs text-white/90 lg:hidden"
+      >
+        <span className="flex items-center gap-1.5 font-medium">
+          <MapPin className="size-3.5 text-marigold" />
+          {t({ en: 'Andhra Pradesh & Telangana · Live Mandis', te: 'ఆంధ్రప్రదేశ్ & తెలంగాణ · లైవ్ మార్కెట్లు' })}
+        </span>
+        <span className="font-semibold text-marigold">{t({ en: 'Switch', te: 'మార్చండి' })} ›</span>
+      </Link>
     </header>
+  )
+}
+
+const MOBILE_TABS = [
+  { to: '/', label: { en: 'Home', te: 'హోమ్' }, icon: Home },
+  { to: '/market', label: s.navMarket, icon: TrendingUp },
+  { to: '/sell', label: s.navSell, icon: Store },
+  { to: '/health', label: s.navHealth, icon: Leaf },
+  { to: '/analytics', label: { en: 'BI', te: 'BI' }, icon: BarChart3 },
+] as const
+
+export function MobileBottomNav() {
+  const { t } = useLang()
+  return (
+    <nav
+      aria-label="Mobile navigation"
+      className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t bg-background/95 px-1 py-1 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.08)] lg:hidden"
+    >
+      {MOBILE_TABS.map(({ to, label, icon: Icon }) => (
+        <Link
+          key={to}
+          to={to}
+          className="flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 text-[11px] font-medium text-muted-foreground transition-colors aria-[current=page]:bg-[#fc8019]/15 aria-[current=page]:font-bold aria-[current=page]:text-[#e06300]"
+        >
+          <Icon className="size-5" />
+          <span>{t(label)}</span>
+        </Link>
+      ))}
+    </nav>
   )
 }
 
