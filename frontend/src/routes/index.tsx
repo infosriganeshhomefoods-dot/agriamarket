@@ -24,16 +24,32 @@ type LiveMonitor = {
   latestWeather: Array<{ district: string; tempMin: number; tempMax: number; rainfallMm: number }>
 }
 
+type TickerItem = {
+  state: string
+  commodity: string
+  modalPrice: number
+  market: string
+  date: string
+}
+
 function Home() {
   const [live, setLive] = useState<LiveMonitor | null>(null)
+  const [ticker, setTicker] = useState<TickerItem[]>([])
 
   useEffect(() => {
     let active = true
     const poll = async () => {
       try {
-        const res = await fetch(`${API_BASE}/monitoring/live`)
+        const [res, tRes] = await Promise.all([
+          fetch(`${API_BASE}/monitoring/live`),
+          fetch(`${API_BASE}/mandi/ticker`),
+        ])
         if (res.ok && active) {
           setLive((await res.json()) as LiveMonitor)
+        }
+        if (tRes.ok && active) {
+          const tJson = (await tRes.json()) as { items?: TickerItem[] }
+          setTicker(tJson.items ?? [])
         }
       } catch {
         // Keep UI usable when backend is stopped
@@ -50,6 +66,23 @@ function Home() {
   return (
     <main>
       <QuickAppBar />
+      {ticker.length > 0 && (
+        <div className="border-b bg-amber-50/70 px-4 py-2">
+          <div className="mx-auto flex max-w-content gap-3 overflow-x-auto text-xs">
+            <span className="shrink-0 font-bold text-amber-900">LIVE MANDI TICKER:</span>
+            {ticker.map((t) => (
+              <Link
+                key={`${t.state}-${t.commodity}`}
+                to="/market"
+                className="shrink-0 rounded-full border border-amber-200 bg-white px-2.5 py-0.5 font-medium hover:bg-amber-100"
+              >
+                {t.commodity.toUpperCase()} ({t.state === 'Andhra Pradesh' ? 'AP' : 'TG'}):{' '}
+                <strong className="text-emerald-800">{rupees(t.modalPrice)}/q</strong>
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
       <Hero />
       <LiveMonitoringStrip live={live} />
       <CropStrip />

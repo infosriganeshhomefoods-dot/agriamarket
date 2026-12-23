@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { Bell, RefreshCw, Trash2, TrendingUp } from 'lucide-react'
+import { Bell, Download, RefreshCw, Trash2, TrendingUp } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { API_BASE } from '@/lib/auth'
 import { rupees } from '@/lib/format'
@@ -113,6 +113,8 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
   const [alerts, setAlerts] = useState<PriceAlertItem[]>([])
   const [alertTarget, setAlertTarget] = useState('2500')
   const [alertState, setAlertState] = useState<'Andhra Pradesh' | 'Telangana'>('Andhra Pradesh')
+  const [qtyQuintals, setQtyQuintals] = useState('20')
+  const [transportRs, setTransportRs] = useState('1500')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [uiRefreshedAt, setUiRefreshedAt] = useState<string | null>(null)
@@ -259,6 +261,26 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
     if (res.ok) void loadBoard()
   }
 
+  const exportCsv = () => {
+    if (rows.length === 0) return
+    const headers = ['State', 'District', 'Mandi', 'Crop', 'Variety', 'MinPrice', 'MaxPrice', 'ModalPrice', 'Date', 'Source']
+    const lines = [
+      headers.join(','),
+      ...rows.map((r) =>
+        [r.state, r.district, r.market, r.commodity, r.variety, r.minPrice, r.maxPrice, r.modalPrice, r.date.slice(0, 10), r.classification]
+          .map((v) => `"${String(v).replace(/"/g, '""')}"`)
+          .join(','),
+      ),
+    ]
+    const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = `agrimarket_${crop}_${stateFilter.replace(/\s+/g, '_')}_${viewMode}.csv`
+    a.click()
+    URL.revokeObjectURL(url)
+  }
+
   const stateHeading = stateFilter === 'all' ? 'Andhra Pradesh & Telangana' : stateFilter
   const apDistricts = summary?.districtCountByState?.['Andhra Pradesh'] ?? 0
   const tgDistricts = summary?.districtCountByState?.Telangana ?? 0
@@ -333,6 +355,9 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
           <Button type="button" size="sm" variant="outline" onClick={() => void loadBoard()} disabled={loading}>
             <RefreshCw className={`size-3.5 ${loading ? 'animate-spin' : ''}`} /> Refresh
           </Button>
+          <Button type="button" size="sm" variant="outline" onClick={exportCsv} disabled={rows.length === 0}>
+            <Download className="size-3.5" /> CSV
+          </Button>
         </div>
       </div>
 
@@ -376,24 +401,56 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
 
       {bestMandis.length > 0 && (
         <div className="mt-5 rounded-xl border bg-emerald-50/50 p-4">
-          <h3 className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-900">
-            <TrendingUp className="size-4 text-emerald-700" />
-            Top Paying Mandis Right Now ({crop.toUpperCase()})
-          </h3>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-900">
+              <TrendingUp className="size-4 text-emerald-700" />
+              Top Paying Mandis &amp; Net Take-Home ({crop.toUpperCase()})
+            </h3>
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <label className="flex items-center gap-1">
+                <span className="text-muted-foreground">Qty (q):</span>
+                <input
+                  type="number"
+                  min="1"
+                  value={qtyQuintals}
+                  onChange={(e) => setQtyQuintals(e.target.value)}
+                  className="h-7 w-16 rounded border bg-background px-1.5 tabular-nums"
+                />
+              </label>
+              <label className="flex items-center gap-1">
+                <span className="text-muted-foreground">Transport ₹:</span>
+                <input
+                  type="number"
+                  min="0"
+                  value={transportRs}
+                  onChange={(e) => setTransportRs(e.target.value)}
+                  className="h-7 w-20 rounded border bg-background px-1.5 tabular-nums"
+                />
+              </label>
+            </div>
+          </div>
           <div className="mt-2.5 grid gap-2.5 sm:grid-cols-3">
-            {bestMandis.map((m, idx) => (
-              <div key={`${m.state}-${m.market}`} className="rounded-xl border bg-background p-3 shadow-xs">
-                <div className="flex items-center justify-between text-[11px] text-muted-foreground">
-                  <span>#{idx + 1} · {m.state}</span>
-                  <span className="font-semibold text-emerald-700">
-                    {m.spreadAboveAvg >= 0 ? `+${rupees(m.spreadAboveAvg)}` : rupees(m.spreadAboveAvg)} vs avg
-                  </span>
+            {bestMandis.map((m, idx) => {
+              const qVal = Math.max(1, Number(qtyQuintals) || 20)
+              const tVal = Math.max(0, Number(transportRs) || 0)
+              const netEst = Math.round(m.modalPrice * qVal - tVal)
+              return (
+                <div key={`${m.state}-${m.market}`} className="rounded-xl border bg-background p-3 shadow-xs">
+                  <div className="flex items-center justify-between text-[11px] text-muted-foreground">
+                    <span>#{idx + 1} · {m.state}</span>
+                    <span className="font-semibold text-emerald-700">
+                      {m.spreadAboveAvg >= 0 ? `+${rupees(m.spreadAboveAvg)}` : rupees(m.spreadAboveAvg)} vs avg
+                    </span>
+                  </div>
+                  <p className="mt-1 text-sm font-bold">{m.market}</p>
+                  <p className="text-xs text-muted-foreground">{m.district} · {m.variety}</p>
+                  <p className="mt-1.5 text-base font-extrabold text-emerald-800 tabular-nums">{rupees(m.modalPrice)}/q</p>
+                  <p className="mt-0.5 text-[11px] font-medium text-muted-foreground tabular-nums">
+                    Est. Net ({qVal}q): <strong className="text-foreground">{rupees(netEst)}</strong>
+                  </p>
                 </div>
-                <p className="mt-1 text-sm font-bold">{m.market}</p>
-                <p className="text-xs text-muted-foreground">{m.district} · {m.variety}</p>
-                <p className="mt-1.5 text-base font-extrabold text-emerald-800 tabular-nums">{rupees(m.modalPrice)}/q</p>
-              </div>
-            ))}
+              )
+            })}
           </div>
         </div>
       )}

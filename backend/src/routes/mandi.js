@@ -54,6 +54,40 @@ router.get('/mandi/prices', async (req, res, next) => {
   }
 });
 
+router.get('/mandi/ticker', async (_req, res, next) => {
+  try {
+    const filter = {
+      classification: mongoose.trusted({ $in: ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API'] }),
+    };
+    const items = await Price.aggregate([
+      { $match: filter },
+      { $sort: { date: -1 } },
+      {
+        $group: {
+          _id: { state: '$state', commodity: '$commodity' },
+          modalPrice: { $first: '$modalPrice' },
+          market: { $first: '$market' },
+          date: { $first: '$date' },
+        },
+      },
+      {
+        $project: {
+          _id: 0,
+          state: '$_id.state',
+          commodity: '$_id.commodity',
+          modalPrice: 1,
+          market: 1,
+          date: 1,
+        },
+      },
+      { $sort: { commodity: 1, state: 1 } },
+    ]);
+    return res.json({ items });
+  } catch (err) {
+    return next(err);
+  }
+});
+
 router.get('/mandi/best-mandis', async (req, res, next) => {
   try {
     const filter = buildFilter(req.query);
