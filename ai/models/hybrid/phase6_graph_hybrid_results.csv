@@ -1,0 +1,41 @@
+state,crop,model,horizon,mae,rmse,coverage_80,mlflow_run_id
+Andhra Pradesh,chilli,GraphWaveNet_Geo,30,3001.11,3976.68,51.76,aed72182ff2f434c839f5faba6e6f9e1
+Andhra Pradesh,maize,GraphWaveNet_Geo,30,194.21,268.89,54.47,aed72182ff2f434c839f5faba6e6f9e1
+Andhra Pradesh,onion,GraphWaveNet_Geo,30,304.43,390.54,60.96,aed72182ff2f434c839f5faba6e6f9e1
+Andhra Pradesh,paddy,GraphWaveNet_Geo,30,73.62,134.33,65.06,aed72182ff2f434c839f5faba6e6f9e1
+Andhra Pradesh,tomato,GraphWaveNet_Geo,30,715.41,1014.02,72.27,aed72182ff2f434c839f5faba6e6f9e1
+Telangana,chilli,GraphWaveNet_Geo,30,2867.13,4599.7,40.61,aed72182ff2f434c839f5faba6e6f9e1
+Telangana,maize,GraphWaveNet_Geo,30,176.98,230.53,35.84,aed72182ff2f434c839f5faba6e6f9e1
+Telangana,onion,GraphWaveNet_Geo,30,214.67,286.85,78.49,aed72182ff2f434c839f5faba6e6f9e1
+Telangana,paddy,GraphWaveNet_Geo,30,80.98,134.1,56.54,aed72182ff2f434c839f5faba6e6f9e1
+Telangana,tomato,GraphWaveNet_Geo,30,504.25,713.78,72.94,aed72182ff2f434c839f5faba6e6f9e1
+Andhra Pradesh,chilli,GraphWaveNet_Corr,30,2980.71,3912.85,55.25,82779a74c8814c64af750d73d6040d2c
+Andhra Pradesh,maize,GraphWaveNet_Corr,30,200.88,271.02,54.84,82779a74c8814c64af750d73d6040d2c
+Andhra Pradesh,onion,GraphWaveNet_Corr,30,312.01,391.22,63.5,82779a74c8814c64af750d73d6040d2c
+Andhra Pradesh,paddy,GraphWaveNet_Corr,30,79.43,135.83,70.25,82779a74c8814c64af750d73d6040d2c
+Andhra Pradesh,tomato,GraphWaveNet_Corr,30,726.76,1016.5,82.32,82779a74c8814c64af750d73d6040d2c
+Telangana,chilli,GraphWaveNet_Corr,30,2875.23,4595.65,45.37,82779a74c8814c64af750d73d6040d2c
+Telangana,maize,GraphWaveNet_Corr,30,174.61,228.47,38.48,82779a74c8814c64af750d73d6040d2c
+Telangana,onion,GraphWaveNet_Corr,30,215.58,287.64,81.37,82779a74c8814c64af750d73d6040d2c
+Telangana,paddy,GraphWaveNet_Corr,30,101.85,148.35,38.56,82779a74c8814c64af750d73d6040d2c
+Telangana,tomato,GraphWaveNet_Corr,30,507.22,719.23,74.41,82779a74c8814c64af750d73d6040d2c
+Andhra Pradesh,chilli,GraphWaveNet_Combined,30,2726.66,3752.95,49.61,27af1c19516b476c90b86ba2cc86ad77
+Andhra Pradesh,maize,GraphWaveNet_Combined,30,243.65,296.63,28.54,27af1c19516b476c90b86ba2cc86ad77
+Andhra Pradesh,onion,GraphWaveNet_Combined,30,304.5,372.74,63.68,27af1c19516b476c90b86ba2cc86ad77
+Andhra Pradesh,paddy,GraphWaveNet_Combined,30,69.48,133.22,67.2,27af1c19516b476c90b86ba2cc86ad77
+Andhra Pradesh,tomato,GraphWaveNet_Combined,30,882.55,1296.11,70.78,27af1c19516b476c90b86ba2cc86ad77
+Telangana,chilli,GraphWaveNet_Combined,30,3242.72,4963.86,41.75,27af1c19516b476c90b86ba2cc86ad77
+Telangana,maize,GraphWaveNet_Combined,30,181.28,238.76,33.46,27af1c19516b476c90b86ba2cc86ad77
+Telangana,onion,GraphWaveNet_Combined,30,356.44,415.63,39.41,27af1c19516b476c90b86ba2cc86ad77
+Telangana,paddy,GraphWaveNet_Combined,30,84.48,134.84,49.25,27af1c19516b476c90b86ba2cc86ad77
+Telangana,tomato,GraphWaveNet_Combined,30,568.4,747.34,63.26,27af1c19516b476c90b86ba2cc86ad77
+Andhra Pradesh,chilli,Hybrid_TFT_GraphWaveNet,30,3752.67,4469.04,16.09,79620c46607244db9b5a81360dd63628
+Andhra Pradesh,maize,Hybrid_TFT_GraphWaveNet,30,289.68,334.46,14.81,79620c46607244db9b5a81360dd63628
+Andhra Pradesh,onion,Hybrid_TFT_GraphWaveNet,30,557.25,639.93,14.49,79620c46607244db9b5a81360dd63628
+Andhra Pradesh,paddy,Hybrid_TFT_GraphWaveNet,30,68.41,131.12,79.75,79620c46607244db9b5a81360dd63628
+Andhra Pradesh,tomato,Hybrid_TFT_GraphWaveNet,30,836.46,1267.13,46.24,79620c46607244db9b5a81360dd63628
+Telangana,chilli,Hybrid_TFT_GraphWaveNet,30,3297.64,5087.52,21.99,79620c46607244db9b5a81360dd63628
+Telangana,maize,Hybrid_TFT_GraphWaveNet,30,167.35,218.28,22.91,79620c46607244db9b5a81360dd63628
+Telangana,onion,Hybrid_TFT_GraphWaveNet,30,633.01,968.69,53.22,79620c46607244db9b5a81360dd63628
+Telangana,paddy,Hybrid_TFT_GraphWaveNet,30,81.35,145.6,50.04,79620c46607244db9b5a81360dd63628
+Telangana,tomato,Hybrid_TFT_GraphWaveNet,30,496.75,687.18,45.37,79620c46607244db9b5a81360dd63628

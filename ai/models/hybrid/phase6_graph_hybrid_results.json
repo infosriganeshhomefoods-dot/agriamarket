@@ -1,0 +1,419 @@
+{
+  "generated_at": "2026-12-23T17:40:03.806728+00:00",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "horizon": 30,
+  "summary_mean_mae": {
+    "GraphWaveNet_Combined": 866.02,
+    "GraphWaveNet_Corr": 817.43,
+    "GraphWaveNet_Geo": 813.28,
+    "Hybrid_TFT_GraphWaveNet": 1018.06
+  },
+  "summary_coverage_80": {
+    "GraphWaveNet_Combined": 50.69,
+    "GraphWaveNet_Corr": 60.44,
+    "GraphWaveNet_Geo": 58.89,
+    "Hybrid_TFT_GraphWaveNet": 36.49
+  },
+  "results": [
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 3001.11,
+      "rmse": 3976.68,
+      "coverage_80": 51.76,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 194.21,
+      "rmse": 268.89,
+      "coverage_80": 54.47,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 304.43,
+      "rmse": 390.54,
+      "coverage_80": 60.96,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 73.62,
+      "rmse": 134.33,
+      "coverage_80": 65.06,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 715.41,
+      "rmse": 1014.02,
+      "coverage_80": 72.27,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 2867.13,
+      "rmse": 4599.7,
+      "coverage_80": 40.61,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 176.98,
+      "rmse": 230.53,
+      "coverage_80": 35.84,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 214.67,
+      "rmse": 286.85,
+      "coverage_80": 78.49,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 80.98,
+      "rmse": 134.1,
+      "coverage_80": 56.54,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "model": "GraphWaveNet_Geo",
+      "horizon": 30,
+      "mae": 504.25,
+      "rmse": 713.78,
+      "coverage_80": 72.94,
+      "mlflow_run_id": "aed72182ff2f434c839f5faba6e6f9e1"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 2980.71,
+      "rmse": 3912.85,
+      "coverage_80": 55.25,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 200.88,
+      "rmse": 271.02,
+      "coverage_80": 54.84,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 312.01,
+      "rmse": 391.22,
+      "coverage_80": 63.5,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 79.43,
+      "rmse": 135.83,
+      "coverage_80": 70.25,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 726.76,
+      "rmse": 1016.5,
+      "coverage_80": 82.32,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 2875.23,
+      "rmse": 4595.65,
+      "coverage_80": 45.37,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 174.61,
+      "rmse": 228.47,
+      "coverage_80": 38.48,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 215.58,
+      "rmse": 287.64,
+      "coverage_80": 81.37,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 101.85,
+      "rmse": 148.35,
+      "coverage_80": 38.56,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "model": "GraphWaveNet_Corr",
+      "horizon": 30,
+      "mae": 507.22,
+      "rmse": 719.23,
+      "coverage_80": 74.41,
+      "mlflow_run_id": "82779a74c8814c64af750d73d6040d2c"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 2726.66,
+      "rmse": 3752.95,
+      "coverage_80": 49.61,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 243.65,
+      "rmse": 296.63,
+      "coverage_80": 28.54,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 304.5,
+      "rmse": 372.74,
+      "coverage_80": 63.68,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 69.48,
+      "rmse": 133.22,
+      "coverage_80": 67.2,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 882.55,
+      "rmse": 1296.11,
+      "coverage_80": 70.78,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 3242.72,
+      "rmse": 4963.86,
+      "coverage_80": 41.75,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 181.28,
+      "rmse": 238.76,
+      "coverage_80": 33.46,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 356.44,
+      "rmse": 415.63,
+      "coverage_80": 39.41,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 84.48,
+      "rmse": 134.84,
+      "coverage_80": 49.25,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "model": "GraphWaveNet_Combined",
+      "horizon": 30,
+      "mae": 568.4,
+      "rmse": 747.34,
+      "coverage_80": 63.26,
+      "mlflow_run_id": "27af1c19516b476c90b86ba2cc86ad77"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "chilli",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 3752.67,
+      "rmse": 4469.04,
+      "coverage_80": 16.09,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "maize",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 289.68,
+      "rmse": 334.46,
+      "coverage_80": 14.81,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "onion",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 557.25,
+      "rmse": 639.93,
+      "coverage_80": 14.49,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "paddy",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 68.41,
+      "rmse": 131.12,
+      "coverage_80": 79.75,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "crop": "tomato",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 836.46,
+      "rmse": 1267.13,
+      "coverage_80": 46.24,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    },
+    {
+      "state": "Telangana",
+      "crop": "chilli",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 3297.64,
+      "rmse": 5087.52,
+      "coverage_80": 21.99,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    },
+    {
+      "state": "Telangana",
+      "crop": "maize",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 167.35,
+      "rmse": 218.28,
+      "coverage_80": 22.91,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    },
+    {
+      "state": "Telangana",
+      "crop": "onion",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 633.01,
+      "rmse": 968.69,
+      "coverage_80": 53.22,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    },
+    {
+      "state": "Telangana",
+      "crop": "paddy",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 81.35,
+      "rmse": 145.6,
+      "coverage_80": 50.04,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    },
+    {
+      "state": "Telangana",
+      "crop": "tomato",
+      "model": "Hybrid_TFT_GraphWaveNet",
+      "horizon": 30,
+      "mae": 496.75,
+      "rmse": 687.18,
+      "coverage_80": 45.37,
+      "mlflow_run_id": "79620c46607244db9b5a81360dd63628"
+    }
+  ]
+}
