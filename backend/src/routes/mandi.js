@@ -54,6 +54,36 @@ router.get('/mandi/prices', async (req, res, next) => {
   }
 });
 
+router.get('/mandi/best-mandis', async (req, res, next) => {
+  try {
+    const filter = buildFilter(req.query);
+    const rows = await Price.find(filter).sort({ date: -1, modalPrice: -1 }).limit(100).lean();
+    if (rows.length === 0) return res.json({ avgModalPrice: null, items: [] });
+    const avgModalPrice = Math.round(rows.reduce((acc, r) => acc + r.modalPrice, 0) / rows.length);
+    const seen = new Set();
+    const top = [];
+    for (const r of rows.sort((a, b) => b.modalPrice - a.modalPrice)) {
+      const k = `${r.state}|${r.market}`;
+      if (seen.has(k)) continue;
+      seen.add(k);
+      top.push({
+        state: r.state,
+        district: r.district,
+        market: r.market,
+        commodity: r.commodity,
+        variety: r.variety,
+        modalPrice: r.modalPrice,
+        spreadAboveAvg: Math.round(r.modalPrice - avgModalPrice),
+        date: r.date,
+      });
+      if (top.length >= 3) break;
+    }
+    return res.json({ avgModalPrice, items: top });
+  } catch (err) {
+    return next(err);
+  }
+});
+
 router.get('/mandi/latest', async (req, res, next) => {
   try {
     const filter = buildFilter(req.query);

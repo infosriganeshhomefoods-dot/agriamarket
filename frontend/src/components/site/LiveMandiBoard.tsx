@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { RefreshCw } from 'lucide-react'
+import { Bell, RefreshCw, Trash2, TrendingUp } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { API_BASE } from '@/lib/auth'
 import { rupees } from '@/lib/format'
@@ -75,6 +75,28 @@ type WeatherForecast = {
   error?: string
 }
 
+type BestMandiItem = {
+  state: string
+  district: string
+  market: string
+  commodity: string
+  variety: string
+  modalPrice: number
+  spreadAboveAvg: number
+  date: string
+}
+
+type PriceAlertItem = {
+  _id: string
+  state: string
+  commodity: string
+  targetPrice: number
+  direction: 'above' | 'below'
+  currentPrice: number | null
+  market: string | null
+  triggered: boolean
+}
+
 export function LiveMandiBoard({ crop }: { crop: string }) {
   const [viewMode, setViewMode] = useState<'latest' | 'historical'>('latest')
   const [summary, setSummary] = useState<MandiSummary | null>(null)
@@ -87,6 +109,10 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
   const [stateComparison, setStateComparison] = useState<StateComparisonRow[]>([])
   const [historySeries, setHistorySeries] = useState<HistoryPoint[]>([])
   const [weather, setWeather] = useState<WeatherForecast | null>(null)
+  const [bestMandis, setBestMandis] = useState<BestMandiItem[]>([])
+  const [alerts, setAlerts] = useState<PriceAlertItem[]>([])
+  const [alertTarget, setAlertTarget] = useState('2500')
+  const [alertState, setAlertState] = useState<'Andhra Pradesh' | 'Telangana'>('Andhra Pradesh')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [uiRefreshedAt, setUiRefreshedAt] = useState<string | null>(null)
@@ -115,12 +141,14 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
         fetch(`${API_BASE}/mandi/prices?${q.toString()}`),
         fetch(`${API_BASE}/mandi/compare?${cmpQ.toString()}`),
         fetch(`${API_BASE}/weather/forecast`),
+        fetch(`${API_BASE}/mandi/best-mandis?commodity=${encodeURIComponent(crop)}&state=${encodeURIComponent(stateFilter)}`),
+        fetch(`${API_BASE}/alerts`),
       ]
       if (viewMode === 'historical') {
         requests.push(fetch(`${API_BASE}/mandi/history?${cmpQ.toString()}&commodity=${encodeURIComponent(crop)}`))
       }
 
-      const [sumRes, distRes, mktRes, priceRes, cmpRes, wxRes, histRes] = await Promise.all(requests)
+      const [sumRes, distRes, mktRes, priceRes, cmpRes, wxRes, bestRes, alertRes, histRes] = await Promise.all(requests)
       if (!sumRes.ok || !priceRes.ok) throw new Error('Backend mandi API unavailable')
 
       setSummary((await sumRes.json()) as MandiSummary)
@@ -140,6 +168,14 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
       }
       if (wxRes.ok) {
         setWeather((await wxRes.json()) as WeatherForecast)
+      }
+      if (bestRes.ok) {
+        const bJson = (await bestRes.json()) as { items?: BestMandiItem[] }
+        setBestMandis(bJson.items ?? [])
+      }
+      if (alertRes.ok) {
+        const aJson = (await alertRes.json()) as { items?: PriceAlertItem[] }
+        setAlerts(aJson.items ?? [])
       }
       if (histRes && histRes.ok) {
         const hJson = (await histRes.json()) as { series?: HistoryPoint[] }
@@ -206,6 +242,22 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
       tgPath: buildPath(tgMap),
     }
   }, [historySeries])
+
+  const createAlert = async () => {
+    const val = Number(alertTarget)
+    if (!(val > 0)) return
+    const res = await fetch(`${API_BASE}/alerts`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ state: alertState, commodity: crop, targetPrice: val, direction: 'above' }),
+    })
+    if (res.ok) void loadBoard()
+  }
+
+  const removeAlert = async (id: string) => {
+    const res = await fetch(`${API_BASE}/alerts/${id}`, { method: 'DELETE' })
+    if (res.ok) void loadBoard()
+  }
 
   const stateHeading = stateFilter === 'all' ? 'Andhra Pradesh & Telangana' : stateFilter
   const apDistricts = summary?.districtCountByState?.['Andhra Pradesh'] ?? 0
@@ -321,6 +373,87 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
           </div>
         </div>
       )}
+
+      {bestMandis.length > 0 && (
+        <div className="mt-5 rounded-xl border bg-emerald-50/50 p-4">
+          <h3 className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-900">
+            <TrendingUp className="size-4 text-emerald-700" />
+            Top Paying Mandis Right Now ({crop.toUpperCase()})
+          </h3>
+          <div className="mt-2.5 grid gap-2.5 sm:grid-cols-3">
+            {bestMandis.map((m, idx) => (
+              <div key={`${m.state}-${m.market}`} className="rounded-xl border bg-background p-3 shadow-xs">
+                <div className="flex items-center justify-between text-[11px] text-muted-foreground">
+                  <span>#{idx + 1} · {m.state}</span>
+                  <span className="font-semibold text-emerald-700">
+                    {m.spreadAboveAvg >= 0 ? `+${rupees(m.spreadAboveAvg)}` : rupees(m.spreadAboveAvg)} vs avg
+                  </span>
+                </div>
+                <p className="mt-1 text-sm font-bold">{m.market}</p>
+                <p className="text-xs text-muted-foreground">{m.district} · {m.variety}</p>
+                <p className="mt-1.5 text-base font-extrabold text-emerald-800 tabular-nums">{rupees(m.modalPrice)}/q</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <div className="mt-5 rounded-xl border bg-secondary/25 p-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h3 className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider">
+            <Bell className="size-4 text-[#fc8019]" />
+            Target Price Alerts ({crop.toUpperCase()})
+          </h3>
+          <div className="flex flex-wrap items-center gap-2">
+            <select
+              aria-label="Alert state"
+              value={alertState}
+              onChange={(e) => setAlertState(e.target.value as 'Andhra Pradesh' | 'Telangana')}
+              className="h-8 rounded border bg-background px-2 text-xs"
+            >
+              <option value="Andhra Pradesh">Andhra Pradesh</option>
+              <option value="Telangana">Telangana</option>
+            </select>
+            <input
+              type="number"
+              min="1"
+              aria-label="Target price INR per quintal"
+              value={alertTarget}
+              onChange={(e) => setAlertTarget(e.target.value)}
+              className="h-8 w-24 rounded border bg-background px-2 text-xs tabular-nums"
+              placeholder="₹/q"
+            />
+            <Button type="button" size="sm" onClick={() => void createAlert()}>
+              Set Alert
+            </Button>
+          </div>
+        </div>
+        {alerts.length > 0 && (
+          <div className="mt-3 flex flex-wrap gap-2">
+            {alerts.map((a) => (
+              <div
+                key={a._id}
+                className={`flex items-center gap-2 rounded-full border px-3 py-1 text-xs ${
+                  a.triggered ? 'border-emerald-500 bg-emerald-50 font-semibold text-emerald-900' : 'bg-background'
+                }`}
+              >
+                <span>
+                  {a.commodity.toUpperCase()} ({a.state}) ≥ {rupees(a.targetPrice)}
+                  {a.triggered && a.currentPrice != null ? ` · REACHED (${rupees(a.currentPrice)})` : ''}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => void removeAlert(a._id)}
+                  aria-label="Delete alert"
+                  className="text-muted-foreground hover:text-destructive"
+                >
+                  <Trash2 className="size-3.5" />
+                </button>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
 
       {viewMode === 'historical' && historicalChart.months.length > 0 && (
         <div className="mt-6 rounded border bg-background/60 p-4">
