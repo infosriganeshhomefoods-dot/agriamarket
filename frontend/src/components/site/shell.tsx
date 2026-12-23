@@ -188,15 +188,7 @@ export function SiteHeader() {
 }
 
 export function SiteFooter() {
-  const { t } = useLang()
-  return (
-    <footer className="border-t bg-background">
-      <div className="mx-auto grid max-w-content gap-3 px-4 py-10 text-sm text-muted-foreground sm:px-6 md:grid-cols-2 md:gap-12">
-        <p className="max-w-reading">{t(s.credit)}</p>
-        <p className="md:text-right">{t(s.credit2)}</p>
-      </div>
-    </footer>
-  )
+  return null
 }
 
 export function SampleNotice() {

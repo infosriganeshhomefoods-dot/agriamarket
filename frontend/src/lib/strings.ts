@@ -16,14 +16,6 @@ export const s = {
     en: 'Sample data. These are not real mandi prices or real buyers.',
     te: 'ఇది నమూనా సమాచారం. ఇవి నిజమైన మార్కెట్ ధరలు లేదా నిజమైన కొనుగోలుదారులు కాదు.',
   },
-  credit: {
-    en: 'A CSE (Data Science) project by S. Pravallika, guided by Mrs. G. Durvasi. Andhra Loyola Institute of Engineering and Technology.',
-    te: 'ఎస్. ప్రవల్లిక రూపొందించిన CSE (డేటా సైన్స్) ప్రాజెక్ట్. మార్గదర్శకులు: జి. దుర్వాసి. ఆంధ్ర లయోలా ఇన్‌స్టిట్యూట్ ఆఫ్ ఇంజనీరింగ్ అండ్ టెక్నాలజీ.',
-  },
-  credit2: {
-    en: 'Forecasts are estimates, not a promise of price or income.',
-    te: 'అంచనాలు కేవలం అంచనాలే. ధరకు లేదా ఆదాయానికి హామీ కాదు.',
-  },
 
   // Landing
   heroTitle: {
