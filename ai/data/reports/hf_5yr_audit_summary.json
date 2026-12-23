@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-23T05:57:10.338883+00:00",
+  "source_dataset": "DHIVAKARNAIDUSUNKARI/mandi-india-daily-prices-2001-2026",
+  "classification": "COMMUNITY_HISTORICAL",
+  "period": {
+    "start": "2021-12-01",
+    "end": "2026-12-20"
+  },
+  "schema": {
+    "State": "object",
+    "District": "object",
+    "Market": "object",
+    "Commodity": "object",
+    "Variety": "object",
+    "Grade": "object",
+    "Arrival_Date": "object",
+    "Min_Price": "float64",
+    "Max_Price": "float64",
+    "Modal_Price": "float64",
+    "Commodity_Code": "int64"
+  },
+  "yearly_stats": [
+    {
+      "year": 2021,
+      "file_bytes": 42202301,
+      "raw_rows": 3827438,
+      "ap_tg_rows": 66589,
+      "target_crop_rows": 21197,
+      "in_window_rows": 3092,
+      "invalid_dates": 0,
+      "invalid_prices": 14,
+      "valid_rows": 3078
+    },
+    {
+      "year": 2022,
+      "file_bytes": 49824082,
+      "raw_rows": 4476887,
+      "ap_tg_rows": 171020,
+      "target_crop_rows": 50635,
+      "in_window_rows": 50635,
+      "invalid_dates": 0,
+      "invalid_prices": 204,
+      "valid_rows": 50431
+    },
+    {
+      "year": 2023,
+      "file_bytes": 49297458,
+      "raw_rows": 4415064,
+      "ap_tg_rows": 170777,
+      "target_crop_rows": 49747,
+      "in_window_rows": 49747,
+      "invalid_dates": 0,
+      "invalid_prices": 144,
+      "valid_rows": 49603
+    },
+    {
+      "year": 2024,
+      "file_bytes": 69018866,
+      "raw_rows": 5527169,
+      "ap_tg_rows": 130131,
+      "target_crop_rows": 35600,
+      "in_window_rows": 35600,
+      "invalid_dates": 0,
+      "invalid_prices": 60,
+      "valid_rows": 35540
+    },
+    {
+      "year": 2025,
+      "file_bytes": 71858358,
+      "raw_rows": 5827604,
+      "ap_tg_rows": 103297,
+      "target_crop_rows": 25464,
+      "in_window_rows": 25464,
+      "invalid_dates": 0,
+      "invalid_prices": 11,
+      "valid_rows": 25453
+    },
+    {
+      "year": 2026,
+      "file_bytes": 6551916,
+      "raw_rows": 582310,
+      "ap_tg_rows": 8560,
+      "target_crop_rows": 1786,
+      "in_window_rows": 1786,
+      "invalid_dates": 0,
+      "invalid_prices": 0,
+      "valid_rows": 1786
+    }
+  ],
+  "total_raw_rows": 24656472,
+  "total_valid_before_dedup": 165891,
+  "duplicates_removed": 0,
+  "final_clean_rows": 165891,
+  "by_state": {
+    "Andhra Pradesh": {
+      "rows": 25583,
+      "districts": 12,
+      "markets": 69,
+      "min_date": "2021-12-01",
+      "max_date": "2026-04-20",
+      "unique_dates": 1562
+    },
+    "Telangana": {
+      "rows": 140308,
+      "districts": 14,
+      "markets": 244,
+      "min_date": "2021-12-01",
+      "max_date": "2026-04-20",
+      "unique_dates": 1569
+    }
+  },
+  "by_crop": {
+    "chilli": {
+      "rows": 12309,
+      "states": [
+        "Andhra Pradesh",
+        "Telangana"
+      ],
+      "districts": 12,
+      "markets": 31,
+      "min_date": "2021-12-01",
+      "max_date": "2026-04-20"
+    },
+    "maize": {
+      "rows": 22909,
+      "states": [
+        "Andhra Pradesh",
+        "Telangana"
+      ],
+      "districts": 19,
+      "markets": 159,
+      "min_date": "2021-12-01",
+      "max_date": "2026-04-20"
+    },
+    "onion": {
+      "rows": 12257,
+      "states": [
+        "Andhra Pradesh",
+        "Telangana"
+      ],
+      "districts": 10,
+      "markets": 33,
+      "min_date": "2021-12-01",
+      "max_date": "2026-04-18"
+    },
+    "paddy": {
+      "rows": 91767,
+      "states": [
+        "Andhra Pradesh",
+        "Telangana"
+      ],
+      "districts": 21,
+      "markets": 217,
+      "min_date": "2021-12-01",
+      "max_date": "2026-04-20"
+    },
+    "tomato": {
+      "rows": 26649,
+      "states": [
+        "Andhra Pradesh",
+        "Telangana"
+      ],
+      "districts": 14,
+      "markets": 64,
+      "min_date": "2021-12-01",
+      "max_date": "2026-04-20"
+    }
+  }
+}

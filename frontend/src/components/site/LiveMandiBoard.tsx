@@ -56,13 +56,37 @@ type StateComparisonRow = {
   recordsCount: number
 }
 
+type HistoryPoint = {
+  month: string
+  state: string
+  avgModalPrice: number
+  minPrice: number
+  maxPrice: number
+  recordsCount: number
+}
+
+type WeatherForecast = {
+  ok: boolean
+  source: string
+  url: string
+  location?: string
+  temperaturesC?: number[]
+  summary?: string
+  error?: string
+}
+
 export function LiveMandiBoard({ crop }: { crop: string }) {
+  const [viewMode, setViewMode] = useState<'latest' | 'historical'>('latest')
   const [summary, setSummary] = useState<MandiSummary | null>(null)
   const [stateFilter, setStateFilter] = useState<'all' | 'Andhra Pradesh' | 'Telangana'>('all')
   const [districts, setDistricts] = useState<string[]>([])
   const [districtFilter, setDistrictFilter] = useState('')
+  const [markets, setMarkets] = useState<string[]>([])
+  const [marketFilter, setMarketFilter] = useState('')
   const [rows, setRows] = useState<MandiRow[]>([])
   const [stateComparison, setStateComparison] = useState<StateComparisonRow[]>([])
+  const [historySeries, setHistorySeries] = useState<HistoryPoint[]>([])
+  const [weather, setWeather] = useState<WeatherForecast | null>(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [uiRefreshedAt, setUiRefreshedAt] = useState<string | null>(null)
@@ -71,19 +95,32 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
     setLoading(true)
     setError(null)
     try {
-      const q = new URLSearchParams({ commodity: crop, state: stateFilter, limit: '30' })
+      const viewParam = viewMode === 'historical' ? 'historical' : 'latest'
+      const q = new URLSearchParams({ commodity: crop, state: stateFilter, view: viewParam, limit: '30' })
       if (districtFilter) q.set('district', districtFilter)
+      if (marketFilter) q.set('market', marketFilter)
 
-      const distQ = new URLSearchParams({ commodity: crop, state: stateFilter })
-      const sumQ = new URLSearchParams({ state: stateFilter })
-      const cmpQ = new URLSearchParams({ state: stateFilter })
+      const distQ = new URLSearchParams({ commodity: crop, state: stateFilter, view: viewParam })
+      const mktQ = new URLSearchParams({ commodity: crop, state: stateFilter, view: viewParam })
+      if (districtFilter) mktQ.set('district', districtFilter)
+      const sumQ = new URLSearchParams({ state: stateFilter, view: viewParam })
+      const cmpQ = new URLSearchParams({ state: stateFilter, view: viewParam })
+      if (districtFilter) cmpQ.set('district', districtFilter)
+      if (marketFilter) cmpQ.set('market', marketFilter)
 
-      const [sumRes, distRes, priceRes, cmpRes] = await Promise.all([
+      const requests: Promise<Response>[] = [
         fetch(`${API_BASE}/mandi/summary?${sumQ.toString()}`),
         fetch(`${API_BASE}/mandi/districts?${distQ.toString()}`),
+        fetch(`${API_BASE}/mandi/markets?${mktQ.toString()}`),
         fetch(`${API_BASE}/mandi/prices?${q.toString()}`),
         fetch(`${API_BASE}/mandi/compare?${cmpQ.toString()}`),
-      ])
+        fetch(`${API_BASE}/weather/forecast`),
+      ]
+      if (viewMode === 'historical') {
+        requests.push(fetch(`${API_BASE}/mandi/history?${cmpQ.toString()}&commodity=${encodeURIComponent(crop)}`))
+      }
+
+      const [sumRes, distRes, mktRes, priceRes, cmpRes, wxRes, histRes] = await Promise.all(requests)
       if (!sumRes.ok || !priceRes.ok) throw new Error('Backend mandi API unavailable')
 
       setSummary((await sumRes.json()) as MandiSummary)
@@ -91,11 +128,24 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
         const dJson = (await distRes.json()) as { items?: string[] }
         setDistricts(dJson.items ?? [])
       }
+      if (mktRes.ok) {
+        const mJson = (await mktRes.json()) as { items?: string[] }
+        setMarkets(mJson.items ?? [])
+      }
       const pJson = (await priceRes.json()) as { items?: MandiRow[] }
       setRows(pJson.items ?? [])
       if (cmpRes.ok) {
         const cJson = (await cmpRes.json()) as { stateComparison?: StateComparisonRow[] }
         setStateComparison(cJson.stateComparison ?? [])
+      }
+      if (wxRes.ok) {
+        setWeather((await wxRes.json()) as WeatherForecast)
+      }
+      if (histRes && histRes.ok) {
+        const hJson = (await histRes.json()) as { series?: HistoryPoint[] }
+        setHistorySeries(hJson.series ?? [])
+      } else if (viewMode !== 'historical') {
+        setHistorySeries([])
       }
       setUiRefreshedAt(new Date().toLocaleTimeString())
     } catch (err) {
@@ -103,7 +153,7 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
     } finally {
       setLoading(false)
     }
-  }, [crop, stateFilter, districtFilter])
+  }, [crop, stateFilter, districtFilter, marketFilter, viewMode])
 
   useEffect(() => {
     const initialTimer = setTimeout(() => void loadBoard(), 0)
@@ -126,6 +176,37 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
     return Object.values(byCrop)
   }, [stateComparison])
 
+  const historicalChart = useMemo(() => {
+    const months = Array.from(new Set(historySeries.map((s) => s.month))).sort()
+    const apMap = new Map(historySeries.filter((s) => s.state === 'Andhra Pradesh').map((s) => [s.month, s.avgModalPrice]))
+    const tgMap = new Map(historySeries.filter((s) => s.state === 'Telangana').map((s) => [s.month, s.avgModalPrice]))
+    const allVals = historySeries.map((s) => s.avgModalPrice)
+    const maxP = Math.max(1, ...allVals)
+    const minP = Math.min(...allVals, maxP)
+    const span = Math.max(1, maxP - minP)
+
+    const buildPath = (map: Map<string, number>) => {
+      if (months.length === 0) return ''
+      const pts: string[] = []
+      months.forEach((m, idx) => {
+        const val = map.get(m)
+        if (val == null) return
+        const x = months.length === 1 ? 300 : 24 + (idx / (months.length - 1)) * 552
+        const y = 140 - ((val - minP) / span) * 116
+        pts.push(`${pts.length === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`)
+      })
+      return pts.join(' ')
+    }
+
+    return {
+      months,
+      minP,
+      maxP,
+      apPath: buildPath(apMap),
+      tgPath: buildPath(tgMap),
+    }
+  }, [historySeries])
+
   const stateHeading = stateFilter === 'all' ? 'Andhra Pradesh & Telangana' : stateFilter
   const apDistricts = summary?.districtCountByState?.['Andhra Pradesh'] ?? 0
   const tgDistricts = summary?.districtCountByState?.Telangana ?? 0
@@ -135,19 +216,36 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 className="text-xl font-bold">
-            Live {stateHeading} Mandi Prices ({crop.toUpperCase()})
+            {viewMode === 'historical' ? '5-Year Historical' : 'Live'} {stateHeading} Mandi Prices ({crop.toUpperCase()})
           </h2>
           <p className="text-xs text-muted-foreground">
             UI refreshes every 5 min from MongoDB Atlas · Backend syncs every 3 hours · {uiRefreshedAt ? `UI checked: ${uiRefreshedAt}` : 'Loading...'}
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex rounded-md border bg-background p-0.5 text-xs">
+            <button
+              type="button"
+              onClick={() => setViewMode('latest')}
+              className={`rounded px-2.5 py-1 font-medium ${viewMode === 'latest' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'}`}
+            >
+              Latest Prices
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode('historical')}
+              className={`rounded px-2.5 py-1 font-medium ${viewMode === 'historical' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'}`}
+            >
+              5-Yr Historical (2021–2026)
+            </button>
+          </div>
           <select
             aria-label="Filter by state"
             value={stateFilter}
             onChange={(e) => {
               setStateFilter(e.target.value as 'all' | 'Andhra Pradesh' | 'Telangana')
               setDistrictFilter('')
+              setMarketFilter('')
             }}
             className="h-9 rounded-md border bg-background px-2.5 text-xs font-medium"
           >
@@ -158,7 +256,10 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
           <select
             aria-label="Filter by district"
             value={districtFilter}
-            onChange={(e) => setDistrictFilter(e.target.value)}
+            onChange={(e) => {
+              setDistrictFilter(e.target.value)
+              setMarketFilter('')
+            }}
             className="h-9 rounded-md border bg-background px-2.5 text-xs"
           >
             <option value="">All Districts ({districts.length})</option>
@@ -166,11 +267,36 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
               <option key={d} value={d}>{d}</option>
             ))}
           </select>
+          <select
+            aria-label="Filter by market"
+            value={marketFilter}
+            onChange={(e) => setMarketFilter(e.target.value)}
+            className="h-9 rounded-md border bg-background px-2.5 text-xs"
+          >
+            <option value="">All Markets ({markets.length})</option>
+            {markets.map((m) => (
+              <option key={m} value={m}>{m}</option>
+            ))}
+          </select>
           <Button type="button" size="sm" variant="outline" onClick={() => void loadBoard()} disabled={loading}>
             <RefreshCw className={`size-3.5 ${loading ? 'animate-spin' : ''}`} /> Refresh
           </Button>
         </div>
       </div>
+
+      {weather?.ok && (
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded border bg-secondary/30 px-3 py-2 text-xs">
+          <span>
+            <strong>Vijayawada Forecast (Meteotrend):</strong>{' '}
+            {weather.temperaturesC && weather.temperaturesC.length > 0
+              ? `${weather.temperaturesC.slice(0, 6).map((t) => `${t}°C`).join(' · ')}`
+              : weather.summary}
+          </span>
+          <a href={weather.url} target="_blank" rel="noreferrer" className="underline text-primary">
+            meteotrend.com
+          </a>
+        </div>
+      )}
 
       {summary && (
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -187,14 +313,45 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
             <p className="mt-0.5 text-lg font-bold">{summary.latestMarketDate ? summary.latestMarketDate.slice(0, 10) : '—'}</p>
           </div>
           <div className="rounded bg-secondary/50 p-3 text-xs">
-            <span className="text-muted-foreground">Last Backend Sync</span>
-            <p className="mt-0.5 text-sm font-bold">
-              {summary.sync.lastSuccessfulSyncAt ? new Date(summary.sync.lastSuccessfulSyncAt).toLocaleString() : 'Not yet synced'}
-            </p>
+            <span className="text-muted-foreground">Records in View</span>
+            <p className="mt-0.5 text-lg font-bold tabular-nums">{summary.totalRecords.toLocaleString()}</p>
             <p className="text-[11px] text-muted-foreground">
-              {summary.sync.lastError ? `Error: ${summary.sync.lastError}` : summary.sync.apiConnected ? 'Connected' : 'CSV / Ready'}
+              {summary.sync.lastSuccessfulSyncAt ? `API Sync: ${new Date(summary.sync.lastSuccessfulSyncAt).toLocaleTimeString()}` : 'Ready'}
             </p>
           </div>
+        </div>
+      )}
+
+      {viewMode === 'historical' && historicalChart.months.length > 0 && (
+        <div className="mt-6 rounded border bg-background/60 p-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 className="text-sm font-semibold">
+                5-Year Monthly Modal Price Trend: {crop.toUpperCase()} ({historicalChart.months[0]} to {historicalChart.months[historicalChart.months.length - 1]})
+              </h3>
+              <p className="text-xs text-muted-foreground">
+                Range: {rupees(historicalChart.minP)} – {rupees(historicalChart.maxP)} / quintal (COMMUNITY_HISTORICAL + OFFICIAL_CSV + SECONDARY_API)
+              </p>
+            </div>
+            <div className="flex items-center gap-4 text-xs">
+              <span className="flex items-center gap-1.5">
+                <span className="inline-block h-0.5 w-4 bg-emerald-700" /> Andhra Pradesh
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span className="inline-block h-0.5 w-4 bg-amber-600" /> Telangana
+              </span>
+            </div>
+          </div>
+          <svg viewBox="0 0 600 160" className="mt-3 h-44 w-full">
+            <line x1="24" y1="24" x2="24" y2="140" stroke="#cbd5e1" strokeWidth="1" />
+            <line x1="24" y1="140" x2="576" y2="140" stroke="#cbd5e1" strokeWidth="1" />
+            {historicalChart.apPath && (
+              <path d={historicalChart.apPath} fill="none" stroke="#047857" strokeWidth="2.2" />
+            )}
+            {historicalChart.tgPath && (
+              <path d={historicalChart.tgPath} fill="none" stroke="#d97706" strokeWidth="2.2" />
+            )}
+          </svg>
         </div>
       )}
 
@@ -204,7 +361,7 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
             <div>
               <h3 className="text-sm font-semibold">State-Wise Crop Modal Price Comparison (₹/quintal)</h3>
               <p className="text-xs text-muted-foreground">
-                Separate series for Andhra Pradesh and Telangana across available verified records.
+                Separate series for Andhra Pradesh and Telangana across {viewMode === 'historical' ? 'historical + live' : 'latest'} records.
               </p>
             </div>
             <div className="flex items-center gap-4 text-xs">
@@ -269,7 +426,7 @@ export function LiveMandiBoard({ crop }: { crop: string }) {
 
       {!error && rows.length === 0 && !loading && (
         <p className="mt-4 rounded border bg-secondary/30 p-3 text-xs text-muted-foreground">
-          No stored official/secondary records for {crop} in {stateHeading} with current filters.
+          No stored records for {crop} in {stateHeading} ({viewMode} view) with current filters.
         </p>
       )}
 

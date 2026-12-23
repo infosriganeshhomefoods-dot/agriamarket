@@ -7,12 +7,17 @@ const { normalizeStateName } = require('../services/indiaMandiApi');
 
 const router = express.Router();
 
-function buildFilter(query) {
+const LIVE_AND_OFFICIAL = ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API'];
+const ALL_NON_DEMO = ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API', 'COMMUNITY_HISTORICAL'];
+
+function buildFilter(query, { includeHistorical = false } = {}) {
   const filter = {};
   if (query.classification) {
     filter.classification = String(query.classification);
+  } else if (query.view === 'historical' || query.includeHistorical === 'true' || includeHistorical) {
+    filter.classification = mongoose.trusted({ $in: ALL_NON_DEMO });
   } else {
-    filter.classification = mongoose.trusted({ $in: ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API'] });
+    filter.classification = mongoose.trusted({ $in: LIVE_AND_OFFICIAL });
   }
   if (query.state && String(query.state).toLowerCase() !== 'all') {
     filter.state = normalizeStateName(query.state) || String(query.state).trim();
@@ -213,6 +218,89 @@ router.get('/mandi/summary', async (req, res, next) => {
     });
   } catch (err) {
     return next(err);
+  }
+});
+
+router.get('/mandi/history', async (req, res, next) => {
+  try {
+    const filter = buildFilter(req.query, { includeHistorical: true });
+    if (!filter.date) {
+      filter.date = {
+        $gte: new Date(String(req.query.from || '2021-12-01')),
+        $lte: new Date(String(req.query.to || '2026-12-20')),
+      };
+    }
+    const series = await Price.aggregate([
+      { $match: filter },
+      {
+        $group: {
+          _id: {
+            month: { $dateToString: { format: '%Y-%m', date: '$date' } },
+            state: '$state',
+          },
+          avgModalPrice: { $avg: '$modalPrice' },
+          minPrice: { $min: '$minPrice' },
+          maxPrice: { $max: '$maxPrice' },
+          recordsCount: { $sum: 1 },
+        },
+      },
+      {
+        $project: {
+          _id: 0,
+          month: '$_id.month',
+          state: '$_id.state',
+          avgModalPrice: { $round: ['$avgModalPrice', 2] },
+          minPrice: 1,
+          maxPrice: 1,
+          recordsCount: 1,
+        },
+      },
+      { $sort: { month: 1, state: 1 } },
+    ]);
+    return res.json({ series });
+  } catch (err) {
+    return next(err);
+  }
+});
+
+router.get('/weather/forecast', async (_req, res) => {
+  const url = 'https://meteotrend.com/forecast/in/vijayawada/';
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    const r = await fetch(url, {
+      headers: { 'User-Agent': 'AgriMarket-AI-2.0/1.0' },
+      signal: controller.signal,
+    });
+    clearTimeout(timer);
+    if (!r.ok) {
+      return res.status(502).json({ ok: false, source: 'meteotrend.com', url, error: `HTTP ${r.status}` });
+    }
+    const html = await r.text();
+    const descMatch = html.match(/<meta\s+name="description"\s+content="([^"]+)"/i);
+    const temps = [...html.matchAll(/([+-]?\d+)\s*(?:&deg;|°)\s*C/g)]
+      .map((m) => Number(m[1]))
+      .filter((n) => Number.isFinite(n) && n >= -10 && n <= 55)
+      .slice(0, 12);
+    return res.json({
+      ok: true,
+      source: 'meteotrend.com',
+      url,
+      location: 'Vijayawada, Andhra Pradesh',
+      fetchedAt: new Date().toISOString(),
+      summary: descMatch ? descMatch[1] : 'Vijayawada weather forecast',
+      temperaturesC: temps,
+    });
+  } catch (err) {
+    clearTimeout(timer);
+    return res.json({
+      ok: false,
+      source: 'meteotrend.com',
+      url,
+      location: 'Vijayawada, Andhra Pradesh',
+      fetchedAt: new Date().toISOString(),
+      error: err.message,
+    });
   }
 });
 

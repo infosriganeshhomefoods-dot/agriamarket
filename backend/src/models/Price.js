@@ -27,12 +27,12 @@ const priceSchema = new mongoose.Schema(
     originalSourceDate: { type: String, trim: true },
     classification: {
       type: String,
-      enum: ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API', 'DEMO', 'UNVERIFIED_SECONDARY'],
+      enum: ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API', 'COMMUNITY_HISTORICAL', 'DEMO', 'UNVERIFIED_SECONDARY'],
       default: 'DEMO',
     },
     sourceClassification: {
       type: String,
-      enum: ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API', 'DEMO', 'UNVERIFIED_SECONDARY'],
+      enum: ['OFFICIAL_API', 'OFFICIAL_CSV', 'SECONDARY_API', 'COMMUNITY_HISTORICAL', 'DEMO', 'UNVERIFIED_SECONDARY'],
       default: 'DEMO',
     },
     fetchedAt: { type: Date, default: Date.now },
