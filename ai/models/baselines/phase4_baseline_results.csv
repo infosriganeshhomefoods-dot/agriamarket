@@ -1,0 +1,109 @@
+state,crop,horizon,model,test_rows,mae,rmse,mase,smape
+Andhra Pradesh,chilli,7,Persistence,78,2521.47,3927.67,1.815,16.51
+Andhra Pradesh,chilli,7,SeasonalNaive,78,2912.53,4220.61,2.097,18.83
+Andhra Pradesh,chilli,7,LightGBM,78,2337.26,3226.15,1.683,14.54
+Andhra Pradesh,chilli,7,XGBoost,78,2315.37,3226.14,1.667,14.46
+Andhra Pradesh,chilli,15,Persistence,65,3346.72,4609.21,2.408,21.0
+Andhra Pradesh,chilli,15,SeasonalNaive,65,3508.74,4567.35,2.524,22.83
+Andhra Pradesh,chilli,15,LightGBM,65,2960.23,3740.16,2.13,18.07
+Andhra Pradesh,chilli,15,XGBoost,65,2980.51,3680.06,2.144,18.04
+Andhra Pradesh,chilli,30,Persistence,58,3398.87,4527.84,2.463,21.04
+Andhra Pradesh,chilli,30,SeasonalNaive,58,3803.05,5027.78,2.756,24.07
+Andhra Pradesh,chilli,30,LightGBM,58,3345.8,4080.04,2.424,20.4
+Andhra Pradesh,chilli,30,XGBoost,58,3547.34,4227.87,2.57,21.74
+Andhra Pradesh,maize,7,Persistence,41,207.74,306.66,4.637,10.95
+Andhra Pradesh,maize,7,SeasonalNaive,41,227.12,325.63,5.07,11.63
+Andhra Pradesh,maize,7,LightGBM,41,243.84,303.62,5.443,12.88
+Andhra Pradesh,maize,7,XGBoost,41,230.44,296.15,5.144,12.21
+Andhra Pradesh,maize,15,Persistence,32,211.59,302.58,4.645,11.16
+Andhra Pradesh,maize,15,SeasonalNaive,32,229.08,322.19,5.029,11.88
+Andhra Pradesh,maize,15,LightGBM,32,278.67,343.6,6.118,14.82
+Andhra Pradesh,maize,15,XGBoost,32,264.73,318.07,5.812,14.17
+Andhra Pradesh,maize,30,Persistence,27,212.41,289.83,4.761,10.96
+Andhra Pradesh,maize,30,SeasonalNaive,27,304.76,385.6,6.831,15.88
+Andhra Pradesh,maize,30,LightGBM,27,251.77,281.85,5.643,13.68
+Andhra Pradesh,maize,30,XGBoost,27,270.9,299.44,6.072,14.67
+Andhra Pradesh,paddy,7,Persistence,48,76.56,143.9,3.367,3.12
+Andhra Pradesh,paddy,7,SeasonalNaive,48,95.34,182.44,4.193,3.83
+Andhra Pradesh,paddy,7,LightGBM,48,60.24,131.38,2.649,2.43
+Andhra Pradesh,paddy,7,XGBoost,48,59.11,127.75,2.6,2.39
+Andhra Pradesh,paddy,15,Persistence,40,76.99,149.89,3.348,3.12
+Andhra Pradesh,paddy,15,SeasonalNaive,40,91.33,196.98,3.972,3.62
+Andhra Pradesh,paddy,15,LightGBM,40,70.47,145.94,3.064,2.84
+Andhra Pradesh,paddy,15,XGBoost,40,68.8,148.77,2.992,2.77
+Andhra Pradesh,paddy,30,Persistence,28,81.63,177.13,3.536,3.28
+Andhra Pradesh,paddy,30,SeasonalNaive,28,75.79,168.14,3.283,3.04
+Andhra Pradesh,paddy,30,LightGBM,28,67.0,162.33,2.902,2.65
+Andhra Pradesh,paddy,30,XGBoost,28,73.82,167.18,3.198,2.96
+Andhra Pradesh,tomato,7,Persistence,110,386.27,567.2,2.081,21.34
+Andhra Pradesh,tomato,7,SeasonalNaive,110,534.32,825.77,2.879,27.2
+Andhra Pradesh,tomato,7,LightGBM,110,303.53,425.25,1.636,18.46
+Andhra Pradesh,tomato,7,XGBoost,110,328.69,437.86,1.771,19.71
+Andhra Pradesh,tomato,15,Persistence,95,465.95,733.33,2.502,25.89
+Andhra Pradesh,tomato,15,SeasonalNaive,95,869.68,1261.4,4.671,41.15
+Andhra Pradesh,tomato,15,LightGBM,95,307.08,403.9,1.649,20.48
+Andhra Pradesh,tomato,15,XGBoost,95,312.61,400.97,1.679,20.55
+Andhra Pradesh,tomato,30,Persistence,75,646.6,955.5,3.278,35.11
+Andhra Pradesh,tomato,30,SeasonalNaive,75,1319.67,1668.92,6.69,61.99
+Andhra Pradesh,tomato,30,LightGBM,75,489.64,617.92,2.482,30.38
+Andhra Pradesh,tomato,30,XGBoost,75,468.73,627.84,2.376,29.16
+Telangana,chilli,7,Persistence,79,3457.4,5958.59,1.841,24.86
+Telangana,chilli,7,SeasonalNaive,79,3104.55,4600.07,1.653,23.33
+Telangana,chilli,7,LightGBM,79,2716.28,4427.87,1.446,19.82
+Telangana,chilli,7,XGBoost,79,2778.67,4507.74,1.479,20.24
+Telangana,chilli,15,Persistence,68,3678.1,5658.14,1.965,25.09
+Telangana,chilli,15,SeasonalNaive,68,3741.23,6056.93,1.999,26.7
+Telangana,chilli,15,LightGBM,68,2942.16,4888.54,1.572,20.42
+Telangana,chilli,15,XGBoost,68,3027.58,4828.87,1.618,20.91
+Telangana,chilli,30,Persistence,55,4052.61,6751.02,2.144,26.54
+Telangana,chilli,30,SeasonalNaive,55,4854.46,7670.25,2.568,34.11
+Telangana,chilli,30,LightGBM,55,3468.11,5581.23,1.835,22.86
+Telangana,chilli,30,XGBoost,55,3513.42,5719.84,1.859,23.4
+Telangana,maize,7,Persistence,104,234.71,304.14,4.117,11.4
+Telangana,maize,7,SeasonalNaive,104,221.66,289.84,3.888,10.85
+Telangana,maize,7,LightGBM,104,176.7,225.63,3.099,8.56
+Telangana,maize,7,XGBoost,104,174.68,222.97,3.064,8.47
+Telangana,maize,15,Persistence,90,233.03,302.81,4.078,11.26
+Telangana,maize,15,SeasonalNaive,90,248.17,300.92,4.343,12.06
+Telangana,maize,15,LightGBM,90,184.76,224.02,3.233,8.86
+Telangana,maize,15,XGBoost,90,187.63,227.65,3.283,9.01
+Telangana,maize,30,Persistence,76,257.47,313.39,4.387,12.43
+Telangana,maize,30,SeasonalNaive,76,257.53,317.88,4.388,12.43
+Telangana,maize,30,LightGBM,76,216.63,251.22,3.691,10.37
+Telangana,maize,30,XGBoost,76,213.1,250.3,3.631,10.2
+Telangana,onion,7,Persistence,104,255.15,344.13,0.941,19.43
+Telangana,onion,7,SeasonalNaive,104,240.24,317.23,0.886,18.36
+Telangana,onion,7,LightGBM,104,211.1,259.3,0.779,16.69
+Telangana,onion,7,XGBoost,104,219.03,263.69,0.808,17.28
+Telangana,onion,15,Persistence,90,258.83,341.88,0.951,20.33
+Telangana,onion,15,SeasonalNaive,90,279.79,355.83,1.029,21.72
+Telangana,onion,15,LightGBM,90,264.93,324.6,0.974,20.89
+Telangana,onion,15,XGBoost,90,275.12,323.68,1.011,21.68
+Telangana,onion,30,Persistence,68,291.04,343.32,1.067,23.94
+Telangana,onion,30,SeasonalNaive,68,279.97,355.37,1.027,23.13
+Telangana,onion,30,LightGBM,68,305.1,373.79,1.119,24.83
+Telangana,onion,30,XGBoost,68,328.74,381.81,1.206,26.43
+Telangana,paddy,7,Persistence,123,77.98,186.61,43.744,3.24
+Telangana,paddy,7,SeasonalNaive,123,72.5,175.53,40.668,3.01
+Telangana,paddy,7,LightGBM,123,88.49,140.81,49.638,3.78
+Telangana,paddy,7,XGBoost,123,88.39,142.87,49.586,3.78
+Telangana,paddy,15,Persistence,107,81.83,190.56,44.823,3.39
+Telangana,paddy,15,SeasonalNaive,107,81.26,188.3,44.51,3.38
+Telangana,paddy,15,LightGBM,107,92.69,143.26,50.771,3.96
+Telangana,paddy,15,XGBoost,107,91.17,142.64,49.938,3.89
+Telangana,paddy,30,Persistence,87,96.05,220.23,41.515,3.98
+Telangana,paddy,30,SeasonalNaive,87,75.37,156.56,32.578,3.23
+Telangana,paddy,30,LightGBM,87,115.05,164.65,49.727,4.92
+Telangana,paddy,30,XGBoost,87,122.55,175.6,52.97,5.26
+Telangana,tomato,7,Persistence,115,308.96,485.45,1.172,23.99
+Telangana,tomato,7,SeasonalNaive,115,405.48,630.93,1.539,30.08
+Telangana,tomato,7,LightGBM,115,409.43,737.39,1.554,25.67
+Telangana,tomato,7,XGBoost,115,374.31,626.29,1.42,25.49
+Telangana,tomato,15,Persistence,99,380.56,582.94,1.442,30.03
+Telangana,tomato,15,SeasonalNaive,99,535.45,748.75,2.029,41.5
+Telangana,tomato,15,LightGBM,99,360.12,536.59,1.365,28.66
+Telangana,tomato,15,XGBoost,99,371.54,585.36,1.408,28.3
+Telangana,tomato,30,Persistence,81,502.71,763.9,1.888,41.02
+Telangana,tomato,30,SeasonalNaive,81,696.84,980.12,2.617,51.84
+Telangana,tomato,30,LightGBM,81,357.29,447.33,1.342,31.46
+Telangana,tomato,30,XGBoost,81,383.11,508.87,1.439,32.08
